@@ -1,0 +1,5 @@
+## Audio Label
+
+```css
+.tab-secondary-label:is([soundplaying], [muted], [activemedia-blocked], [pictureinpicture]){ display: -moz-box !important; }
+```
