@@ -11,5 +11,41 @@
 }
 ```
 
+## Account Panel Layout
+
+**Image to right**
+```css
+  #fxa-menu-avatar {
+    display: -moz-inline-box !important;
+    margin-inline-end: var(--arrowpanel-menuitem-padding);
+    -moz-box-ordinal-group: 2 !important;
+  }
+```css
+
+**Text to right**
+```css
+  #fxa-menu-avatar {
+    display: -moz-inline-box !important;
+    margin-inline-end: var(--arrowpanel-menuitem-padding);
+  }
+  #fxa-menu-header-title, #fxa-menu-header-description {
+    text-align: right;
+  }
+```css
+
+**Both to right**
+  #fxa-menu-avatar {
+    display: -moz-inline-box !important;
+    margin-inline-end: var(--arrowpanel-menuitem-padding);
+    -moz-box-ordinal-group: 2 !important;
+  }
+  #fxa-menu-header-title, #fxa-menu-header-description {
+    text-align: right;
+  }
+```
+
+## System Accent Color
+`-moz-accent-color`
+
 ## Firefox in KDE
 `about:config` => `browser.tabs.drawInTitlebar` to `true`
