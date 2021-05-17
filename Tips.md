@@ -1,7 +1,17 @@
 ## Audio Label
 
+**Show**
 ```css
-.tab-secondary-label:is([soundplaying], [muted], [activemedia-blocked], [pictureinpicture]){ display: -moz-box !important; }
+.tab-secondary-label:is([soundplaying], [muted], [activemedia-blocked], [pictureinpicture]){
+  display: -moz-box !important;
+}
+```
+
+**Hide**
+```css
+.tab-secondary-label:is([soundplaying], [muted], [activemedia-blocked], [pictureinpicture]){
+  display: none !important;
+}
 ```
 
 ## Always Show Tab Icon
