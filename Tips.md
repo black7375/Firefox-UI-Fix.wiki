@@ -20,7 +20,7 @@
     margin-inline-end: var(--arrowpanel-menuitem-padding);
     -moz-box-ordinal-group: 2 !important;
   }
-```css
+```
 
 **Text to right**
 ```css
@@ -31,9 +31,10 @@
   #fxa-menu-header-title, #fxa-menu-header-description {
     text-align: right;
   }
-```css
+```
 
 **Both to right**
+```css
   #fxa-menu-avatar {
     display: -moz-inline-box !important;
     margin-inline-end: var(--arrowpanel-menuitem-padding);
