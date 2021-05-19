@@ -24,7 +24,6 @@ Try to change `background-color` [#4](https://github.com/black7375/Firefox-UI-Fi
   tab.tabbrowser-tab:not(:hover):not([visuallyselected]):not([multiselected]):not(:first-child) .tab-background::before {
     /*codes*/
     background-color: var(--toolbarseparator-color) !important;
-    /*codes*/
   }
 ```
 
