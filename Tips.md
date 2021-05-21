@@ -1,5 +1,8 @@
 ## Bottom Round Corner
 If there is a background image, it was excluded because it did not work properly.
+
+- `--lwt-additional-images`
+- `--toolbar-bgimage`
 ```css
   /** Selected Tab - Bottom Rounded Corner ************************************/
   tab {
