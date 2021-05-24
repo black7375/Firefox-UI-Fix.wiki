@@ -1,16 +1,8 @@
-## Audio Label
+## Audio Label Show
 
-**Show**
 ```css
 .tab-secondary-label:is([soundplaying], [muted], [activemedia-blocked], [pictureinpicture]){
   display: -moz-box !important;
-}
-```
-
-**Hide**
-```css
-.tab-secondary-label:is([soundplaying], [muted], [activemedia-blocked], [pictureinpicture]){
-  display: none !important;
 }
 ```
 
