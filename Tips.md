@@ -65,20 +65,20 @@
 }
 
 .tabbrowser-tab:hover:not([selected="true"], [multiselected]) > .tab-stack > .tab-background > .tab-context-line {
-  background-color: rgba(0,0,0,.2);
-  opacity: 1;
-  transform: none;
+  background-color: rgba(0,0,0,.2) !important;
+  opacity: 1 !important;
+  transform: none !important;
 }
 #TabsToolbar[brighttext] .tabbrowser-tab:hover:not([selected="true"], [multiselected]) > .tab-stack > .tab-background > .tab-context-line {
-  background-color: rgba(255,255,255,.2);
+  background-color: rgba(255,255,255,.2) !important;
 }
 
 .tabbrowser-tab:not([selected="true"], [multiselected]) .tab-context-line {
-  opacity: 0;
-  transform: scaleX(0);
+  opacity: 0 !important;
+  transform: scaleX(0) !important;
 }
 .tabbrowser-tab:not([selected="true"], [multiselected]) .tab-context-line {
-  transition: transform 250ms var(--animation-easing-function), opacity 250ms var(--animation-easing-function); /* --animation-easing-function: cubic-bezier(.07, .95, 0, 1); */
+  transition: transform 250ms var(--animation-easing-function), opacity 250ms var(--animation-easing-function) !important; /* --animation-easing-function: cubic-bezier(.07, .95, 0, 1); */
 }
 ```
 
