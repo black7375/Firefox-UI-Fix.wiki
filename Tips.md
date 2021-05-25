@@ -48,7 +48,10 @@
 ```
 
 ## System Accent Color
-`-moz-accent-color`
+- `-moz-accent-color`: Accent Color
+- `-moz-accent-color-foreground`: Accent Color with text color
+
+more info: https://github.com/Guerra24/Firefox-UWP-Style
 
 ## Firefox in KDE
 `about:config` => `browser.tabs.drawInTitlebar` to `true`
