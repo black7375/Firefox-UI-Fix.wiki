@@ -61,7 +61,8 @@
 }
 
 .tabbrowser-tab:is([selected], [multiselected]) .tab-context-line {
-  background-color: rgb(10, 132, 255) !important; /* or var(--tab-line-color, rgb(10, 132, 255)) */
+  background-color: rgb(10, 132, 255) !important; /* or var(--tab-line-color, rgb(10, 132, 255))
+                                                     or color-mix(in srgb, var(--button-primary-bgcolor) 80%, transparent) */
 }
 
 .tabbrowser-tab:hover:not([selected="true"], [multiselected]) > .tab-stack > .tab-background > .tab-context-line {
