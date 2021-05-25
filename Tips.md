@@ -1,3 +1,7 @@
+## Activate Compact Mode
+`about:config` => `browser.compactmode.show` to `true`
+
+
 ## Audio Label Show
 
 ```css
