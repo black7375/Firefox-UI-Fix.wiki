@@ -51,6 +51,37 @@
   }
 ```
 
+## Context Line like Photon
+
+```css
+.tab-context-line {
+  display: -moz-inline-box !important;
+  height: 2px !important;
+  border-radius: 4px !important;
+}
+
+.tabbrowser-tab:is([selected], [multiselected]) .tab-context-line {
+  background-color: rgb(10, 132, 255) !important; /* or var(--tab-line-color, rgb(10, 132, 255)) */
+}
+
+.tabbrowser-tab:hover:not([selected="true"], [multiselected]) > .tab-stack > .tab-background > .tab-context-line {
+  background-color: rgba(0,0,0,.2);
+  opacity: 1;
+  transform: none;
+}
+#TabsToolbar[brighttext] .tabbrowser-tab:hover:not([selected="true"], [multiselected]) > .tab-stack > .tab-background > .tab-context-line {
+  background-color: rgba(255,255,255,.2);
+}
+
+.tabbrowser-tab:not([selected="true"], [multiselected]) .tab-context-line {
+  opacity: 0;
+  transform: scaleX(0);
+}
+.tabbrowser-tab:not([selected="true"], [multiselected]) .tab-context-line {
+  transition: transform 250ms var(--animation-easing-function), opacity 250ms var(--animation-easing-function); /* --animation-easing-function: cubic-bezier(.07, .95, 0, 1); */
+}
+```
+
 ## System Accent Color
 - `-moz-accent-color`: Accent Color
 - `-moz-accent-color-foreground`: Accent Color with text color
