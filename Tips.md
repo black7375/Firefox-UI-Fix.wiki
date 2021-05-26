@@ -84,6 +84,17 @@
 }
 ```
 
+## Right Angle Tab Shape like Photon
+
+```
+:root {
+  --tab-border-radius: 0px !important;
+}
+```
+
+and remove Bottom rounded corner
+https://github.com/black7375/Firefox-UI-Fix/blob/00b7d9fc123060a7448ad37f714c5242996de5b5/userChrome.css#L167-L204
+
 ## System Accent Color
 - `-moz-accent-color`: Accent Color
 - `-moz-accent-color-foreground`: Accent Color with text color
