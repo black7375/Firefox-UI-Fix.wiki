@@ -88,6 +88,7 @@
 
 ```
 :root {
+  --proton-tab-block-margin: 0px !important;
   --tab-border-radius: 0px !important;
 }
 ```
