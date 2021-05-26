@@ -57,12 +57,13 @@
 .tab-context-line {
   display: -moz-inline-box !important;
   height: 2px !important;
-  border-radius: 4px !important;
+  border-radius: var(--tab-border-radius, 4px) var(--tab-border-radius, 4px) 0 0 !important;
 }
 
 .tabbrowser-tab:is([selected], [multiselected]) .tab-context-line {
-  background-color: rgb(10, 132, 255) !important; /* or var(--tab-line-color, rgb(10, 132, 255))
-                                                     or color-mix(in srgb, var(--button-primary-bgcolor) 80%, transparent) */
+  background-color: rgb(10, 132, 255) !important; /* Photon like color
+                                                     Default: var(--tab-line-color, rgb(10, 132, 255))
+                                                     Automatic: color-mix(in srgb, var(--button-primary-bgcolor) 80%, transparent) */
 }
 
 .tabbrowser-tab:hover:not([selected="true"], [multiselected]) > .tab-stack > .tab-background > .tab-context-line {
