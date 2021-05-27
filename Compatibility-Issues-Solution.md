@@ -1,3 +1,7 @@
+This project makes on Manjaro KDE Firefox Nightly, tested with Windows 10 Nightly, Developer edition.
+
+They are the OS and version that works best.
+
 ## Tabs and toolbars to have different colors theme
 
 Remove follow lines:
