@@ -96,6 +96,28 @@
 and remove Bottom rounded corner
 https://github.com/black7375/Firefox-UI-Fix/blob/00b7d9fc123060a7448ad37f714c5242996de5b5/userChrome.css#L167-L204
 
+## Tab Divide Line(seperator) like Photon
+
+Replace to https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01dcce2df397439e02b4387/userChrome.css#L222-L254
+
+```css
+.tab-icon-image[fadein], .tab-close-button[fadein], .tabbrowser-tab[fadein]::after, .tab-background[fadein] {
+  transition: visibility 0ms 25ms;
+}
+.tabbrowser-tab::after, #tabbrowser-tabs[movingtab] > #tabbrowser-arrowscrollbox > .tabbrowser-tab[visuallyselected]::before {
+  content: "";
+  display: block;
+}
+.tabbrowser-tab::after, .tabbrowser-tab::before {
+  border-left: 1px solid var(--lwt-background-tab-separator-color, currentColor);
+  margin-block: 5px 4px;
+  opacity: 0.3;
+}
+.tabbrowser-tab::before {
+  margin-inline-start: -1px;
+}
+```
+
 ## System Accent Color
 - `-moz-accent-color`: Accent Color
 - `-moz-accent-color-foreground`: Accent Color with text color
