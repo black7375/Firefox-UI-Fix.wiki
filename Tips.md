@@ -134,6 +134,7 @@ root:not([uidensity=rootuidensitytouch]) #tabs-newtab-button > .toolbarbutton-ic
 ```
 
 ### Right Angle Tab Shape like Photon
+Replace https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01dcce2df397439e02b4387/userChrome.css#L10
 
 ```
 :root {
