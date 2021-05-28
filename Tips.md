@@ -1,8 +1,8 @@
 ## Activate Compact Mode
 `about:config` => `browser.compactmode.show` to `true`
 
-
 ## Audio Label Show
+Replace https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01dcce2df397439e02b4387/userChrome.css#L281-L283
 
 ```css
 .tab-secondary-label:is([soundplaying], [muted], [activemedia-blocked], [pictureinpicture]){
