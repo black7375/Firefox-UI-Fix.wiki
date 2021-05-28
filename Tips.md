@@ -181,7 +181,7 @@ Replace to https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01d
 
 ## Photon like Panel
 You can just use https://github.com/black7375/Firefox-UI-Fix/tree/photon-like-panel
-![photon like panel](https://user-images.githubusercontent.com/25581533/119934676-b2fdfa00-bf75-11eb-9c59-a4aa5c4908a5.png)
+![photon like panel](https://user-images.githubusercontent.com/25581533/119942659-9ff12700-bf81-11eb-832f-8de2601baf84.png)
 
 Replace https://github.com/black7375/Firefox-UI-Fix/blob/d989be1c59c4f8b862ff40cc6e0d9f7938d2b5ce/userChrome.css#L560-L676
 
