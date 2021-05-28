@@ -101,9 +101,6 @@ https://github.com/black7375/Firefox-UI-Fix/blob/00b7d9fc123060a7448ad37f714c524
 Replace to https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01dcce2df397439e02b4387/userChrome.css#L222-L254
 
 ```css
-.tab-icon-image[fadein], .tab-close-button[fadein], .tabbrowser-tab[fadein]::after, .tab-background[fadein] {
-  transition: visibility 0ms 25ms;
-}
 .tabbrowser-tab::after, #tabbrowser-tabs[movingtab] > #tabbrowser-arrowscrollbox > .tabbrowser-tab[visuallyselected]::before {
   content: "";
   display: block;
