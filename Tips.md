@@ -61,6 +61,7 @@ more info: https://github.com/Guerra24/Firefox-UWP-Style
 `about:config` => `browser.tabs.drawInTitlebar` to `true`
 
 ## Photon like Tab
+You can just use https://github.com/black7375/Firefox-UI-Fix/tree/photon-like-tab
 ![Photon like Tabbar](https://user-images.githubusercontent.com/25581533/119920351-bb493b80-bf5b-11eb-8d51-1ee2bba27a1e.png)
 
 ### Tab Width like Photon
