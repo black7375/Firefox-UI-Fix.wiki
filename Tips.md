@@ -55,14 +55,18 @@
 Replace https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01dcce2df397439e02b4387/userChrome.css#L99-L107
 
 ```css
-.toolbar-items, .tabbrowser-tab {
-  max-height: 34px;
+#TabsToolbar * {
+  max-height: 34px !important;
 }
-:root[uidensity=compact] .toolbar-items, .tabbrowser-tab {
- max-height: 30px;
+:root[uidensity=compact] #TabsToolbar * {
+ max-height: 30px !important;
 }
-:root[uidensity=touch] .toolbar-items, .tabbrowser-tab {
-  max-height: 42px;
+:root[uidensity=touch] #TabsToolbar * {
+  max-height: 42px !important;
+}
+
+.tab-background, .tab-content {
+  margin-top: 0 !important;
 }
 ```
 
