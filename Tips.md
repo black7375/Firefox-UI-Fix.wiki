@@ -178,3 +178,114 @@ Replace to https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01d
   opacity: 1 !imporant;
 }
 ```
+
+## Photon like Panel
+You can just use https://github.com/black7375/Firefox-UI-Fix/tree/photon-like-panel
+![photon like panel](https://user-images.githubusercontent.com/25581533/119934676-b2fdfa00-bf75-11eb-9c59-a4aa5c4908a5.png)
+
+Replace https://github.com/black7375/Firefox-UI-Fix/blob/d989be1c59c4f8b862ff40cc6e0d9f7938d2b5ce/userChrome.css#L560-L676
+
+```css
+/* Padding */
+:root {
+  --arrowpanel-menublank-padding: calc(var(--arrowpanel-menuicon-padding) * 2 + 8px) !important;
+  --arrowpanel-menuimageblank-padding: calc(var(--arrowpanel-menuitem-padding) - 2px) !important;
+  --arrowpanel-menuimageblank-padding-horizontal: calc(var(--arrowpanel-menublank-padding) - 2px) !important;
+}
+
+.subviewbutton > .toolbarbutton-text {
+  padding-inline-start: var(--arrowpanel-menuicon-padding) !important;
+}
+#panelMenu_bookmarksMenu .subviewbutton[disabled=true] .toolbarbutton-text,
+#appMenu_historyMenu     .subviewbutton[disabled=true] .toolbarbutton-text {
+  padding-inline-start: var(--arrowpanel-menublank-padding) !important;
+}
+#appMenu-proton-update-banner .toolbarbutton-text {
+  margin-inline-start: 0 !important;
+}
+
+#appMenu-multiView .subviewbutton::before,
+#appMenu-proton-update-banner::before {
+  display: -moz-inline-box;
+  margin-inline-end: var(--arrowpanel-menuicon-padding);
+  width:  16px !important;
+  height: 16px !important;
+}
+#appMenu-proton-update-banner {
+  margin-bottom: 2px !important;
+}
+#appMenu-proton-update-banner::before {
+  margin-inline-start: var(--arrowpanel-menuitem-padding) !important;
+}
+#appMenu-fxa-status2,
+#appMenu-zoom-controls2 {
+  align-items: center;
+  padding-top:    var(--arrowpanel-menuimageblank-padding) !important;
+  padding-bottom: var(--arrowpanel-menuimageblank-padding) !important;
+}
+#appMenu-zoom-controls2::before {
+  margin-inline-end: 0 !important;
+}
+
+/* Icons Color */
+#appMenu-multiView .subviewbutton::before,
+#appMenu-proton-update-banner::before,
+.subviewbutton > image {
+  fill: currentColor !important;
+  fill-opacity: var(--toolbarbutton-icon-fill-opacity) !important;
+  -moz-context-properties: fill !important;
+}
+
+/* Panel - Main */
+#appMenu-proton-update-banner::before {
+  content: url(chrome://browser/skin/whatsnew.svg);
+}
+#appMenu-fxa-status2::before { /* Don't exist img tag */
+  content: url(chrome://browser/skin/fxa/avatar-empty.svg);
+}
+#appMenu-fxa-status2[fxastatus=signedin]::before { /* Don't exist img tag */
+  display: none;
+}
+#appMenu-fxa-status2[fxastatus=signedin] #appMenu-fxa-label2::before {
+  /* url("https://profile.accounts.firefox.com/v1/avatar/a") */
+  content: '';
+  background-image: var(--avatar-image-url) !important;
+}
+
+#appMenu-new-tab-button2,           /* Seperate */
+#appMenu-passwords-button,          /* Seperate */
+#appMenu-extensions-themes-button,
+#appMenu-save-file-button2,         /* Seperate */
+#appMenu-find-button2,
+#appMenu-zoom-controls2,
+#appMenu-more-button2,              /* Seperate */
+#appMenu-help-button2,
+#appMenu-quit-button2               /* Seperate */ {
+  padding-inline-start: var(--arrowpanel-menuimageblank-padding-horizontal) !important;
+}
+
+#appMenu-new-window-button2 {
+  list-style-image: url(chrome://browser/skin/window.svg);
+}
+#appMenu-new-private-window-button2 {
+  list-style-image: url(chrome://browser/skin/privateBrowsing.svg);
+}
+
+#appMenu-bookmarks-button{
+  list-style-image: url(chrome://browser/skin/bookmark.svg);
+}
+#appMenu-history-button {
+  list-style-image: url(chrome://browser/skin/history.svg);
+}
+#appMenu-downloads-button {
+  list-style-image: url(chrome://browser/skin/downloads/downloads.svg);
+}
+
+#appMenu-print-button2 {
+  list-style-image: url(chrome://global/skin/icons/print.svg);
+}
+
+#appMenu-settings-button {
+  list-style-image: url(chrome://global/skin/icons/settings.svg);
+}
+```
