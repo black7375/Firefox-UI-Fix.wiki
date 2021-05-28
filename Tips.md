@@ -190,7 +190,10 @@ Replace https://github.com/black7375/Firefox-UI-Fix/blob/d989be1c59c4f8b862ff40c
 :root {
   --arrowpanel-menublank-padding: calc(var(--arrowpanel-menuicon-padding) * 2 + 8px) !important;
   --arrowpanel-menuimageblank-padding: calc(var(--arrowpanel-menuitem-padding) - 2px) !important;
-  --arrowpanel-menuimageblank-padding-horizontal: calc(var(--arrowpanel-menublank-padding) - 2px) !important;
+
+  /* Blank Menu Left Padding */
+  --arrowpanel-menuimageblank-padding-horizontal: calc(var(--arrowpanel-menublank-padding) - 3px) !important;
+  --arrowpanel-menuitemblank-padding: calc(var(--arrowpanel-menuitem-padding) + 1px) !important;
 }
 
 .subviewbutton > .toolbarbutton-text {
@@ -262,6 +265,8 @@ Replace https://github.com/black7375/Firefox-UI-Fix/blob/d989be1c59c4f8b862ff40c
 #appMenu-help-button2,
 #appMenu-quit-button2               /* Seperate */ {
   padding-inline-start: var(--arrowpanel-menuimageblank-padding-horizontal) !important;
+  padding-top: var(--arrowpanel-menuitemblank-padding) !important;
+  padding-bottom: var(--arrowpanel-menuitemblank-padding) !important;
 }
 
 #appMenu-new-window-button2 {
