@@ -52,7 +52,7 @@
 ```
 
 ## Tab Height like Photon
-Replace https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01dcce2df397439e02b4387/userChrome.css#L99-L107
+Replace https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01dcce2df397439e02b4387/userChrome.css#L99-L111
 
 ```css
 #TabsToolbar * {
@@ -67,6 +67,15 @@ Replace https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01dcce
 
 .tab-background, .tab-content {
   margin-top: 0 !important;
+}
+
+root:not([uidensity=rootuidensitytouch]) #tabs-newtab-button > .toolbarbutton-icon  {
+  padding-top: 8px !important;
+  padding-bottom: 8px !important;
+}
+
+:root #tabbrowser-arrowscrollbox {
+  --scrollbtn-vertical-padding: 3px;
 }
 ```
 
