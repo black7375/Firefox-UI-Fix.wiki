@@ -51,6 +51,21 @@
   }
 ```
 
+## Tab Height like Photon
+Replace https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01dcce2df397439e02b4387/userChrome.css#L99-L107
+
+```css
+.toolbar-items, .tabbrowser-tab {
+  max-height: 34px;
+}
+:root[uidensity=compact] .toolbar-items, .tabbrowser-tab {
+ max-height: 30px;
+}
+:root[uidensity=touch] .toolbar-items, .tabbrowser-tab {
+  max-height: 42px;
+}
+```
+
 ## Context Line like Photon
 
 ```css
@@ -106,25 +121,25 @@ Replace to https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01d
   display: block;
 }
 .tabbrowser-tab::after, .tabbrowser-tab::before {
-  border-left: 1px solid var(--lwt-background-tab-separator-color, currentColor);
-  margin-block: 5px 4px;
-  opacity: 0.3;
+  border-left: 1px solid var(--lwt-background-tab-separator-color, currentColor) !important;
+  margin-block: 5px 4px !important;
+  opacity: 0.3 !important;
 }
 .tabbrowser-tab::before {
-  margin-inline-start: -1px;
+  margin-inline-start: -1px !important;
 }
 
 :root[tabsintitlebar]:not([extradragspace]) #toolbar-menubar[autohide="true"] + #TabsToolbar .tabbrowser-tab::after, .tabbrowser-tab:hover::after, #tabbrowser-tabs:not([movingtab]) > #tabbrowser-arrowscrollbox > .tabbrowser-tab[beforehovered]::after, .tabbrowser-tab[multiselected]::after, #tabbrowser-tabs:not([movingtab]) > #tabbrowser-arrowscrollbox > .tabbrowser-tab[before-multiselected]::after {
-  margin-top: var(--tabs-top-border-width);
-  margin-bottom: 0;
+  margin-top: var(--tabs-top-border-width) !important;
+  margin-bottom: 0 !important;
 }
 
 /* Selected - Hide */
 #tabbrowser-tabs:not([movingtab]) > #tabbrowser-arrowscrollbox > .tabbrowser-tab[beforeselected-visible]::after, #tabbrowser-tabs[movingtab] > #tabbrowser-arrowscrollbox > .tabbrowser-tab[visuallyselected]::before, .tabbrowser-tab[visuallyselected]::after {
-  border-color: var(--tabs-border-color);
-  margin-top: 0;
-  margin-bottom: var(--tabs-navbar-shadow-size);
-  opacity: 1;
+  border-color: var(--tabs-border-color) !important;
+  margin-top: 0 !important;
+  margin-bottom: var(--tabs-navbar-shadow-size) !important;
+  opacity: 1 !imporant;
 }
 ```
 
