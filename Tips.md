@@ -260,13 +260,15 @@ Replace https://github.com/black7375/Firefox-UI-Fix/blob/d989be1c59c4f8b862ff40c
 #appMenu-extensions-themes-button,
 #appMenu-save-file-button2,         /* Seperate */
 #appMenu-find-button2,
-#appMenu-zoom-controls2,
 #appMenu-more-button2,              /* Seperate */
 #appMenu-help-button2,
 #appMenu-quit-button2               /* Seperate */ {
-  padding-inline-start: var(--arrowpanel-menuimageblank-padding-horizontal) !important;
+
   padding-top: var(--arrowpanel-menuitemblank-padding) !important;
   padding-bottom: var(--arrowpanel-menuitemblank-padding) !important;
+}
+#appMenu-zoom-controls2 {
+  padding-inline-start: var(--arrowpanel-menuimageblank-padding-horizontal) !important;
 }
 
 #appMenu-new-window-button2 {
