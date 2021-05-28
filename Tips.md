@@ -51,7 +51,19 @@
   }
 ```
 
-## Tab Height like Photon
+## System Accent Color
+- `-moz-accent-color`: Accent Color
+- `-moz-accent-color-foreground`: Accent Color with text color
+
+more info: https://github.com/Guerra24/Firefox-UWP-Style
+
+## Firefox in KDE
+`about:config` => `browser.tabs.drawInTitlebar` to `true`
+
+## Photon like Tab
+![Photon like Tabbar](https://user-images.githubusercontent.com/25581533/119920351-bb493b80-bf5b-11eb-8d51-1ee2bba27a1e.png)
+
+### Tab Height like Photon
 Replace https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01dcce2df397439e02b4387/userChrome.css#L99-L111
 
 ```css
@@ -79,7 +91,7 @@ root:not([uidensity=rootuidensitytouch]) #tabs-newtab-button > .toolbarbutton-ic
 }
 ```
 
-## Context Line like Photon
+### Context Line like Photon
 
 ```css
 .tab-context-line {
@@ -112,7 +124,7 @@ root:not([uidensity=rootuidensitytouch]) #tabs-newtab-button > .toolbarbutton-ic
 }
 ```
 
-## Right Angle Tab Shape like Photon
+### Right Angle Tab Shape like Photon
 
 ```
 :root {
@@ -124,7 +136,7 @@ root:not([uidensity=rootuidensitytouch]) #tabs-newtab-button > .toolbarbutton-ic
 and remove Bottom rounded corner
 https://github.com/black7375/Firefox-UI-Fix/blob/00b7d9fc123060a7448ad37f714c5242996de5b5/userChrome.css#L167-L204
 
-## Tab Divide Line(seperator) like Photon
+### Tab Divide Line(seperator) like Photon
 
 Replace to https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01dcce2df397439e02b4387/userChrome.css#L222-L259
 
@@ -155,12 +167,3 @@ Replace to https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01d
   opacity: 1 !imporant;
 }
 ```
-
-## System Accent Color
-- `-moz-accent-color`: Accent Color
-- `-moz-accent-color-foreground`: Accent Color with text color
-
-more info: https://github.com/Guerra24/Firefox-UWP-Style
-
-## Firefox in KDE
-`about:config` => `browser.tabs.drawInTitlebar` to `true`
