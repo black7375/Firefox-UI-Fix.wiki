@@ -63,6 +63,15 @@ more info: https://github.com/Guerra24/Firefox-UWP-Style
 ## Photon like Tab
 ![Photon like Tabbar](https://user-images.githubusercontent.com/25581533/119920351-bb493b80-bf5b-11eb-8d51-1ee2bba27a1e.png)
 
+### Tab Width like Photon
+Replace https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01dcce2df397439e02b4387/userChrome.css#L81-L83
+
+```css
+.tabbrowser-tab[fadein]:not([pinned]):not([style*="max-width"]) {
+  max-width: 225px !important;
+}
+```
+
 ### Tab Height like Photon
 Replace https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01dcce2df397439e02b4387/userChrome.css#L99-L111
 
