@@ -24,6 +24,11 @@
 - Emacs
 - HighContrast
 
+## Panel
+![firefox_proton_my_panel](https://user-images.githubusercontent.com/25581533/118402352-1e33fc00-b659-11eb-89fc-3cb38207fe39.png)
+![firefox_proton_my_panel2](https://user-images.githubusercontent.com/25581533/118403040-1cb80300-b65c-11eb-9c01-cbc1a3955922.png)
+
+
 ## Density
 
 ![firefox_proton_my_density_compact](https://user-images.githubusercontent.com/25581533/117535848-3667a380-afe7-11eb-83d6-116015dc8aa2.png)
@@ -34,10 +39,6 @@
 - Compact
 - Normal
 - Touch
-
-## Panel
-![firefox_proton_my_panel](https://user-images.githubusercontent.com/25581533/118402352-1e33fc00-b659-11eb-89fc-3cb38207fe39.png)
-![firefox_proton_my_panel2](https://user-images.githubusercontent.com/25581533/118403040-1cb80300-b65c-11eb-9c01-cbc1a3955922.png)
 
 ## Tab State Comparison
 - Photon (Ver 88)
