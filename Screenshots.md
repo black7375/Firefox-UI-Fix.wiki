@@ -30,15 +30,14 @@
 
 
 ## Density
+- Compact
+- Normal
+- Touch
 
 ![lepton_density_compact](https://user-images.githubusercontent.com/25581533/120058912-6847b500-c03d-11eb-9e6b-5020c275402d.png)
 ![lepton_density_normal](https://user-images.githubusercontent.com/25581533/120058918-7bf31b80-c03d-11eb-8a27-f561815663e0.png)
 ![lepton_density_touch](https://user-images.githubusercontent.com/25581533/120058922-87dedd80-c03d-11eb-88b5-cf4a9c3a5f08.png)
 
-
-- Compact
-- Normal
-- Touch
 
 ## Tab State Comparison
 - Photon (Ver 88)
