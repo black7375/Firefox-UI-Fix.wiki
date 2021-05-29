@@ -38,3 +38,13 @@
 ## Panel
 ![firefox_proton_my_panel](https://user-images.githubusercontent.com/25581533/118402352-1e33fc00-b659-11eb-89fc-3cb38207fe39.png)
 ![firefox_proton_my_panel2](https://user-images.githubusercontent.com/25581533/118403040-1cb80300-b65c-11eb-9c01-cbc1a3955922.png)
+
+## Tab State Comparison
+- Photon (Ver 88)
+- Proron (Ver 89+)
+- Lepton (This Project)
+
+![Tab State Photon, Proton, Lepton 0](https://user-images.githubusercontent.com/25581533/120058390-10f41580-c03a-11eb-83db-4761c11178ac.png)
+![Tab State Photon, Proton, Lepton 1](https://user-images.githubusercontent.com/25581533/120058389-105b7f00-c03a-11eb-9447-685c0bd2a193.png)
+![Tab State Photon, Proton, Lepton 2](https://user-images.githubusercontent.com/25581533/120058388-105b7f00-c03a-11eb-81ee-6692c4595611.png)
+![Tab State Photon, Proton, Lepton 3](https://user-images.githubusercontent.com/25581533/120058387-0e91bb80-c03a-11eb-8ba1-bfd28f97b667.png)
