@@ -25,15 +25,15 @@
 - HighContrast
 
 ## Panel
-![firefox_proton_my_panel](https://user-images.githubusercontent.com/25581533/118402352-1e33fc00-b659-11eb-89fc-3cb38207fe39.png)
-![firefox_proton_my_panel2](https://user-images.githubusercontent.com/25581533/118403040-1cb80300-b65c-11eb-9c01-cbc1a3955922.png)
+![lepton_panel0](https://user-images.githubusercontent.com/25581533/118402352-1e33fc00-b659-11eb-89fc-3cb38207fe39.png)
+![lepton_panel1](https://user-images.githubusercontent.com/25581533/118403040-1cb80300-b65c-11eb-9c01-cbc1a3955922.png)
 
 
 ## Density
 
-![firefox_proton_my_density_compact](https://user-images.githubusercontent.com/25581533/117535848-3667a380-afe7-11eb-83d6-116015dc8aa2.png)
-![firefox_proton_my_density_normal](https://user-images.githubusercontent.com/25581533/117535850-3798d080-afe7-11eb-82dc-610b4523927f.png)
-![firefox_proton_my_density_touch](https://user-images.githubusercontent.com/25581533/117535851-38316700-afe7-11eb-842a-bdf7cacd6395.png)
+![lepton_density_compact](https://user-images.githubusercontent.com/25581533/120058912-6847b500-c03d-11eb-9e6b-5020c275402d.png)
+![lepton_density_normal](https://user-images.githubusercontent.com/25581533/120058918-7bf31b80-c03d-11eb-8a27-f561815663e0.png)
+![lepton_density_touch](https://user-images.githubusercontent.com/25581533/120058922-87dedd80-c03d-11eb-88b5-cf4a9c3a5f08.png)
 
 
 - Compact
