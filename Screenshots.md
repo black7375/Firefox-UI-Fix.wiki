@@ -45,7 +45,7 @@
 - Proron (Ver 89+)
 - Lepton (This Project)
 
-![Tab State Photon, Proton, Lepton 0](https://user-images.githubusercontent.com/25581533/120058390-10f41580-c03a-11eb-83db-4761c11178ac.png)
-![Tab State Photon, Proton, Lepton 1](https://user-images.githubusercontent.com/25581533/120058389-105b7f00-c03a-11eb-9447-685c0bd2a193.png)
-![Tab State Photon, Proton, Lepton 2](https://user-images.githubusercontent.com/25581533/120058388-105b7f00-c03a-11eb-81ee-6692c4595611.png)
-![Tab State Photon, Proton, Lepton 3](https://user-images.githubusercontent.com/25581533/120058387-0e91bb80-c03a-11eb-8ba1-bfd28f97b667.png)
+![Tab State Photon, Proton, Lepton 0](https://user-images.githubusercontent.com/25581533/120058603-99bf8100-c03b-11eb-841f-78cb9c02283e.png)
+![Tab State Photon, Proton, Lepton 1](https://user-images.githubusercontent.com/25581533/120058601-9926ea80-c03b-11eb-9a36-ee88220f92d2.png)
+![Tab State Photon, Proton, Lepton 2](https://user-images.githubusercontent.com/25581533/120058597-97f5bd80-c03b-11eb-81af-c2728c2da930.png)
+![Tab State Photon, Proton, Lepton 3](https://user-images.githubusercontent.com/25581533/120058604-99bf8100-c03b-11eb-8cd8-f208ae774c4a.png)
