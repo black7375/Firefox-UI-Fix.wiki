@@ -4,6 +4,12 @@
 ## Firefox in KDE
 `about:config` => `browser.tabs.drawInTitlebar` to `true`
 
+## System Accent Color
+- `-moz-accent-color`: Accent Color
+- `-moz-accent-color-foreground`: Accent Color with text color
+
+more info: https://github.com/Guerra24/Firefox-UWP-Style
+
 ## Audio Label Show
 **Before - After**
 
@@ -85,12 +91,6 @@ Replace Target: https://github.com/black7375/Firefox-UI-Fix/blob/5858485e367106c
     text-align: right;
   }
 ```
-
-## System Accent Color
-- `-moz-accent-color`: Accent Color
-- `-moz-accent-color-foreground`: Accent Color with text color
-
-more info: https://github.com/Guerra24/Firefox-UWP-Style
 
 ## Remove Closed Button at Pinned Tab
 **Before - After**
