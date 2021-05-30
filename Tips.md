@@ -42,8 +42,15 @@ And Remove These Codes:
 - https://github.com/black7375/Firefox-UI-Fix/blob/157b7446cbac2c19d6c14508c18c0480261542ea/userChrome.css#L500-L514
 
 ## Account Panel Layout
+**Original**
+
+![Account Panel Original](https://user-images.githubusercontent.com/25581533/120108306-265d6280-c154-11eb-8a20-0d8ebe64184a.png)
+
+Replace Target: https://github.com/black7375/Firefox-UI-Fix/blob/5858485e367106cc74bf36662d020038af88867f/userChrome.css#L685-L689
 
 **Image to right**
+
+![Image to right](https://user-images.githubusercontent.com/25581533/120108311-2b221680-c154-11eb-97f2-e4b6a5fd47c3.png)
 ```css
   #fxa-menu-avatar {
     display: -moz-inline-box !important;
@@ -53,6 +60,8 @@ And Remove These Codes:
 ```
 
 **Text to right**
+
+![Text to Right](https://user-images.githubusercontent.com/25581533/120108331-39703280-c154-11eb-9a8a-ccf67b3fbbf5.png)
 ```css
   #fxa-menu-avatar {
     display: -moz-inline-box !important;
@@ -64,6 +73,8 @@ And Remove These Codes:
 ```
 
 **Both to right**
+
+![Both to Right](https://user-images.githubusercontent.com/25581533/120108325-35441500-c154-11eb-8470-0f9ae6296c1b.png)
 ```css
   #fxa-menu-avatar {
     display: -moz-inline-box !important;
