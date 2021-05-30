@@ -1,6 +1,9 @@
 ## Activate Compact Mode
 `about:config` => `browser.compactmode.show` to `true`
 
+## Firefox in KDE
+`about:config` => `browser.tabs.drawInTitlebar` to `true`
+
 ## Audio Label Show
 **Before - After**
 
@@ -79,6 +82,13 @@ And Remove These Codes:
 more info: https://github.com/Guerra24/Firefox-UWP-Style
 
 ## Remove Closed Button at Pinned Tab
+**Before - After**
+
+![Close Button](https://user-images.githubusercontent.com/25581533/120107795-e4332180-c151-11eb-88df-80bfaba365b6.png)
+![Close Button Removed](https://user-images.githubusercontent.com/77958663/119453060-9d1be980-bd69-11eb-8217-4279b260ad5e.png)
+
+**Apply**
+
 Remove this code
 - https://github.com/black7375/Firefox-UI-Fix/blob/5858485e367106cc74bf36662d020038af88867f/userChrome.css#L390-L434
 - https://github.com/black7375/Firefox-UI-Fix/blob/5858485e367106cc74bf36662d020038af88867f/userChrome.css#L390-L467
@@ -88,15 +98,19 @@ or Refer this
 
 ## Remove Panel Animation
 
+**Before - After**
+
+![Penel Animation](https://user-images.githubusercontent.com/25581533/120108041-ef3a8180-c152-11eb-8bb4-358f3b63f8be.gif)
+![Panel Animation Removed](https://user-images.githubusercontent.com/25581533/120108042-f06bae80-c152-11eb-9b1d-94f1355b5571.gif)
+
+**Apply**
+
 Add Follow code
 ```css
 :root {
   --panelui-subview-transition-duration: 1ms !important; /* Disable top right corner menu sliding animation (0ms will not work!) */
 }
 ```
-
-## Firefox in KDE
-`about:config` => `browser.tabs.drawInTitlebar` to `true`
 
 ## Photon like Tab
 You can just use https://github.com/black7375/Firefox-UI-Fix/tree/photon-like-tab
@@ -219,6 +233,7 @@ Replace to https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01d
 
 ## Photon like Panel
 You can just use https://github.com/black7375/Firefox-UI-Fix/tree/photon-like-panel
+
 ![photon like panel](https://user-images.githubusercontent.com/25581533/119942659-9ff12700-bf81-11eb-832f-8de2601baf84.png)
 
 Replace https://github.com/black7375/Firefox-UI-Fix/blob/d989be1c59c4f8b862ff40cc6e0d9f7938d2b5ce/userChrome.css#L560-L676
