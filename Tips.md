@@ -57,6 +57,23 @@ Replace https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01dcce
 
 more info: https://github.com/Guerra24/Firefox-UWP-Style
 
+## Remove Closed Button at Pinned Tab
+Remove this code
+- https://github.com/black7375/Firefox-UI-Fix/blob/5858485e367106cc74bf36662d020038af88867f/userChrome.css#L390-L434
+- https://github.com/black7375/Firefox-UI-Fix/blob/5858485e367106cc74bf36662d020038af88867f/userChrome.css#L390-L467
+
+or Refer this
+- https://github.com/black7375/Firefox-UI-Fix/compare/hide-closebutton-at-pinned
+
+## Remove Panel Animation
+
+Add Follow code
+```css
+:root {
+  --panelui-subview-transition-duration: 1ms !important; /* Disable top right corner menu sliding animation (0ms will not work!) */
+}
+```
+
 ## Firefox in KDE
 `about:config` => `browser.tabs.drawInTitlebar` to `true`
 
