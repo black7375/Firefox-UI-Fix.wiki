@@ -16,7 +16,7 @@
 
 **More Tested Themes**
 - [Vivaldi Fox](https://addons.mozilla.org/en-US/firefox/addon/vivaldifox/)
-- [Photon Colors[(https://addons.mozilla.org/en-US/firefox/addon/photon-colors/)
+- [Photon Colors](https://addons.mozilla.org/en-US/firefox/addon/photon-colors/)
 - [Google Chrome Dark](https://addons.mozilla.org/en-US/firefox/addon/google-chrome-dark/)
 
 **More Tested GTK Themes**
