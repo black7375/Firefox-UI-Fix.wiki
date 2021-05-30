@@ -2,6 +2,13 @@
 `about:config` => `browser.compactmode.show` to `true`
 
 ## Audio Label Show
+**Before - After**
+
+![No Audio Label](https://user-images.githubusercontent.com/25581533/120107145-5eae7200-c14f-11eb-919b-dae24922e084.png)
+![Show Audio Label](https://user-images.githubusercontent.com/25581533/120107276-f8761f00-c14f-11eb-9655-2f7cef887b95.png)
+
+**Apply**
+
 Replace https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01dcce2df397439e02b4387/userChrome.css#L281-L283
 
 ```css
@@ -11,11 +18,25 @@ Replace https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01dcce
 ```
 
 ## Always Show Tab Icon
+**Before - After**
+
+![No Tab Icon](https://user-images.githubusercontent.com/25581533/120106503-aa135100-c14c-11eb-89b1-521ec1f44917.png)
+![Always Tab Icon](https://user-images.githubusercontent.com/25581533/120107026-d3cd7780-c14e-11eb-97f7-e05cb5ee8716.png)
+
+**Apply**
+
+
 ```css
-.tab-close-button[pinned], #tabbrowser-tabs[closebuttons="activetab"] > #tabbrowser-arrowscrollbox > .tabbrowser-tab > .tab-stack > .tab-content > .tab-close-button:not([selected="true"]), .tab-icon-pending:not([pendingicon]), .tab-icon-pending[busy], .tab-icon-pending[pinned], .tab-icon-image:not([src], [pinned], [crashed], [pictureinpicture])[selected], .tab-icon-image:not([src], [pinned], [crashed], [sharing], [pictureinpicture]), .tab-icon-image[busy], .tab-throbber:not([busy]), .tab-icon-sound:not([soundplaying], [muted], [activemedia-blocked], [pictureinpicture]), .tab-icon-sound[pinned], .tab-sharing-icon-overlay, .tab-icon-overlay {
+#tabbrowser-tabs[closebuttons="activetab"] > #tabbrowser-arrowscrollbox > .tabbrowser-tab > .tab-stack > .tab-content > .tab-close-button:not([selected="true"]), .tab-icon-pending:not([pendingicon]), .tab-icon-pending[busy], .tab-icon-pending[pinned], .tab-icon-image:not([src], [pinned], [crashed], [pictureinpicture])[selected], .tab-icon-image:not([src], [pinned], [crashed], [sharing], [pictureinpicture]), .tab-icon-image[busy], .tab-throbber:not([busy]), .tab-icon-sound:not([soundplaying], [muted], [activemedia-blocked], [pictureinpicture]), .tab-icon-sound[pinned], .tab-sharing-icon-overlay, .tab-icon-overlay {
   display: -moz-inline-box;
 }
 ```
+
+And Remove These Codes:
+- https://github.com/black7375/Firefox-UI-Fix/blob/157b7446cbac2c19d6c14508c18c0480261542ea/userChrome.css#L353-L360
+- https://github.com/black7375/Firefox-UI-Fix/blob/157b7446cbac2c19d6c14508c18c0480261542ea/userChrome.css#L480
+- https://github.com/black7375/Firefox-UI-Fix/blob/157b7446cbac2c19d6c14508c18c0480261542ea/userChrome.css#L493-L495
+- https://github.com/black7375/Firefox-UI-Fix/blob/157b7446cbac2c19d6c14508c18c0480261542ea/userChrome.css#L500-L514
 
 ## Account Panel Layout
 
