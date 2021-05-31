@@ -1,14 +1,23 @@
-## Activate Compact Mode
-`about:config` => `browser.compactmode.show` to `true`
-
-## Firefox in KDE
-`about:config` => `browser.tabs.drawInTitlebar` to `true`
-
 ## System Accent Color
 - `-moz-accent-color`: Accent Color
 - `-moz-accent-color-foreground`: Accent Color with text color
 
 more info: https://github.com/Guerra24/Firefox-UWP-Style
+
+## Activate Compact Mode
+`about:config` => `browser.compactmode.show` to `true`
+
+## Firefox in KDE
+
+**Before - After**
+
+![Title Bar](https://user-images.githubusercontent.com/25581533/120124803-8cbea100-c1a5-11eb-8934-99d4355c1a85.png)
+![Tabs drawin Title Bar](https://user-images.githubusercontent.com/25581533/120124809-947e4580-c1a5-11eb-8326-7124069cac94.png)
+
+
+**Apply**
+
+`about:config` => `browser.tabs.drawInTitlebar` to `true`
 
 ## Audio Label Show
 **Before - After**
