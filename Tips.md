@@ -4,9 +4,6 @@
 
 more info: https://github.com/Guerra24/Firefox-UWP-Style
 
-## Activate Compact Mode
-`about:config` => `browser.compactmode.show` to `true`
-
 ## Firefox in KDE
 
 **Before - After**
