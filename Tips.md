@@ -146,28 +146,38 @@ Replace https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01dcce
 Replace https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01dcce2df397439e02b4387/userChrome.css#L99-L111
 
 ```css
-#TabsToolbar * {
-  max-height: 34px !important;
-}
-:root[uidensity=compact] #TabsToolbar * {
- max-height: 30px !important;
-}
-:root[uidensity=touch] #TabsToolbar * {
-  max-height: 42px !important;
-}
+  #TabsToolbar {
+    --toolbarbutton-inner-padding: 8px; /* Original: calc((var(--tab-min-height) - 16px) / 2) = 10px */
+  }
 
-.tab-background, .tab-content {
-  margin-top: 0 !important;
-}
+  /* Toolbar Height */
+  #TabsToolbar
+  .toolbar-items, .tabbrowser-tab,
+  .titlebar-buttonbox-container {
+    max-height: 34px !important;
+  }
 
-root:not([uidensity=rootuidensitytouch]) #tabs-newtab-button > .toolbarbutton-icon  {
-  padding-top: 8px !important;
-  padding-bottom: 8px !important;
-}
+  :root[uidensity=compact] #TabsToolbar,
+  :root[uidensity=compact] .toolbar-items, .tabbrowser-tab
+  :root[uidensity=compact] .titlebar-buttonbox-container {
+    max-height: 30px !important;
+  }
+  :root[uidensity=touch] #TabsToolbar,
+  :root[uidensity=touch] .toolbar-items, .tabbrowser-tab
+  :root[uidensity=touch] .titlebar-buttonbox-container {
+    max-height: 42px !important;
+  }
 
-:root #tabbrowser-arrowscrollbox {
-  --scrollbtn-vertical-padding: 3px;
-}
+  /* Top Margin */
+  .tab-background, .tab-content {
+    margin-top: 0 !important;
+  }
+
+  /* New Tab Icon - Size Fix */
+  :root:not([uidensity=touch]) #tabs-newtab-button > .toolbarbutton-icon  {
+    padding-top: 8px !important;
+    padding-bottom: 8px !important;
+  }
 ```
 
 ### Context Line like Photon
