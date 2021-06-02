@@ -244,7 +244,7 @@ Replace to https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01d
   border-color: var(--tabs-border-color) !important;
   margin-top: 0 !important;
   margin-bottom: var(--tabs-navbar-shadow-size) !important;
-  opacity: 1 !imporant;
+  opacity: 1 !important;
 }
 ```
 
