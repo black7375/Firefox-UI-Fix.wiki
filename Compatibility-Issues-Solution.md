@@ -49,7 +49,7 @@ Try to add `box-shadow`
 ## Panel text cut off in some language
 ![Panel text cut off](https://user-images.githubusercontent.com/47362439/120897219-f2a4a000-c65f-11eb-8feb-08ea4463e8af.png)
 
-Add this code #28 #40
+Add this code [#28](https://github.com/black7375/Firefox-UI-Fix/issues/28) [#40](https://github.com/black7375/Firefox-UI-Fix/pull/40)
 ```css
   /** Panel - View ************************************************************/
   :root #appMenu-popup panelview {
