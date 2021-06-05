@@ -45,3 +45,14 @@ Try to add `box-shadow`
     box-shadow: 0 0 1px 0 color-mix(in srgb, currentColor 60%, transparent);
   }
 ```
+
+## Panel text cut off in some language
+![Panel text cut off](https://user-images.githubusercontent.com/47362439/120897219-f2a4a000-c65f-11eb-8feb-08ea4463e8af.png)
+
+Add this code #28 #40
+```css
+  /** Panel - View ************************************************************/
+  :root #appMenu-popup panelview {
+    width: 25em !important; /* can modify panel width, Original: 22.5em */
+  }
+```
