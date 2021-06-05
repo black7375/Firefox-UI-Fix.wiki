@@ -1,3 +1,16 @@
+## 0. Choose Lepton's Distribution
+
+- [Original Lepton](https://github.com/black7375/Firefox-UI-Fix): Take full advantage of Proton's strengths.
+- [Lepton's photon style](https://github.com/black7375/Firefox-UI-Fix/tree/photon-style): Lepton’s photon styled is preserve Photon like Tab, Panel style.
+
+![Original Lepton Design](https://user-images.githubusercontent.com/25581533/119774062-20942280-beb1-11eb-80aa-c18dd52f18d7.png)
+
+(Lepton's design :arrow_up:)
+
+![Lepton's photon styled](https://user-images.githubusercontent.com/25581533/120091976-41ea4e00-c0ff-11eb-88ca-a204cfcebe72.png)
+
+(Lepton's Photon styled design :arrow_up:)
+
 ## 1. Find Profile Directory.
 
 **1.1 Go to `about:support`**
