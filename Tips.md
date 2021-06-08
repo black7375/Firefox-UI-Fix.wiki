@@ -54,6 +54,8 @@ And Remove These Codes:
 - https://github.com/black7375/Firefox-UI-Fix/blob/157b7446cbac2c19d6c14508c18c0480261542ea/userChrome.css#L500-L514
 
 or Using this addon
+
+![favioli](https://user-images.githubusercontent.com/25581533/121150744-4fa47f80-c833-11eb-875a-8addbab9d313.png)
 - https://addons.mozilla.org/en-US/firefox/addon/favioli/
 
 ## Account Panel Layout
