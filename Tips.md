@@ -58,6 +58,17 @@ or Using this addon
 ![favioli](https://user-images.githubusercontent.com/25581533/121150744-4fa47f80-c833-11eb-875a-8addbab9d313.png)
 - https://addons.mozilla.org/en-US/firefox/addon/favioli/
 
+## Restore Megabar
+**Before - After**
+
+![Current Megabar](https://user-images.githubusercontent.com/25581533/121616225-03835600-ca52-11eb-854c-f238f81c1db3.png)
+![Restore Megabar](https://user-images.githubusercontent.com/25581533/121616280-21e95180-ca52-11eb-9a85-4386acf1bfd7.png)
+
+**Apply**
+
+Use this code:
+- https://github.com/WesleyBranton/Remove-Firefox-Megabar/blob/master/remove_megabar.css
+
 ## Account Panel Layout
 **Original**
 
