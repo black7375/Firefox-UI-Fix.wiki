@@ -88,9 +88,9 @@ vbox.tab-label-container .tab-text.tab-label{
   overflow:hidden;
 }
 
-.tab-close-button {
+.tab-label-container:not([textoverflow]) + .tab-close-button {
   width: unset !important;
-  padding-inline-start: 7px !important;
+  padding-inline-start:  7px !important;
 }
 ```
 
