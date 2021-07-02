@@ -69,6 +69,33 @@ or Using this addon
 Use this code:
 - https://github.com/WesleyBranton/Remove-Firefox-Megabar/blob/master/remove_megabar.css
 
+## Center Tab Label
+
+**Before - After**
+
+![original label](https://user-images.githubusercontent.com/25581533/124237128-b94c3c80-db06-11eb-8dee-3f15210c4d2e.png)
+![centered label](https://user-images.githubusercontent.com/25581533/124236130-a127ed80-db05-11eb-9f8a-9233c34a0d21.png)
+
+**Apply**
+
+Use this code:
+```css
+vbox.tab-label-container {
+  display: grid;
+  justify-items: safe center;
+}
+vbox.tab-label-container .tab-text.tab-label{
+  overflow:hidden;
+}
+
+.tab-close-button {
+  width: unset !important;
+  padding-inline-start: 7px !important;
+}
+```
+
+Refer: [issue #71](https://github.com/black7375/Firefox-UI-Fix/issues/71)
+
 ## Account Panel Layout
 **Original**
 
