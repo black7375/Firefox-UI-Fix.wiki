@@ -80,11 +80,11 @@ Use this code:
 
 Use this code:
 ```css
-vbox.tab-label-container {
+.tab-label-container {
   display: grid;
   justify-items: safe center;
 }
-vbox.tab-label-container .tab-text.tab-label{
+.tab-text.tab-label{
   overflow:hidden;
 }
 
