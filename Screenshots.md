@@ -28,6 +28,9 @@
 - Emacs
 - HighContrast
 
+windows 7
+![lepton_windows7](https://user-images.githubusercontent.com/25581533/124352702-7fa43000-dbf1-11eb-9e39-ee6e6e5d0f75.png)
+
 ## Panel
 ![lepton_panel0](https://user-images.githubusercontent.com/25581533/118402352-1e33fc00-b659-11eb-89fc-3cb38207fe39.png)
 ![lepton_panel1](https://user-images.githubusercontent.com/25581533/118403040-1cb80300-b65c-11eb-9c01-cbc1a3955922.png)
