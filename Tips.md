@@ -51,10 +51,8 @@ Replace https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01dcce
 ```
 
 And Remove These Codes:
-- https://github.com/black7375/Firefox-UI-Fix/blob/157b7446cbac2c19d6c14508c18c0480261542ea/userChrome.css#L353-L360
-- https://github.com/black7375/Firefox-UI-Fix/blob/157b7446cbac2c19d6c14508c18c0480261542ea/userChrome.css#L480
-- https://github.com/black7375/Firefox-UI-Fix/blob/157b7446cbac2c19d6c14508c18c0480261542ea/userChrome.css#L493-L495
-- https://github.com/black7375/Firefox-UI-Fix/blob/157b7446cbac2c19d6c14508c18c0480261542ea/userChrome.css#L500-L514
+- https://github.com/black7375/Firefox-UI-Fix/blob/0d66cad49bbb28226daf82e7d608a52749284b60/userChrome.css#L549-L556
+- https://github.com/black7375/Firefox-UI-Fix/blob/0d66cad49bbb28226daf82e7d608a52749284b60/userChrome.css#L634-L648
 
 or Using this addon
 
