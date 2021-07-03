@@ -33,6 +33,9 @@ Replace https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01dcce
 ```
 
 ## Always Show Tab Icon
+
+- Sample site: https://www.phoronix.com/forums/
+
 **Before - After**
 
 ![No Tab Icon](https://user-images.githubusercontent.com/25581533/120106503-aa135100-c14c-11eb-89b1-521ec1f44917.png)
