@@ -91,6 +91,11 @@ First use this code: https://github.com/MrOtherGuy/firefox-csshacks/blob/master/
 
 And also use this code:
 ```css
+/* Navigator toolbox bottom border */
+#navigator-toolbox {
+  border-bottom: 1px solid var(--toolbar-bgcolor) !important; /* Original: 1px solid var(--chrome-content-separator-color); */
+}
+
 /* Customized https://github.com/MrOtherGuy/firefox-csshacks/blob/master/chrome/window_control_placeholder_support.css */
 
 :root[tabsintitlebar] {
