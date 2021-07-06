@@ -79,21 +79,7 @@ Use this code:
 
 **Apply**
 
-Use this code:
-```css
-.tab-label-container {
-  display: grid;
-  justify-items: safe center;
-}
-.tab-text.tab-label{
-  overflow:hidden;
-}
-
-.tab-label-container:not([textoverflow]) + .tab-close-button {
-  width: unset !important;
-  padding-inline-start:  7px !important;
-}
-```
+Use this code: https://github.com/MrOtherGuy/firefox-csshacks/blob/master/chrome/centered_tab_label.css
 
 Refer: [issue #71](https://github.com/black7375/Firefox-UI-Fix/issues/71)
 
