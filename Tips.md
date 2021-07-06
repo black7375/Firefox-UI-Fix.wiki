@@ -83,6 +83,49 @@ Use this code: https://github.com/MrOtherGuy/firefox-csshacks/blob/master/chrome
 
 Refer: [issue #71](https://github.com/black7375/Firefox-UI-Fix/issues/71)
 
+## Tabs on bottom
+
+**Apply**
+
+First use this code: https://github.com/MrOtherGuy/firefox-csshacks/blob/master/chrome/tabs_on_bottom.css
+
+And also use this code:
+```css
+/* Customized https://github.com/MrOtherGuy/firefox-csshacks/blob/master/chrome/window_control_placeholder_support.css */
+
+:root[tabsintitlebar]{
+  --uc-window-control-width: 84px;         /* Same as  .titlebar-buttonbox-container      -  Space reserved for window controls */
+  --uc-window-drag-space-width: 30px;  /* Same as .titlebar-spacer[type="pre-tabs"]  - Extra space reserved on both sides of the nav-bar to be able to drag the window */
+}
+:root[tabsintitlebar][sizemode="maximized"] {
+   --uc-window-control-width: 109px;   /* Same as .titlebar-buttonbox-container + .titlebar-spacer[type="post-tabs"] */
+  --uc-window-drag-space-width: 0px; /* Same as .titlebar-spacer[type="pre-tabs"] +  .titlebar-spacer[type="post-tabs"]'s border */
+}
+
+:root[sizemode="fullscreen"] .titlebar-buttonbox-container{ display: none !important }
+:root[sizemode="fullscreen"] #window-controls{
+  position: fixed;
+  display: flex;
+  top: 0;
+  right:0;
+  height: 40px;
+}
+:root[uidensity="compact"][sizemode="fullscreen"] #window-controls{ height: 32px }
+#nav-bar{
+  border-inline: var(--uc-window-drag-space-width,0px) solid var(--toolbar-bgcolor);
+  border-inline-style: solid !important;
+  border-right-width: calc(var(--uc-window-control-width,0px) + var(--uc-window-drag-space-width,0px));
+}
+
+/* Use this pref to check Mac OS where window controls are on left */
+/* This pref defaults to true on Mac and doesn't actually do anything on other platforms. So if your system has window controls on LEFT side you can set the pref to true */
+@supports -moz-bool-pref("layout.css.osx-font-smoothing.enabled"){
+  :root{ --uc-window-control-width: 72px; }
+  :root[tabsintitlebar="true"]:not([inFullscreen]) #nav-bar{
+    border-inline-width: calc(var(--uc-window-control-width,0px) + var(--uc-window-drag-space-width,0px)) var(--uc-window-drag-space-width,0px)
+  }
+```
+
 ## Account Panel Layout
 **Original**
 
