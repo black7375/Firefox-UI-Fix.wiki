@@ -2,6 +2,7 @@
 
 - [Original Lepton](https://github.com/black7375/Firefox-UI-Fix): Take full advantage of Proton's strengths.
 - [Lepton's photon style](https://github.com/black7375/Firefox-UI-Fix/tree/photon-style): Lepton’s photon styled is preserve Photon like Tab, Panel style.
+- [Lepton's proton style](https://github.com/black7375/Firefox-UI-Fix/tree/proton-style): Lepton’s proton styled is preserve Proton like Tab.
 
 ![Original Lepton Design](https://user-images.githubusercontent.com/25581533/119774062-20942280-beb1-11eb-80aa-c18dd52f18d7.png)
 
@@ -10,6 +11,10 @@
 ![Lepton's photon styled](https://user-images.githubusercontent.com/25581533/120091976-41ea4e00-c0ff-11eb-88ca-a204cfcebe72.png)
 
 (Lepton's Photon styled design :arrow_up:)
+
+![Lepton's proton styled](https://user-images.githubusercontent.com/25581533/127980993-5c532856-0c1c-4548-b310-9495df246d16.png)
+
+(Lepton's Proton styled design :arrow_up:)
 
 ## 1. Find Profile Directory.
 
