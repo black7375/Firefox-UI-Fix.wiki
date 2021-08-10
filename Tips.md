@@ -4,6 +4,11 @@
 
 more info: https://github.com/Guerra24/Firefox-UWP-Style
 
+## Photon Icons
+
+Search & replace from
+- https://github.com/FirefoxUX/photon-icons
+
 ## Firefox in KDE
 
 **Before - After**
