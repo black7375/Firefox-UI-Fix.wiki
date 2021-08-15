@@ -197,6 +197,23 @@ Remove this code
 or Refer this
 - https://github.com/black7375/Firefox-UI-Fix/compare/hide-closebutton-at-pinned
 
+## Remove Panel Strip
+
+**Before - After**
+
+![Panel Strip](https://user-images.githubusercontent.com/15121782/129254488-32e4564b-0d8b-474f-a176-9fabb2bfad38.png)
+![Panel Strip Removed](https://user-images.githubusercontent.com/15121782/129254708-309a829a-42ec-4539-80cf-5b112c98fde2.png)
+
+**Apply**
+
+```css
+#appMenu-fxa-separator {
+  display: none;
+}
+```
+
+Releate: [#148](https://github.com/black7375/Firefox-UI-Fix/issues/148), [#33](https://github.com/black7375/Firefox-UI-Fix/issues/33)
+
 ## Remove Panel Animation
 
 **Before - After**
