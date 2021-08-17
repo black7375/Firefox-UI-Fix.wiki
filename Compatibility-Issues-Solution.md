@@ -67,3 +67,14 @@ Add this code [#99](https://github.com/black7375/Firefox-UI-Fix/issues/99)
     box-shadow: none !important;
   }
 ```
+
+## Header's background image rate(2500px >=)
+
+Change this code [#170](https://github.com/black7375/Firefox-UI-Fix/issues/170) https://github.com/black7375/Firefox-UI-Fix/blob/ae2d5c89d02e7b6766478b422100547a5599e4e4/userChrome.css#L31-L35
+```css
+  @media (min-width: 2500px) {
+    :root[lwtheme-image] {
+      background-size: cover;
+    }
+  }
+```
