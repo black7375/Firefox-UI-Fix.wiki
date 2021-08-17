@@ -197,6 +197,11 @@ Remove this code
 or Refer this
 - https://github.com/black7375/Firefox-UI-Fix/compare/hide-closebutton-at-pinned
 
+## Remove Close Button at Hover
+![image](https://user-images.githubusercontent.com/25581533/129666378-42d7a817-255e-4139-80c2-f0c5d1b5d68c.png)
+
+https://github.com/black7375/Firefox-UI-Fix/blob/ae2d5c89d02e7b6766478b422100547a5599e4e4/userChrome.css#L943-L951
+
 ## Remove Panel Strip
 
 **Before - After**
