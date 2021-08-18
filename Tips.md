@@ -182,6 +182,26 @@ Replace Target: https://github.com/black7375/Firefox-UI-Fix/blob/5858485e367106c
   }
 ```
 
+## Reduce menu padding
+
+**Before - After**
+![Large Padding](https://user-images.githubusercontent.com/25581533/129913813-5ba8f2e6-8297-4c1c-859d-c714b790b8c6.png)
+![Small Padding](https://user-images.githubusercontent.com/25581533/129913972-c341fd25-02aa-41de-998b-3fba3fd9d368.png)
+
+**Apply**
+
+- https://github.com/black7375/Firefox-UI-Fix/blob/3b69ca3db5b032fc4c01da6543633aa42b8199de/userChrome.css#L659-L664
+
+Change to
+```css
+  :root {
+    --menu-padding: 2px;
+  }
+  :root[uidensity=compact] {
+    --menu-padding: 0px;
+  }
+```
+
 ## Remove Closed Button at Pinned Tab
 **Before - After**
 
