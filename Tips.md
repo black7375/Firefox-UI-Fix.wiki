@@ -243,6 +243,7 @@ Replace Target: https://github.com/black7375/Firefox-UI-Fix/blob/5858485e367106c
 ## Reduce menu padding
 
 **Before - After**
+
 ![Large Padding](https://user-images.githubusercontent.com/25581533/129913813-5ba8f2e6-8297-4c1c-859d-c714b790b8c6.png)
 ![Small Padding](https://user-images.githubusercontent.com/25581533/129913972-c341fd25-02aa-41de-998b-3fba3fd9d368.png)
 
