@@ -7,27 +7,16 @@ Ref: https://github.com/black7375/Firefox-UI-Fix/issues/188
 **Apply**
 
 Replace to this code: https://github.com/black7375/Firefox-UI-Fix/blob/855742f6c7a3246b6f216f20b05ff851fe5cd3c1/user.js#L28-L31
-```js// By u/aveyo                                                                      Origianl
-user_pref("mousewheel.acceleration.factor",                     5);            ///       10
-user_pref("mousewheel.acceleration.start",                      4);            ///       -1
-user_pref("mousewheel.default.delta_multiplier_x",            100);            ///      100
-user_pref("mousewheel.default.delta_multiplier_y",            100);            ///      100
-user_pref("mousewheel.default.delta_multiplier_z",            100);            ///      100
-user_pref("mousewheel.system_scroll_override_on_root_content.enabled", false); ///       10
-user_pref("mousewheel.transaction.timeout",                  1500);            ///     1500
-user_pref("mousewheel.min_line_scroll_amount",                  0);            ///        5
-user_pref("toolkit.scrollbox.horizontalScrollDistance",         3);            ///        3
-user_pref("toolkit.scrollbox.verticalScrollDistance",           3);            ///        3
-user_pref("layers.async-pan-zoom.enabled",                   true);            ///     true
+```js
+// By u/aveyo                                                                      Origianl
+user_pref("apz.allow_zooming",                               true);            ///     true
 user_pref("apz.force_disable_desktop_zooming_scrollbars",    true);            ///    false
 user_pref("apz.paint_skipping.enabled",                     false);            ///     true
 user_pref("dom.event.wheel-deltaMode-lines.always-disabled", true);            ///    false
-user_pref("layout.css.scroll-behavior.spring-constant",   "300.0");            ///   "250.0"
-user_pref("general.smoothScroll.mouseWheel.migrationPercent", 100);            ///      100
-user_pref("general.smoothScroll.msdPhysics.enabled",        false);            ///    false
 user_pref("general.smoothScroll.currentVelocityWeighting",  "0.0");            ///   "0.25"
 user_pref("general.smoothScroll.durationToIntervalRatio",     400);            ///      400
-user_pref("general.smoothScroll.stopDecelerationWeighting", "0.0");            ///    "0.4"
+user_pref("general.smoothScroll.mouseWheel.migrationPercent", 100);            ///      100
+user_pref("general.smoothScroll.msdPhysics.enabled",        false);            ///    false
 user_pref("general.smoothScroll.lines.durationMaxMS",         300);            ///      150
 user_pref("general.smoothScroll.lines.durationMinMS",         300);            ///      150
 user_pref("general.smoothScroll.mouseWheel.durationMaxMS",    300);            ///      200
@@ -40,6 +29,19 @@ user_pref("general.smoothScroll.pixels.durationMaxMS",        300);            /
 user_pref("general.smoothScroll.pixels.durationMinMS",        300);            ///      150
 user_pref("general.smoothScroll.scrollbars.durationMaxMS",    500);            ///      150
 user_pref("general.smoothScroll.scrollbars.durationMinMS",    500);            ///      150
+user_pref("general.smoothScroll.stopDecelerationWeighting", "0.0");            ///    "0.4"
+user_pref("layers.async-pan-zoom.enabled",                   true);            ///     true
+user_pref("layout.css.scroll-behavior.spring-constant",   "300.0");            ///   "250.0"
+user_pref("mousewheel.acceleration.factor",                     5);            ///       10
+user_pref("mousewheel.acceleration.start",                      4);            ///       -1
+user_pref("mousewheel.default.delta_multiplier_x",            100);            ///      100
+user_pref("mousewheel.default.delta_multiplier_y",            100);            ///      100
+user_pref("mousewheel.default.delta_multiplier_z",            100);            ///      100
+user_pref("mousewheel.min_line_scroll_amount",                  0);            ///        5
+user_pref("mousewheel.system_scroll_override_on_root_content.enabled", false); ///     true
+user_pref("mousewheel.transaction.timeout",                  1500);            ///     1500
+user_pref("toolkit.scrollbox.horizontalScrollDistance",         3);            ///        5
+user_pref("toolkit.scrollbox.verticalScrollDistance",           3);            ///        3
 ```
 
 Other refs:
