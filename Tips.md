@@ -15,12 +15,12 @@ user_pref("apz.paint_skipping.enabled",                     false);            /
 user_pref("dom.event.wheel-deltaMode-lines.always-disabled", true);            ///    false
 user_pref("general.smoothScroll.currentVelocityWeighting",  "0.0");            ///   "0.25"
 user_pref("general.smoothScroll.durationToIntervalRatio",     400);            ///      400
-user_pref("general.smoothScroll.mouseWheel.migrationPercent", 100);            ///      100
-user_pref("general.smoothScroll.msdPhysics.enabled",        false);            ///    false
 user_pref("general.smoothScroll.lines.durationMaxMS",         300);            ///      150
 user_pref("general.smoothScroll.lines.durationMinMS",         300);            ///      150
 user_pref("general.smoothScroll.mouseWheel.durationMaxMS",    300);            ///      200
 user_pref("general.smoothScroll.mouseWheel.durationMinMS",    300);            ///       50
+user_pref("general.smoothScroll.mouseWheel.migrationPercent", 100);            ///      100
+user_pref("general.smoothScroll.msdPhysics.enabled",        false);            ///    false
 user_pref("general.smoothScroll.other.durationMaxMS",         150);            ///      150
 user_pref("general.smoothScroll.other.durationMinMS",         150);            ///      150
 user_pref("general.smoothScroll.pages.durationMaxMS",         200);            ///      150
