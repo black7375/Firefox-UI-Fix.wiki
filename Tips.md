@@ -227,6 +227,20 @@ Change to
   }
 ```
 
+## Remove Menubar Icon
+
+**Before - After**
+
+![image](https://user-images.githubusercontent.com/25581533/131792064-f768dca3-0a75-472c-8803-9412fcd70466.png)
+![image](https://user-images.githubusercontent.com/25581533/131792151-35d9298c-161b-4b55-97a0-ad31abf82ad2.png)
+
+
+**Apply**
+
+Remove this code
+- https://github.com/black7375/Firefox-UI-Fix/blob/0513ffd94dee646c822bcbde61ee04dfac23a043/userChrome.css#L2079-L2092
+- https://github.com/black7375/Firefox-UI-Fix/blob/0513ffd94dee646c822bcbde61ee04dfac23a043/userChrome.css#L2863-L2885
+
 ## Remove Closed Button at Pinned Tab
 **Before - After**
 
