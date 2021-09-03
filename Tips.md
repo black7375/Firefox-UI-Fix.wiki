@@ -80,8 +80,7 @@ Replace https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01dcce
 ```
 
 And Remove These Codes:
-- https://github.com/black7375/Firefox-UI-Fix/blob/0d66cad49bbb28226daf82e7d608a52749284b60/userChrome.css#L549-L556
-- https://github.com/black7375/Firefox-UI-Fix/blob/0d66cad49bbb28226daf82e7d608a52749284b60/userChrome.css#L634-L648
+- https://github.com/black7375/Firefox-UI-Fix/blob/v4.0.0/userChrome.css#L1287-L1306
 
 or Using this addon
 
