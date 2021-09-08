@@ -9,7 +9,6 @@ Ref: https://github.com/black7375/Firefox-UI-Fix/issues/188
 Replace https://github.com/black7375/Firefox-UI-Fix/blob/1de669fcc902f4c7333e8507a0c6591dca1cd17b/user.js#L30-L71
 to this code: https://github.com/black7375/Firefox-UI-Fix/blob/41aba947cca1c093f94a5472e98d464b07a6514b/user.js#L28-L32
 ```js
-*
 //         Pref                                             Value      Original
 user_pref("mousewheel.min_line_scroll_amount",                 10); //        5
 user_pref("general.smoothScroll.mouseWheel.durationMinMS",     80); //       50
