@@ -129,11 +129,18 @@ First use this code: https://github.com/MrOtherGuy/firefox-csshacks/blob/master/
 
 And also use this code:
 ```css
-/* Navigator toolbox bottom border */
+/* If Do you want like IE, Add this  */
+/*
+#PersonalToolbar {
+  -moz-box-ordinal-group: 2;
+}
+*/
+
+/* Navigator toolbox bottom border.
+   If Do you want like IE, Remove this
+ */
 #navigator-toolbox {
-  border-bottom-color: var(
-    --toolbar-bgcolor
-  ) !important; /* Original: 1px solid var(--chrome-content-separator-color); */
+  border-bottom-color: var(--toolbar-bgcolor) !important; /* Original: 1px solid var(--chrome-content-separator-color); */
 }
 
 /* At Activated Menubar */
