@@ -123,6 +123,15 @@ Refer: [issue #71](https://github.com/black7375/Firefox-UI-Fix/issues/71)
 
 ## Tabs on bottom
 
+**Before-After**
+
+![Original Tab Position](https://user-images.githubusercontent.com/25581533/133336866-ce458592-f29b-4774-834f-f7064394e0fa.png)
+![Tabs-on-bottom](https://user-images.githubusercontent.com/25581533/133336503-d4e02554-0b48-4a04-a055-2c8b2abfc47e.png)
+![Tabs-on-bottom like IE](https://user-images.githubusercontent.com/25581533/133336720-ee26817d-d3de-4690-b82a-6c9c5ab06e17.png)
+- Before
+- After
+- After (like IE)
+
 **Apply**
 
 First use this code: https://github.com/MrOtherGuy/firefox-csshacks/blob/master/chrome/tabs_on_bottom.css
@@ -152,9 +161,8 @@ And also use this code:
 }
 
 /* Customized https://github.com/MrOtherGuy/firefox-csshacks/blob/master/chrome/window_control_placeholder_support.css */
-
 :root[tabsintitlebar] {
-  --uc-window-control-width: 84px; /* Same as .titlebar-buttonbox-container      -  Space reserved for window controls */
+  --uc-window-control-width: 84px; /* Same as .titlebar-buttonbox-container      -  Space reserved for window controls, 84px is default value of linux */
   --uc-window-drag-space-pre: 30px; /* Same as .titlebar-spacer[type="pre-tabs"]  - Extra space reserved on both sides of the nav-bar to be able to drag the window */
   --uc-window-drag-space-post: 25px; /* Same as .titlebar-spacer[type="post-tabs"] */
 }
@@ -181,6 +189,19 @@ And also use this code:
 
   border-inline-style: solid !important;
   border-inline-color: var(--toolbar-bgcolor);
+}
+
+/* Windows */
+@media (-moz-os-version: windows-win7), (-moz-os-version: windows-win8) {
+  :root[tabsintitlebar] {
+    --uc-window-control-width: 105px;
+  }
+}
+
+@media (-moz-os-version: windows-win10) {
+  :root[tabsintitlebar] {
+    --uc-window-control-width: 138px;
+  }
 }
 
 /* Use this pref to check Mac OS where window controls are on left */
