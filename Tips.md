@@ -136,6 +136,14 @@ And also use this code:
   ) !important; /* Original: 1px solid var(--chrome-content-separator-color); */
 }
 
+/* At Activated Menubar */
+:root:not([chromehidden~="menubar"]) #toolbar-menubar:not([autohide="true"]) + #TabsToolbar > .titlebar-buttonbox-container {
+  display: block !important;
+}
+:root:not([chromehidden~="menubar"]) #toolbar-menubar:not([autohide="true"]) .titlebar-buttonbox-container {
+  visibility: hidden;
+}
+
 /* Customized https://github.com/MrOtherGuy/firefox-csshacks/blob/master/chrome/window_control_placeholder_support.css */
 
 :root[tabsintitlebar] {
