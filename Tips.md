@@ -128,7 +128,6 @@ And also use this code:
 /* Customized https://github.com/MrOtherGuy/firefox-csshacks/blob/master/chrome/window_control_placeholder_support.css */
 
 :root[tabsintitlebar] {
-  /* 79px */
   --uc-window-control-width: 84px; /* Same as .titlebar-buttonbox-container      -  Space reserved for window controls */
   --uc-window-drag-space-pre: 30px; /* Same as .titlebar-spacer[type="pre-tabs"]  - Extra space reserved on both sides of the nav-bar to be able to drag the window */
   --uc-window-drag-space-post: 25px; /* Same as .titlebar-spacer[type="post-tabs"] */
