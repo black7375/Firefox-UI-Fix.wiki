@@ -318,7 +318,7 @@ or Refer this
 **Apply**
 
 Remove this code
-- https://github.com/black7375/Firefox-UI-Fix/blob/ae2d5c89d02e7b6766478b422100547a5599e4e4/userChrome.css#L943-L951
+- https://github.com/black7375/Firefox-UI-Fix/blob/bcac6caf338b5aaed798ccae4cbdab97f0342298/userChrome.css#L1304-L1312
 
 ## Remove Panel Strip
 
