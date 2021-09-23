@@ -36,6 +36,13 @@ Find the `Profile Directory` entry and click the `Open Directory` button
 
 ## 2. Download Files & Unzip
 **2.1 Download**
+
+From Release
+- [Download Original Lepton](https://github.com/black7375/Firefox-UI-Fix/releases/latest/download/Lepton.zip)
+- [Download Lepton's photon style](https://github.com/black7375/Firefox-UI-Fix/releases/latest/download/Lepton-Photon-Style.zip)
+- [Download Lepton's proton style](https://github.com/black7375/Firefox-UI-Fix/releases/latest/download/Lepton-Proton-Style.zip)
+
+or Latest Code
 - Click the Above right's ":arrow_down: Code" button
 - Select ":package: Download Zip"
 
