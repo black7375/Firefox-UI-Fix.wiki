@@ -4,6 +4,8 @@
 - [Lepton's photon style](https://github.com/black7375/Firefox-UI-Fix/tree/photon-style): Lepton’s photon styled is preserve Photon like Tab, Panel style.
 - [Lepton's proton style](https://github.com/black7375/Firefox-UI-Fix/tree/proton-style): Lepton’s proton styled is preserve Proton like Tab.
 
+<details><summary><b>Designs</b></summary>
+
 ![Original Lepton Design](https://user-images.githubusercontent.com/25581533/119774062-20942280-beb1-11eb-80aa-c18dd52f18d7.png)
 
 (Lepton's design :arrow_up:)
@@ -16,13 +18,15 @@
 
 (Lepton's Proton styled design :arrow_up:)
 
+</details>
+
 ## 1. Find Profile Directory.
 
-**1.1 Go to `about:support`**
+### 1.1 Go to `about:support`
 
 ![goto-about:support](https://user-images.githubusercontent.com/25581533/120419507-26c34c80-c352-11eb-9f7e-070e746ca2eb.png)
 
-**1.2 Open Profile Directory**
+### 1.2 Open Profile Directory
 
 Find the `Profile Directory` entry and click the `Open Directory` button
 
@@ -30,44 +34,61 @@ Find the `Profile Directory` entry and click the `Open Directory` button
 
 <br/>
 
-**Step 1 DONE**
+### Step 1 DONE
 
 ![Profile Directory](https://user-images.githubusercontent.com/25581533/120421603-23ca5b00-c356-11eb-990f-8b076a337b55.png)
 
 ## 2. Download Files & Unzip
-**2.1 Download**
 
-From Release
+<details><summary><b>From Release</b></summary>
+
+### 2.1 Download
+
 - [Download Original Lepton](https://github.com/black7375/Firefox-UI-Fix/releases/latest/download/Lepton.zip)
 - [Download Lepton's photon style](https://github.com/black7375/Firefox-UI-Fix/releases/latest/download/Lepton-Photon-Style.zip)
 - [Download Lepton's proton style](https://github.com/black7375/Firefox-UI-Fix/releases/latest/download/Lepton-Proton-Style.zip)
 
-or Latest Code
+</details>
+
+<details><summary><b>From Latest Code</b></summary>
+
+### 2.1 Download
+
+**Go to the repo**
+
+- [Original Lepton](https://github.com/black7375/Firefox-UI-Fix)
+- [Lepton's photon style](https://github.com/black7375/Firefox-UI-Fix/tree/photon-style)
+- [Lepton's proton style](https://github.com/black7375/Firefox-UI-Fix/tree/proton-style)
+
+**Download codes as zip**
+
 - Click the Above right's ":arrow_down: Code" button
 - Select ":package: Download Zip"
 
 ![Lepton-Download](https://user-images.githubusercontent.com/25581533/120428520-50d13a80-c363-11eb-9832-94df8e0bbc71.png)
 
-
-**2.2 Unzip as Directory**
+### 2.2 Unzip as Directory
 
 ![lepton-install-unzip](https://user-images.githubusercontent.com/25581533/120433927-55015600-c36b-11eb-9ff0-9721acc1081d.png)
+</details>
 
 ## 3. Copy Files
 
-**3.1 Copy `user.js` at profile directory**
+<details><summary><b>From Latest Code</b></summary>
+
+### 3.1 Copy `user.js` at profile directory
 
 ![lepton-userjs](https://user-images.githubusercontent.com/25581533/120434326-da850600-c36b-11eb-85a5-75b7726a4c53.png)
 ![lepton-userjs-coped](https://user-images.githubusercontent.com/25581533/120434332-dc4ec980-c36b-11eb-9ef2-3d40762e8576.png)
 
-**3.2 Rename unziped directory to `chrome`**
+### 3.2 Rename unziped directory to `chrome`
 
 ![lepton-install-rename](https://user-images.githubusercontent.com/25581533/120434960-a1996100-c36c-11eb-88f0-0690823692c7.png)
 
-
-**3.3 Copy `chrome` to profile directory**
+### 3.3 Copy `chrome` to profile directory
 
 ![lepton-copy-chrome](https://user-images.githubusercontent.com/25581533/120435262-0785e880-c36d-11eb-85bd-b68e9f5646dd.png)
+</details>
 
 ## 4. Restart
 **Click the `Clear startup cache...` at the top of `about:support`**
