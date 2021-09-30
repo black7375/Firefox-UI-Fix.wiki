@@ -48,6 +48,10 @@ Find the `Profile Directory` entry and click the `Open Directory` button
 - [Download Lepton's photon style](https://github.com/black7375/Firefox-UI-Fix/releases/latest/download/Lepton-Photon-Style.zip)
 - [Download Lepton's proton style](https://github.com/black7375/Firefox-UI-Fix/releases/latest/download/Lepton-Proton-Style.zip)
 
+### 2.2 Unzip as Directory
+
+![unzip relase](https://user-images.githubusercontent.com/25581533/135463218-058434bd-c91a-42fd-9c4d-f896b0db29c0.png)
+
 </details>
 
 <details><summary><b>From Latest Code</b></summary>
@@ -93,6 +97,16 @@ git clone https://github.com/black7375/Firefox-UI-Fix chrome -b proton-style
 </details>
 
 ## 3. Copy Files
+
+<details><summary><b>From Release</b></summary>
+
+Copy `chrome`, `user.js` to profile directory
+
+![Unziped directory](https://user-images.githubusercontent.com/25581533/135463700-b7f0147c-4fc1-4595-b59b-4034f32bb80f.png)
+
+![Profile directory](https://user-images.githubusercontent.com/25581533/135464133-0a820961-56a5-415f-a46e-39c293cb26c9.png)
+
+</details>
 
 <details><summary><b>From Latest Code</b></summary>
 
