@@ -1,8 +1,8 @@
 ## 0. Choose Lepton's Distribution
 
 - [Original Lepton](https://github.com/black7375/Firefox-UI-Fix): Take full advantage of Proton's strengths.
-- [Lepton's photon style](https://github.com/black7375/Firefox-UI-Fix/tree/photon-style): Lepton’s photon styled is preserve Photon like Tab, Panel style.
-- [Lepton's proton style](https://github.com/black7375/Firefox-UI-Fix/tree/proton-style): Lepton’s proton styled is preserve Proton like Tab.
+- [Lepton's Photon style](https://github.com/black7375/Firefox-UI-Fix/tree/photon-style): Preserve Photon-like tabs and panels.
+- [Lepton's Proton style](https://github.com/black7375/Firefox-UI-Fix/tree/proton-style): Preserve Proton-like tabs.
 
 <details><summary><b>Designs</b></summary>
 
