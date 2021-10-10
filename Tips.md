@@ -316,8 +316,9 @@ Change to
 **Apply**
 
 Remove this code
-- https://github.com/black7375/Firefox-UI-Fix/blob/0513ffd94dee646c822bcbde61ee04dfac23a043/userChrome.css#L2079-L2088
-- https://github.com/black7375/Firefox-UI-Fix/blob/0513ffd94dee646c822bcbde61ee04dfac23a043/userChrome.css#L2863-L2885
+- https://github.com/black7375/Firefox-UI-Fix/blob/7acbf850ec212602c5845b640a2fb887e8d93bc9/userChrome.css#L2590
+- https://github.com/black7375/Firefox-UI-Fix/blob/7acbf850ec212602c5845b640a2fb887e8d93bc9/userChrome.css#L2634-L2647
+- https://github.com/black7375/Firefox-UI-Fix/blob/7acbf850ec212602c5845b640a2fb887e8d93bc9/userChrome.css#L3515-L3537
 
 ## Remove Closed Button at Pinned Tab
 **Before - After**
