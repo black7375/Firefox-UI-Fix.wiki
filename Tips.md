@@ -121,6 +121,28 @@ Use this code:
 
 Refer: [issue #71](https://github.com/black7375/Firefox-UI-Fix/issues/71)
 
+## Drag Space
+
+**Before-After**
+
+![Non drag space](https://user-images.githubusercontent.com/25581533/136696285-f2cca267-c2a4-434c-a636-4abe7c601afe.png)
+![Drag space](https://user-images.githubusercontent.com/25581533/136696260-c9aab69a-e859-410b-b9f1-6f272eca5571.png)
+
+**Apply**
+
+Set `--space-above-tabbar` to `8px`.
+
+https://github.com/black7375/Firefox-UI-Fix/blob/7acbf850ec212602c5845b640a2fb887e8d93bc9/userChrome.css#L1180-L1183
+
+```css
+  /* for Extra Drag Space */
+  :root {
+    --space-above-tabbar: 8px; /* If you want drag space, set to 8px */
+  }
+```
+
+Refer: [issue #210](https://github.com/black7375/Firefox-UI-Fix/issues/210)
+
 ## Tabs on bottom
 
 **Before-After**
