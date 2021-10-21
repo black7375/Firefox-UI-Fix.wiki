@@ -143,6 +143,28 @@ https://github.com/black7375/Firefox-UI-Fix/blob/7acbf850ec212602c5845b640a2fb88
 
 Refer: [issue #210](https://github.com/black7375/Firefox-UI-Fix/issues/210)
 
+## First tab space
+
+**Before-After**
+
+![Non First tab space](https://user-images.githubusercontent.com/25581533/136699910-8350f814-7eed-457f-a50a-9fa96432dfb6.png)
+![First tab space](https://user-images.githubusercontent.com/25581533/136699866-94591ba3-7ee6-4aa5-956f-e25dea40e2a9.png)
+
+**Apply**
+
+Set `--space-left-tabbar` to `8px`.
+
+https://github.com/black7375/Firefox-UI-Fix/blob/dabc91cde340d5a85d092ba03bcdce12db9e6f4e/userChrome.css#L1120-L1123
+
+```css
+  /* for First Tab Space */ 
+  :root { 
+    --space-left-tabbar: 8px; /* If you want drag space, set to 8px */ 
+  } 
+```
+
+Refer: [issue #229](https://github.com/black7375/Firefox-UI-Fix/issues/229)
+
 ## Tabs on bottom
 
 **Before-After**
