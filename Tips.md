@@ -36,13 +36,13 @@ Search & replace from
 
 **Before - After**
 
-![Title Bar](https://user-images.githubusercontent.com/25581533/120124803-8cbea100-c1a5-11eb-8934-99d4355c1a85.png)
 ![Tabs drawin Title Bar](https://user-images.githubusercontent.com/25581533/120124809-947e4580-c1a5-11eb-8326-7124069cac94.png)
+![Title Bar](https://user-images.githubusercontent.com/25581533/120124803-8cbea100-c1a5-11eb-8934-99d4355c1a85.png)
 
 
 **Apply**
 
-`about:config` => `browser.tabs.drawInTitlebar` to `true`
+`about:config` => `browser.tabs.drawInTitlebar` to `false`
 
 ## Audio Label Show
 **Before - After**
