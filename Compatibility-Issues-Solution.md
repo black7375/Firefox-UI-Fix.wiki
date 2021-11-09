@@ -8,6 +8,12 @@ They are the OS and version that works best.
 
 Download [ff_win7_darkmode.reg](https://gist.githubusercontent.com/black7375/12852a63bd1d355dbdd3c2a723b29328/raw/5849f55c57651abf756042715c9d9c078103e3e4/ff_win7_darkmode.reg) and double-clicking on it. [#218](https://github.com/black7375/Firefox-UI-Fix/issues/218)
 
+## Not works darkmode in contents
+
+Refer [#250](https://github.com/black7375/Firefox-UI-Fix/issues/250)
+
+If `privacy.resistFingerprinting` is `true`, dark mode is not applied to general content.
+
 ## Tabs and toolbars to have different colors theme
 
 Remove follow lines:
