@@ -129,30 +129,40 @@ It's very symbolic, but it's well designed, so if `userChromeJS` is introduced i
 
 However, I plan to take some of the advantages of a modern UI and design it in a way that makes the most of the space with the mega dropdown, and maximizes the responsiveness / space utilization of the menu through a slope-based  approach like Amazon.
 
-![image](https://user-images.githubusercontent.com/25581533/142016229-403e841b-8668-4a30-b60c-6e29a8921c99.png)
-Amazon's mega drop menu [Breaking down Amazon’s mega dropdown](https://bjk5.com/post/44698559168/breaking-down-amazons-mega-dropdown)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/142016229-403e841b-8668-4a30-b60c-6e29a8921c99.png" alt="Amazon's mega dropdown"/>
+  <div align="center">Amazon's mega drop menu [<a href="https://bjk5.com/post/44698559168/breaking-down-amazons-mega-dropdown">Breaking down Amazon’s mega dropdown</a>]</div>
+</p>
 
-The second most important change is the introduction of UI abstractions and systematic interactions.
-The `Stop` / `Go` / `Reload` buttons on the URL bar are combined into one, so that `Go` when entering an address, `Stop` during loading, and `Reload` button after loading are displayed for simplicity.
+The second most important change is the introduction of UI abstractions and systematic interactions.<br/>
+The `Stop` / `Go` / `Reload` buttons on the URL bar are combined into one, so that `Go` when entering an address, `Stop` during loading, and `Reload` button after loading are displayed for simplicity.<br/>
 And the interaction has been changed to be systematic when hovering or clicking.
 
-![image](https://user-images.githubusercontent.com/25581533/142017092-d32d22cd-a4e1-4feb-8d6f-e4767db2d54a.png)
-Each line has a normal, hover, and pressed state.
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/142017092-d32d22cd-a4e1-4feb-8d6f-e4767db2d54a.png" alt="Firefox Classic Buttons"/>
+  <div align="center">Each line has a normal, hover, and pressed state.</div>
+</p>
 
 In addition, you can see that mozilla have worked hard to provide a UI optimized for [Windows](https://wiki.mozilla.org/Firefox/Projects/New_Theme/Windows), [Linux](https://wiki.mozilla.org/Firefox/Projects/New_Theme/Linux), and [Mac](https://wiki.mozilla.org/Firefox/Projects/New_Theme/Mac).
 
 ### Related Fork
 
-![image](https://user-images.githubusercontent.com/25581533/142018099-8d7aa979-1221-43c5-9db8-0971673993bd.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/142018099-8d7aa979-1221-43c5-9db8-0971673993bd.png" alt="Pale Moon"/>
+  <div align="center">Pale Moon</div>
+</p>
 
 A fork that retains the Classic UI well is [Pale Moon](https://www.palemoon.org/).
 
 ## Australis (v29, 2014.04)
 
-[Australis](https://wiki.mozilla.org/Firefox/Features/Theme_Refinement_and_Evolution_(Australis)), which had a lot of likes and dislikes compared to Proton UI.
+[Australis](https://wiki.mozilla.org/Firefox/Features/Theme_Refinement_and_Evolution_(Australis)), which had a lot of likes and dislikes compared to Proton UI.<br/>
 It was a change that put [a lot of effort](https://web.archive.org/web/20141205032421/https://blog.mozilla.org/ux/2013/12/whywhatiswhere/) into simplicity.
 
-![image](https://user-images.githubusercontent.com/25581533/142030775-2ffdb6dc-b360-4e32-b736-7a69b937503d.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/142030775-2ffdb6dc-b360-4e32-b736-7a69b937503d.png" alt="Australis"/>
+  <div align="center">Australis</div>
+</p>
 
 Linux, Mac, Windows’s Firefox [Firefox and Flux: A New, Beautiful Browser is Coming](http://www.donotlick.com/2014/04/28/firefox-and-flux-a-new-beautiful-browser-is-coming/)
 
@@ -172,14 +182,18 @@ Linux, Mac, Windows’s Firefox [Firefox and Flux: A New, Beautiful Browser is C
 
 The Firefox team wanted it to feel fast and soft.
 
-![image](https://user-images.githubusercontent.com/25581533/142246746-dba85c1e-b835-459c-9865-0bd365147e8b.png)
-concept sketch [(Re)Designing Firefox](https://web.archive.org/web/20141204034903/http://blog.mozilla.org/ux/2014/05/redesigning-firefox/)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/142246746-dba85c1e-b835-459c-9865-0bd365147e8b.png" alt="Australis oncept sketch"/>
+  <div align="center">Concept sketch [<a href="https://web.archive.org/web/20141204034903/http://blog.mozilla.org/ux/2014/05/redesigning-firefox/">(Re)Designing Firefox</a>]</div>
+</p>
 
 Currently (2021), the UI with rounding is a trend (Apple Bigsur, Microsoft Fluent, Google Material You), so the decision to make it feel soft seems good.
 
-![image](https://user-images.githubusercontent.com/25581533/142249531-c9143a2e-8552-4ee8-bd2a-3944f123a204.png)
-![image](https://user-images.githubusercontent.com/25581533/142248648-3b018d2a-4878-40e0-a0b0-7eab729f5303.png)
-Soft, streamlined UI. [Firefox User-Experience Toronto Workweek](https://www.slideshare.net/madhava/ux-overview-fxworkweekapril2012)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/142249531-c9143a2e-8552-4ee8-bd2a-3944f123a204.png" alt="Soft texture"/>
+  <img src="https://user-images.githubusercontent.com/25581533/142248648-3b018d2a-4878-40e0-a0b0-7eab729f5303.png" alt="Curved Tab"/>
+  <div align="center">Soft, streamlined UI [<a href="https://www.slideshare.net/madhava/ux-overview-fxworkweekapril2012">Firefox User-Experience Toronto Workweek</a>]</div>
+</p>
 
 The overall menu layout was done using [heatmaps](https://web.archive.org/web/20141205033403/http://blog.mozilla.org/ux/2012/06/firefox-heatmap-study-2012-results-are-in/).
 It may be difficult to maintain the design balance due to the slightly different sizes, but it has been carefully designed to minimize side effects.
@@ -194,32 +208,42 @@ It may be difficult to maintain the design balance due to the slightly different
 - [Mac](https://web.archive.org/web/20130828131326/http://people.mozilla.com/~shorlander/files/australis-designSpecs/australis-designSpecs-osx-mainWindow.html)
 
 Also called light theme, an API is provided to set the color and background of the main menu, making customization easier.
-![image](https://user-images.githubusercontent.com/25581533/142252476-39c69c21-f202-4929-9f27-3b363575afd5.png)
-A light theme that can include a background image
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/142252476-39c69c21-f202-4929-9f27-3b363575afd5.png" alt="Light weight theme"/>
+  <div align="center">A light theme that can include a background image</div>
+</p>
 
 The customizable UI that allows you to freely arrange functions on panels and toolbars by drag and drop is a huge advantage compared to other browsers that are still difficult to customize.
 
-![image](https://user-images.githubusercontent.com/25581533/142252693-caf7fd2b-5e71-4295-9b2e-f115b1f455ca.png)
-Drag & Drop customizing UI
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/142252693-caf7fd2b-5e71-4295-9b2e-f115b1f455ca.png" alt="Drag & Drop customizing UI"/>
+  <div align="center">Drag & Drop customizing UI</div>
+</p>
 
-You can also see the panel UI (pop-up of the hamburger menu), which has been greatly divided between likes and dislikes.
+You can also see the panel UI (pop-up of the hamburger menu), which has been greatly divided between likes and dislikes.<br/>
 I've heard a lot of people say it's like a tablet, but in fact, the Firefox team's intention was also an ambitious decision to move away from existing PCs (Windows, Linux, Mac) and have continuity with mobile (Android phones and tablets, Windows 8 Metro UI, Firefox OS).
 
 In the end, the goal was a failure in that there were many different likes and dislikes.
-![image](https://user-images.githubusercontent.com/25581533/142254349-c87f2b3d-a080-4d89-b8b2-b052cb8fef38.png)
-![image](https://user-images.githubusercontent.com/25581533/142255779-036c1242-9809-44f8-bc15-5e3dbb4c7776.png)
-Consider multi platform
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/142249531-c9143a2e-8552-4ee8-bd2a-3944f123a204.png" alt="Multi platform plan"/>
+  <img src="https://user-images.githubusercontent.com/25581533/142255779-036c1242-9809-44f8-bc15-5e3dbb4c7776.png" alt="Multi platform UI"/>
+  <div align="center">Consider multi platform</div>
+</p>
 
-Another notable change is the Settings UI.
+Another notable change is the Settings UI.<br/>
 In the existing Firefox, the following nightmare unfolded when the setting screen was configured in a pop-up method and new functions were added.
 
-![image](https://user-images.githubusercontent.com/25581533/142256597-5e5b8e76-ce3d-4aa0-9545-038b488f8204.png)
-Settings popup UI [Firefox’s Redesigned Preferences Feel More like the Web](http://www.donotlick.com/2014/05/20/firefoxs-redesigned-preferences-feel-more-like-the-web/)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/142256597-5e5b8e76-ce3d-4aa0-9545-038b488f8204.png" alt="Settings popup UI"/>
+  <div align="center">Settings popup UI [<a href="http://www.donotlick.com/2014/05/20/firefoxs-redesigned-preferences-feel-more-like-the-web/">Firefox’s Redesigned Preferences Feel More like the Web</a>]</div>
+</p>
 
 However, with the creation of a content-based UI that manages tabs,
 
-![image](https://user-images.githubusercontent.com/25581533/142256908-b23f9aff-20c5-48e7-98f0-e33728f71be1.png)
-Contents based Setting UI
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/142256908-b23f9aff-20c5-48e7-98f0-e33728f71be1.png" alt="Contents based Setting UI"/>
+  <div align="center">Contents based Setting UI</div>
+</p>
 
 improvements have been made in various aspects.
 - Consistency between devices/OS: can be displayed with a similar interface whether it is PC or mobile
@@ -227,25 +251,35 @@ improvements have been made in various aspects.
 - Functional: Larger than a pop-up window, so more content can be displayed and less functional limitations.
 
 Parts where you can feel other details
-![image](https://user-images.githubusercontent.com/25581533/142257159-5ce04e6a-d4a2-4647-a6ca-8e1c69e31a85.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/142257159-5ce04e6a-d4a2-4647-a6ca-8e1c69e31a85.png" alt="Australis UI detail"/>
+  <div align="center">Australis UI detail</div>
+</p>
 - Go forward only when it is possible to go forward.
 - Download button is available only when there is a download
 - Combine Bookmarks and Bookmarks menu
 
-![image](https://user-images.githubusercontent.com/25581533/142257767-735b3173-a8a1-4fb4-812c-f0fdcaf89f3f.gif)
-Bookmark animation
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/142257767-735b3173-a8a1-4fb4-812c-f0fdcaf89f3f.gif" alt="Bookmark animation"/>
+  <div align="center">Bookmark animation</div>
+</p>
 
 ### Related Fork
 
 There is a fork browser called [Basilisk](https://www.basilisk-browser.org).
-![image](https://user-images.githubusercontent.com/25581533/142258017-3f02c893-3c1d-48a8-85d1-c47bef722b41.png)
-Basilisk's customization UI
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/142258017-3f02c893-3c1d-48a8-85d1-c47bef722b41.png" alt="Basilisk's customization UI"/>
+  <div align="center">Basilisk's customization UI</div>
+</p>
 
 ## Photon (v57, 2017)
 
 [Photon](https://design.firefox.com/photon/) was a generally well-received update to the UI that was used until June of this year(2021), when Proton appeared.
 
-![image](https://user-images.githubusercontent.com/25581533/142758178-779ce57d-67b0-4ab8-a9ea-76a10f902744.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/142758178-779ce57d-67b0-4ab8-a9ea-76a10f902744.png" alt="Photon UI"/>
+  <div align="center">Photon UI</div>
+</p>
 
 ### Features
 
@@ -262,29 +296,43 @@ Basilisk's customization UI
 ### Explanation
 
 For a visual redesign, the tab shape has been changed to a right angle, and the icon has been changed from PNG to SVG based.
-![image](https://user-images.githubusercontent.com/25581533/142760037-80328576-4bb3-40df-b317-1fbbaa6831bf.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/142760037-80328576-4bb3-40df-b317-1fbbaa6831bf.png" alt="Tab UI"/>
+  <div align="center">Tab UI</div>
+</p>
 
 Grid type panels, which many people hated, have been changed to list format.
-![image](https://user-images.githubusercontent.com/25581533/142758687-75c23b45-6052-4b21-8a0d-055c27ffdb8e.png)
-List panel on Windows 10 and Mac [Photon Engineering Newsletter](https://dolske.wordpress.com/category/photonupdate/)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/142760037-80328576-4bb3-40df-b317-1fbbaa6831bf.png" alt="List panel"/>
+  <div align="center">List panel on Windows 10 and Mac [<a href="https://dolske.wordpress.com/category/photonupdate/">Photon Engineering Newsletter</a>]</div>
+</p>
 
 The page action menu was an element that could keep the address bar neat and customizable.
-![image](https://user-images.githubusercontent.com/25581533/142759329-b30a3c8c-809d-4e58-a4dc-f41109a3b163.png)
-Page action menu
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/142759329-b30a3c8c-809d-4e58-a4dc-f41109a3b163.png" alt="Page action menu"/>
+  <div align="center">Page action menu</div>
+</p>
 
 As for the combined bookmark menu, a library menu that bundles several things at once has appeared.
-![image](https://user-images.githubusercontent.com/25581533/142759364-4160beed-8266-4147-8f77-d6f67feed359.png)
-Libray button
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/142759364-4160beed-8266-4147-8f77-d6f67feed359.png" alt="Libray button"/>
+  <div align="center">Libray button</div>
+</p>
 
-When the Photon design is adopted, the point of differentiation from other browsers is the animation.
+
+When the Photon design is adopted, the point of differentiation from other browsers is the animation.<br/>
 The [cubic curve values](https://cubic-bezier.com/#.07,.95,0,1) ​​show that it is designed to stand out and be responsive, and it takes full advantage of the compositor with the [SVG filmstrip technique](https://msuja.ws/svg.html).
 
-![img](https://user-images.githubusercontent.com/25581533/142759948-92eba78f-ede4-453c-9532-7f4b63ac5860.gif)
-![img](https://user-images.githubusercontent.com/25581533/142759912-62d4f13d-8ce2-4356-98fd-073555b684db.gif)
-Overflow menu and reload button Download Start / Progress / End
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/142759948-92eba78f-ede4-453c-9532-7f4b63ac5860.gif" alt="Overflow menu animation"/>
+  <img src="https://user-images.githubusercontent.com/25581533/142759912-62d4f13d-8ce2-4356-98fd-073555b684db.gif" alt="Download button animation"/>
+  <div align="center">Overflow menu | Download Start / Progress / End</div>
+</p>
 
-![img](https://user-images.githubusercontent.com/25581533/142759840-f946de55-b50e-4688-a249-00a40bd80e8b.gif)
-Bookmark / Pocket / Overflow Animation
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/142759840-f946de55-b50e-4688-a249-00a40bd80e8b.gif" alt="Bookmark / Pocket / Overflow Animation"/>
+  <div align="center">Bookmark / Pocket / Overflow Animation</div>
+</p>
 
 Tab loading indicator that differentiates it from other browsers
 
@@ -300,7 +348,7 @@ Baslisk
 ![img](https://user-images.githubusercontent.com/25581533/142760948-67e336c7-dd22-4770-8de0-af69f343c6b6.gif)
 Whale
 
-Personally, I love fullscreen animations in Firefox.
+Personally, I love fullscreen animations in Firefox.<br/>
 Clear and soft
 
 ![img](https://user-images.githubusercontent.com/25581533/142761178-4cc08b55-091c-450c-a217-e44410dff828.gif)
@@ -316,17 +364,26 @@ Basilisk
 
 The title bar is designed to take advantage of OS-specific features such as highlight color in Windows and transparent background in Mac.
 
-![img](https://user-images.githubusercontent.com/25581533/142760303-38a2d2d1-9c02-4f40-973f-c6941ac362b5.gif)
-Highlight color of window title bar
-![image](https://user-images.githubusercontent.com/25581533/142760276-106c7b79-dd6f-44e8-a992-d38c4356a26e.png)
-Mac Vibrancy Effect
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/142760303-38a2d2d1-9c02-4f40-973f-c6941ac362b5.gif" alt="Highlight color of window title bar"/>
+  <div align="center">Highlight color of window title bar</div>
+</p>
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/142760276-106c7b79-dd6f-44e8-a992-d38c4356a26e.png" alt="Mac Vibrancy Effect"/>
+  <div align="center">Mac Vibrancy Effect</div>
+</p>
+
 
 In addition, it supports various screen sizes and input devices thanks to the density setting and the drag space setting.
 
-![image](https://user-images.githubusercontent.com/25581533/142760444-32ef305c-ce56-49b3-ad92-f74802872e2d.png)
-Density setting
-![img](https://user-images.githubusercontent.com/25581533/142760512-450b82b2-aa7f-47d0-a458-1cdfa35f8569.gif)
-Drag space setting
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/142760444-32ef305c-ce56-49b3-ad92-f74802872e2d.png" alt="Density setting"/>
+  <div align="center">Density setting</div>
+</p>
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/142760512-450b82b2-aa7f-47d0-a458-1cdfa35f8569.gif" alt="Drag space setting"/>
+  <div align="center">Drag space setting</div>
+</p>
 
 Photon also actively tried performance improvements as part of Firefox Quantum.
 
@@ -335,14 +392,19 @@ At that time, XUL had a lot of problems([1](https://mozilla.github.io/firefox-br
 ### Related Fork
 
 Waterfox G3 is a photon based fork with Australis tab shape.
-![image](https://user-images.githubusercontent.com/25581533/142760671-4464ad5b-4204-4d83-b200-71b9c4d221f3.png)
-
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/142760671-4464ad5b-4204-4d83-b200-71b9c4d221f3.png" alt="Waterfox"/>
+  <div align="center">Waterfox</div>
+</p>
 
 ## Proton (v89, 2021.06)
 
 This is the moment I started working on themes.
 
-![image](https://user-images.githubusercontent.com/25581533/142763602-d81ba3db-d92b-4557-94d2-c8b2d4f085e5.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/142763602-d81ba3db-d92b-4557-94d2-c8b2d4f085e5.png" alt="Proton"/>
+  <div align="center">Proton</div>
+</p>
 
 ### Features
 
@@ -370,59 +432,83 @@ The disadvantages of proton design will be dealt with separately, so we will foc
 
 What I like the most about Proton is that the menus and modal boxes are also styled and the messages are clearer.
 
-![image](https://user-images.githubusercontent.com/25581533/142770968-183fae42-3b3e-46d0-b5a6-9aac27fcccc9.png)
-Context menu
-![image](https://user-images.githubusercontent.com/25581533/142770671-f47ee279-612b-4171-9561-510371bb16f7.png)
-![image](https://user-images.githubusercontent.com/25581533/142770674-8eab4c92-4502-4107-b380-06e0b6c3088d.png)
-Tooltip
-![image](https://user-images.githubusercontent.com/25581533/142770881-8ef0b072-ae2a-496f-9dd7-2e6a16261f7a.png)
-Dialog [Content design considerations for the new Firefox ](https://blog.mozilla.org/ux/2021/06/content-design-considerations-for-the-new-firefox/)
-![image](https://user-images.githubusercontent.com/25581533/142770920-fc744d1f-26d3-4659-be91-70d7e8fed1f8.png)
-Popup Box
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/142770968-183fae42-3b3e-46d0-b5a6-9aac27fcccc9.png" alt="Context menu"/>
+  <div align="center">Context menu</div>
+</p>
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/142770671-f47ee279-612b-4171-9561-510371bb16f7.png" alt="Photon tooltip"/>
+  <img src="https://user-images.githubusercontent.com/25581533/142770674-8eab4c92-4502-4107-b380-06e0b6c3088d.png" alt="Proton tooltip"/>
+  <div align="center">Tooltip</div>
+</p>
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/142770881-8ef0b072-ae2a-496f-9dd7-2e6a16261f7a.png" alt="Dialog"/>
+  <img src="https://user-images.githubusercontent.com/25581533/142770920-fc744d1f-26d3-4659-be91-70d7e8fed1f8.png" alt="Popup Box"/>
+  <div align="center">Dialog & Popup Box[<a href="https://blog.mozilla.org/ux/2021/06/content-design-considerations-for-the-new-firefox/">Content design considerations for the new Firefox</a>]</div>
+</p>
 
 Comparing colors and icons, more consistent color tones, thinner icons, and rounding stand out.
 
-Different Kinds of Colors / Thick Icons / Right Angles in Photon
+<p align="center">
+  <img src="" alt="Photon's UI"/>
+  <div align="center">Different Kinds of Colors / Thick Icons / Right Angles in Photon</div>
+</p>
 
-Proton's Consistent Colors/Thin Icons/Rounding
+<p align="center">
+  <img src="" alt="Proton's UI"/>
+  <div align="center">Proton's Consistent Colors/Thin Icons/Rounding</div>
+</p>
 
 I also like the overall animation change, which is pretty neat.
 
-![img](https://user-images.githubusercontent.com/25581533/142771051-b9cd2e05-4c94-48ea-95be-9c4f8a56f288.gif)
-Reload animation
-![img](https://user-images.githubusercontent.com/25581533/142771072-87c121d2-73ba-4adb-b5ea-d13dba8b1654.gif)
-Download animation
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/142771051-b9cd2e05-4c94-48ea-95be-9c4f8a56f288.gif" alt="Reload animation"/>
+  <img src="https://user-images.githubusercontent.com/25581533/142771072-87c121d2-73ba-4adb-b5ea-d13dba8b1654.gif" alt="Download animation"/>
+  <div align="center">Reload & Download animation</div>
+</p>
 
 Another important change is the introduction of a skeleton screen to make the start feel fast. (Only windows)
 
-![image](https://user-images.githubusercontent.com/25581533/142771211-c439e74f-bd89-4d3a-931f-e637b2e6457c.png)
-![image](https://user-images.githubusercontent.com/25581533/142771227-6f87e751-514b-4ce7-95c3-4f821172d286.png)
-Loding progress [Performance in progress](https://blog.mozilla.org/performance/2021/08/05/performance-in-progress/)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/142771211-c439e74f-bd89-4d3a-931f-e637b2e6457c.png" alt="Before skeleton"/>
+  <img src="https://user-images.githubusercontent.com/25581533/142771227-6f87e751-514b-4ce7-95c3-4f821172d286.png" alt="After skeleton"/>
+  <div align="center">Loding progress [<a href="https://blog.mozilla.org/performance/2021/08/05/performance-in-progress/">Performance in progress<a/>]</div>
+</p>
 
-![image](https://user-images.githubusercontent.com/25581533/142771312-aa11bfe2-5a13-40c4-a22a-eddf7eca011d.png)
-Skeleton Screen
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/142771312-aa11bfe2-5a13-40c4-a22a-eddf7eca011d.png" alt="Skeleton Screen"/>
+  <div align="center">Skeleton Screen</div>
+</p>
 
 Other small but useful changes are when there is no favicon information, it is properly processed and displayed in a new tab.
 
-![image](https://user-images.githubusercontent.com/25581533/142771284-42eb8a89-b857-4837-b851-9700f15acbdb.png)
-![image](https://user-images.githubusercontent.com/25581533/142771299-820526dc-db0a-4044-96f3-f18067b3070f.png)
-In Photon it was empty
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/142771284-42eb8a89-b857-4837-b851-9700f15acbdb.png" alt="Empty"/>
+  <img src="https://user-images.githubusercontent.com/25581533/142771299-820526dc-db0a-4044-96f3-f18067b3070f.png" alt="Site preview"/>
+  <div align="center">In Photon it was empty</div>
+</p>
 
-![image](https://user-images.githubusercontent.com/25581533/142771609-559de849-e6aa-45da-8be4-87052f0382d4.png)
-Automatically generated favicons (top row)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/142771609-559de849-e6aa-45da-8be4-87052f0382d4.png" alt="Automatically generated"/>
+  <div align="center">Automatically generated favicons (top row)</div>
+</p>
 
-One of Proton's most puzzling decisions was the removal of the Page Actions menu button.
+One of Proton's most puzzling decisions was the removal of the Page Actions menu button.<br/>
 From heatmaps via telemetry
 
-![image](https://user-images.githubusercontent.com/25581533/142771152-714b68da-f0c6-41f0-9839-956d22512df2.png)
-Photon Hitmap [Modern, clean new Firefox clears the way to all you need online](https://blog.mozilla.org/en/mozilla/news/modern-clean-new-firefox-clears-the-way-to-all-you-need-online/)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/142771152-714b68da-f0c6-41f0-9839-956d22512df2.png" alt="Photon Hitmap"/>
+  <div align="center">Photon Hitmap [<a href="https://blog.mozilla.org/en/mozilla/news/modern-clean-new-firefox-clears-the-way-to-all-you-need-online/">Modern, clean new Firefox clears the way to all you need online</a>]</div>
+</p>
 
-The significance of the page action menu was to serve as a kind of overflow menu to cleanly drive infrequently used functions.
+The significance of the page action menu was to serve as a kind of overflow menu to cleanly drive infrequently used functions.<br/>
 The low frequency of the heatmap was justified for its purpose and is not a reason to remove it.
 
 Existing Australis also organized the menu based on the heat map, but it was limited to combining functions or changing the layout, and did not remove functions that were playing a sufficient role.
 
-![image](https://user-images.githubusercontent.com/25581533/142771381-8cf3be6f-f49a-4d29-9d01-d194f8d75eb2.png)
-Australis Heatmaps
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/142771381-8cf3be6f-f49a-4d29-9d01-d194f8d75eb2.png" alt="Australis Heatmaps"/>
+  <div align="center">Australis Heatmaps</div>
+</p>
 
 Here, we only dealt with the UI of Firefox, but we are trying to achieve a competitive advantage by analyzing the strengths and weaknesses of at least 10 different browsers excluding Firefox and including them in the roadmap.
