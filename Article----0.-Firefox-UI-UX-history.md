@@ -3,20 +3,26 @@ The history of Firefox UI is important because my project compensates for the sh
 It's also one of the ways to prevent divisions in the community, given that there have been forks every time the UI changes big.
 
 ## Early (v1 ~ v3)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/141683937-ae564033-fbb8-4b7a-9fff-4b3fe3fd388b.png" alt="Phoenix" />
+  <div align="center">Phoenix(2002, 09) returns from the ashes following Netscape's maintenance [<a href="https://en.wikipedia.org/wiki/Firefox_early_version_history">Firefox early version history</a>]</div>
+</p>
 
-![Phoenix](https://user-images.githubusercontent.com/25581533/141683937-ae564033-fbb8-4b7a-9fff-4b3fe3fd388b.png)
-Phoenix(2002, 09) returns from the ashes following Netscape's maintenance [[Firefox early version history](https://en.wikipedia.org/wiki/Firefox_early_version_history)]
 Big orange buttons stand out.
 
-![image](https://user-images.githubusercontent.com/25581533/141685010-e7804ca8-abb8-4bad-aa81-a4fb29f2ef08.png)
-Firefox v1(2004.11), v2(2006.10), v3(2008.6) [[The Importance and Problems of Autoupdate](https://micheljansen.org/blog/entry/1076)]
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/141685010-e7804ca8-abb8-4bad-aa81-a4fb29f2ef08.png" alt="Firefox v1~v3" />
+  <div align="center">Firefox v1(2004.11), v2(2006.10), v3(2008.6) [<a href="https://micheljansen.org/blog/entry/1076">The Importance and Problems of Autoupdate</a>]</div>
+</p>
 
-v1~v3 are classic UI that we remember when we were in the early 2000s.
+v1~v3 are classic UI that we remember when we were in the early 2000s.<br/>
 There are colors in the icon, and abstraction is not achieved.
 
 It was similar to Internet Explorer 6.
-![image](https://user-images.githubusercontent.com/25581533/141685183-fc98a7d8-4dc8-4cca-84a7-349c267c19b3.png)
-Internet Explorer 6(2021, 08) [[Internet Explorer 6... Despite how bad this browser was, its layout gives me a nostalgic feeling of surfing the web at a young age...](https://www.reddit.com/r/nostalgia/comments/5n1xlg/internet_explorer_6_despite_how_bad_this_browser/)]
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/141685183-fc98a7d8-4dc8-4cca-84a7-349c267c19b3.png" alt="Internet Explorer 6" />
+  <div align="center">Internet Explorer 6(2021, 08) [<a href="https://www.reddit.com/r/nostalgia/comments/5n1xlg/internet_explorer_6_despite_how_bad_this_browser/">Internet Explorer 6... Despite how bad this browser was, its layout gives me a nostalgic feeling of surfing the web at a young age...</a>]</div>
+</p>
 
 ### Features
 
@@ -34,12 +40,12 @@ Internet Explorer 6(2021, 08) [[Internet Explorer 6... Despite how bad this brow
 
 Interface issues in 3.0 are well documented in [3.0 Windows Default Theme Issues](https://wiki.mozilla.org/Firefox/3.0_Windows_Default_Theme_Issues).
 
-![image](https://user-images.githubusercontent.com/25581533/141686499-094ec6e5-eb5c-4fdb-8a60-5cacfcec3667.png)
-[Internet Explorer 7](https://it.wikipedia.org/wiki/Windows_Internet_Explorer_7)
-![image](https://user-images.githubusercontent.com/25581533/141686755-4f02a242-995a-4d0f-919a-dc10059bc692.png)
-Chrome
-![image](https://user-images.githubusercontent.com/25581533/141687681-41c5f4b6-c67e-4b98-8164-7ce5ce2d1563.png)
-Firefox v3.5
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/141686499-094ec6e5-eb5c-4fdb-8a60-5cacfcec3667.png" alt="Internet Explorer 7"/>
+  <img src="https://user-images.githubusercontent.com/25581533/141686755-4f02a242-995a-4d0f-919a-dc10059bc692.png" alt="Chrome"/>
+  <img src="https://user-images.githubusercontent.com/25581533/141687681-41c5f4b6-c67e-4b98-8164-7ce5ce2d1563.png" alt="Firefox v3.5"/>
+  <div align="center">Internet Explorer 7, Chrome, Firefox v3.5 [<a href="https://it.wikipedia.org/wiki/Windows_Internet_Explorer_7">wikipedia</a>]</div>
+</p>
 
 As you can see,
 - Menu bar takes up space
@@ -48,27 +54,35 @@ As you can see,
 
 Problems like this were scattered.
 
-![Height-Comparison-Example-001](https://user-images.githubusercontent.com/25581533/141688118-9742c5c0-019f-470e-938b-7301ab6a6dab.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/141688118-9742c5c0-019f-470e-938b-7301ab6a6dab.png" alt="UI height comparison"/>
+  <div align="center">UI height comparison</div>
+</p>
 
-(UI height comparison)
-
-![Firefox-XP-Example-001.png](https://user-images.githubusercontent.com/25581533/141990495-95f16245-42b2-4423-bf6c-bc2b91f79f81.png)
-
-(Complex structure)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/141990495-95f16245-42b2-4423-bf6c-bc2b91f79f81.png" alt="Complex structure"/>
+  <div align="center">Complex structure</div>
+</p>
 
 ### Related Fork
 
 A fork that still retains the UI from this time is [SeaMonkey](https://www.seamonkey-project.org/), which forked to keep Mozilla suite features like mail, newsgroups and feeds, and IRC chat.
 
-![image](https://user-images.githubusercontent.com/25581533/141995106-fe0563ea-4ce6-4b3d-ab42-a6a0148e0fdc.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/141995106-fe0563ea-4ce6-4b3d-ab42-a6a0148e0fdc.png" alt="SeaMonkey"/>
+  <div align="center">SeaMonkey</div>
+</p>
 
 ## Classic (v4, 2016.10)
 
-Thus, v4.0 was released after a [large-scale UI reconstruction project](https://wiki.mozilla.org/Firefox/Projects/New_Theme) was launched!!
-It is the longest-lived UI and loved by many people.
+Thus, v4.0 was released after a [large-scale UI reconstruction project](https://wiki.mozilla.org/Firefox/Projects/New_Theme) was launched!!<br/>
+It is the longest-lived UI and loved by many people.<br/>
 Commonly called a `Classic theme`.
 
-![Height-Comparison-Example-001](https://user-images.githubusercontent.com/25581533/141997084-570bf0a6-fc77-483f-abd3-fd68afc00672.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/141997084-570bf0a6-fc77-483f-abd3-fd68afc00672.png" alt="Firefox Classic"/>
+  <div align="center">Firefox Classic</div>
+</p>
 
 ### Features
 
@@ -84,7 +98,7 @@ Commonly called a `Classic theme`.
 
 ### Explanation
 
-The most encouraging thing in the Classic UI is the design of the app button.
+The most encouraging thing in the Classic UI is the design of the app button.<br/>
 The existing menu bar serves to include all menus that are difficult to include in the basic UI, occupies a considerable amount of space and is difficult to explore with submenus.
 
 Unlike Safari and Chrome, where all menu items were divided into individual pages or tool buttons, they were pushed into the app button, preserving the configuration of the existing menu bar as much as possible, while supplementing the shortcomings.
@@ -94,16 +108,22 @@ Unlike Safari and Chrome, where all menu items were divided into individual page
 - Matches the UI of Windows
 - Organize and [clean up menu groups](https://wiki.mozilla.org/Menu_cleanup)
 
-![image](https://user-images.githubusercontent.com/25581533/142013028-cf188e20-ad4b-46ed-9ff9-6b4f1875c946.png)
-App menu, a great composition that it won't be a problem to stay until 2021. [How to Display the Menu Bar in Firefox](https://www.solveyourtech.com/how-display-menu-bar-firefox/)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/142013028-cf188e20-ad4b-46ed-9ff9-6b4f1875c946.png" alt="App menu"/>
+  <div align="center">App menu, a great composition that it won't be a problem to stay until 2021. [<a href="https://www.solveyourtech.com/how-display-menu-bar-firefox/">How to Display the Menu Bar in Firefox</a>]</div>
+</p>
 
 Also, like general Firefox (orange), privacy mode (purple), and nightly (blue), the color changed depending on the program status or distribution channel, and it served as an identity, so we can judge that it was good for branding.
 
-![image](https://user-images.githubusercontent.com/25581533/142014604-40f0c1d9-7c28-485e-bc6d-903c2cfb63a4.png)
-Purple app menu in private mode. [How to turn on private browsing in Mozilla Firefox?](https://mashtips.com/private-browsing-mozilla-firefox/)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/142014604-40f0c1d9-7c28-485e-bc6d-903c2cfb63a4.png" alt="Purple app menu"/>
+  <div align="center">Purple app menu in private mode. [<a href="https://mashtips.com/private-browsing-mozilla-firefox/">How to turn on private browsing in Mozilla Firefox?</a>]</div>
+</p>
 
-![image](https://user-images.githubusercontent.com/25581533/142014872-91ef57bd-c74d-421d-88bf-0840e428165e.png)
-Blue app menu button for Nightly channel [](https://aris-at-mozilla.blogspot.com/2013/08/optimize-australis-ui-4-icons-text-mode.html)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/142014872-91ef57bd-c74d-421d-88bf-0840e428165e.png" alt="Blue app menu"/>
+  <div align="center">Blue app menu button for Nightly channel [<a href="https://aris-at-mozilla.blogspot.com/2013/08/optimize-australis-ui-4-icons-text-mode.html">Modifiy Australis UI #4 - icons + text mode</a>]</div>
+</p>
 
 It's very symbolic, but it's well designed, so if `userChromeJS` is introduced in the future, I definitely want to create an option to restore the app menu button (no menu bar - menu bar - menu button).
 
