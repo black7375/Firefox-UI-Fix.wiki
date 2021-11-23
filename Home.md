@@ -11,3 +11,7 @@ Welcome to the Firefox-UI-Fix wiki!
 
 ## Tips
 [Wiki:Tips](https://github.com/black7375/Firefox-UI-Fix/wiki/Tips)
+
+## Articles
+
+[[Article] 0. Firefox UI UX history](https://github.com/black7375/Firefox-UI-Fix/wiki/%5BArticle%5D-0.-Firefox-UI-UX-history)
