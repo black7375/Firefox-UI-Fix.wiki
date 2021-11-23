@@ -6,14 +6,14 @@ It's also one of the ways to prevent divisions in the community, given that ther
 <p align="center">
   <img src="https://user-images.githubusercontent.com/25581533/141683937-ae564033-fbb8-4b7a-9fff-4b3fe3fd388b.png" alt="Phoenix" />
   <div align="center">Phoenix(2002, 09) returns from the ashes following Netscape's maintenance [<a href="https://en.wikipedia.org/wiki/Firefox_early_version_history">Firefox early version history</a>]</div>
-</p>
+</p><br/>
 
 Big orange buttons stand out.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/25581533/141685010-e7804ca8-abb8-4bad-aa81-a4fb29f2ef08.png" alt="Firefox v1~v3" />
   <div align="center">Firefox v1(2004.11), v2(2006.10), v3(2008.6) [<a href="https://micheljansen.org/blog/entry/1076">The Importance and Problems of Autoupdate</a>]</div>
-</p>
+</p><br/>
 
 v1~v3 are classic UI that we remember when we were in the early 2000s.<br/>
 There are colors in the icon, and abstraction is not achieved.
@@ -45,7 +45,7 @@ Interface issues in 3.0 are well documented in [3.0 Windows Default Theme Issues
   <img src="https://user-images.githubusercontent.com/25581533/141686755-4f02a242-995a-4d0f-919a-dc10059bc692.png" alt="Chrome"/>
   <img src="https://user-images.githubusercontent.com/25581533/141687681-41c5f4b6-c67e-4b98-8164-7ce5ce2d1563.png" alt="Firefox v3.5"/>
   <div align="center">Internet Explorer 7, Chrome, Firefox v3.5 [<a href="https://it.wikipedia.org/wiki/Windows_Internet_Explorer_7">wikipedia</a>]</div>
-</p>
+</p><br/>
 
 As you can see,
 - Menu bar takes up space
@@ -111,7 +111,7 @@ Unlike Safari and Chrome, where all menu items were divided into individual page
 <p align="center">
   <img src="https://user-images.githubusercontent.com/25581533/142013028-cf188e20-ad4b-46ed-9ff9-6b4f1875c946.png" alt="App menu"/>
   <div align="center">App menu, a great composition that it won't be a problem to stay until 2021. [<a href="https://www.solveyourtech.com/how-display-menu-bar-firefox/">How to Display the Menu Bar in Firefox</a>]</div>
-</p>
+</p><br/>
 
 Also, like general Firefox (orange), privacy mode (purple), and nightly (blue), the color changed depending on the program status or distribution channel, and it served as an identity, so we can judge that it was good for branding.
 
@@ -123,7 +123,7 @@ Also, like general Firefox (orange), privacy mode (purple), and nightly (blue), 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/25581533/142014872-91ef57bd-c74d-421d-88bf-0840e428165e.png" alt="Blue app menu"/>
   <div align="center">Blue app menu button for Nightly channel [<a href="https://aris-at-mozilla.blogspot.com/2013/08/optimize-australis-ui-4-icons-text-mode.html">Modifiy Australis UI #4 - icons + text mode</a>]</div>
-</p>
+</p><br/>
 
 It's very symbolic, but it's well designed, so if `userChromeJS` is introduced in the future, I definitely want to create an option to restore the app menu button (no menu bar - menu bar - menu button).
 
@@ -132,7 +132,7 @@ However, I plan to take some of the advantages of a modern UI and design it in a
 <p align="center">
   <img src="https://user-images.githubusercontent.com/25581533/142016229-403e841b-8668-4a30-b60c-6e29a8921c99.png" alt="Amazon's mega dropdown"/>
   <div align="center">Amazon's mega drop menu [<a href="https://bjk5.com/post/44698559168/breaking-down-amazons-mega-dropdown">Breaking down Amazon’s mega dropdown</a>]</div>
-</p>
+</p><br/>
 
 The second most important change is the introduction of UI abstractions and systematic interactions.<br/>
 The `Stop` / `Go` / `Reload` buttons on the URL bar are combined into one, so that `Go` when entering an address, `Stop` during loading, and `Reload` button after loading are displayed for simplicity.<br/>
@@ -141,7 +141,7 @@ And the interaction has been changed to be systematic when hovering or clicking.
 <p align="center">
   <img src="https://user-images.githubusercontent.com/25581533/142017092-d32d22cd-a4e1-4feb-8d6f-e4767db2d54a.png" alt="Firefox Classic Buttons"/>
   <div align="center">Each line has a normal, hover, and pressed state.</div>
-</p>
+</p><br/>
 
 In addition, you can see that mozilla have worked hard to provide a UI optimized for [Windows](https://wiki.mozilla.org/Firefox/Projects/New_Theme/Windows), [Linux](https://wiki.mozilla.org/Firefox/Projects/New_Theme/Linux), and [Mac](https://wiki.mozilla.org/Firefox/Projects/New_Theme/Mac).
 
@@ -150,7 +150,7 @@ In addition, you can see that mozilla have worked hard to provide a UI optimized
 <p align="center">
   <img src="https://user-images.githubusercontent.com/25581533/142018099-8d7aa979-1221-43c5-9db8-0971673993bd.png" alt="Pale Moon"/>
   <div align="center">Pale Moon</div>
-</p>
+</p><br/>
 
 A fork that retains the Classic UI well is [Pale Moon](https://www.palemoon.org/).
 
@@ -162,7 +162,7 @@ It was a change that put [a lot of effort](https://web.archive.org/web/201412050
 <p align="center">
   <img src="https://user-images.githubusercontent.com/25581533/142030775-2ffdb6dc-b360-4e32-b736-7a69b937503d.png" alt="Australis"/>
   <div align="center">Australis</div>
-</p>
+</p><br/>
 
 Linux, Mac, Windows’s Firefox [Firefox and Flux: A New, Beautiful Browser is Coming](http://www.donotlick.com/2014/04/28/firefox-and-flux-a-new-beautiful-browser-is-coming/)
 
@@ -185,7 +185,7 @@ The Firefox team wanted it to feel fast and soft.
 <p align="center">
   <img src="https://user-images.githubusercontent.com/25581533/142246746-dba85c1e-b835-459c-9865-0bd365147e8b.png" alt="Australis oncept sketch"/>
   <div align="center">Concept sketch [<a href="https://web.archive.org/web/20141204034903/http://blog.mozilla.org/ux/2014/05/redesigning-firefox/">(Re)Designing Firefox</a>]</div>
-</p>
+</p><br/>
 
 Currently (2021), the UI with rounding is a trend (Apple Bigsur, Microsoft Fluent, Google Material You), so the decision to make it feel soft seems good.
 
@@ -193,7 +193,7 @@ Currently (2021), the UI with rounding is a trend (Apple Bigsur, Microsoft Fluen
   <img src="https://user-images.githubusercontent.com/25581533/142249531-c9143a2e-8552-4ee8-bd2a-3944f123a204.png" alt="Soft texture"/>
   <img src="https://user-images.githubusercontent.com/25581533/142248648-3b018d2a-4878-40e0-a0b0-7eab729f5303.png" alt="Curved Tab"/>
   <div align="center">Soft, streamlined UI [<a href="https://www.slideshare.net/madhava/ux-overview-fxworkweekapril2012">Firefox User-Experience Toronto Workweek</a>]</div>
-</p>
+</p><br/>
 
 The overall menu layout was done using [heatmaps](https://web.archive.org/web/20141205033403/http://blog.mozilla.org/ux/2012/06/firefox-heatmap-study-2012-results-are-in/).
 It may be difficult to maintain the design balance due to the slightly different sizes, but it has been carefully designed to minimize side effects.
@@ -211,14 +211,14 @@ Also called light theme, an API is provided to set the color and background of t
 <p align="center">
   <img src="https://user-images.githubusercontent.com/25581533/142252476-39c69c21-f202-4929-9f27-3b363575afd5.png" alt="Light weight theme"/>
   <div align="center">A light theme that can include a background image</div>
-</p>
+</p><br/>
 
 The customizable UI that allows you to freely arrange functions on panels and toolbars by drag and drop is a huge advantage compared to other browsers that are still difficult to customize.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/25581533/142252693-caf7fd2b-5e71-4295-9b2e-f115b1f455ca.png" alt="Drag & Drop customizing UI"/>
   <div align="center">Drag & Drop customizing UI</div>
-</p>
+</p><br/>
 
 You can also see the panel UI (pop-up of the hamburger menu), which has been greatly divided between likes and dislikes.<br/>
 I've heard a lot of people say it's like a tablet, but in fact, the Firefox team's intention was also an ambitious decision to move away from existing PCs (Windows, Linux, Mac) and have continuity with mobile (Android phones and tablets, Windows 8 Metro UI, Firefox OS).
@@ -228,7 +228,7 @@ In the end, the goal was a failure in that there were many different likes and d
   <img src="https://user-images.githubusercontent.com/25581533/142249531-c9143a2e-8552-4ee8-bd2a-3944f123a204.png" alt="Multi platform plan"/>
   <img src="https://user-images.githubusercontent.com/25581533/142255779-036c1242-9809-44f8-bc15-5e3dbb4c7776.png" alt="Multi platform UI"/>
   <div align="center">Consider multi platform</div>
-</p>
+</p><br/>
 
 Another notable change is the Settings UI.<br/>
 In the existing Firefox, the following nightmare unfolded when the setting screen was configured in a pop-up method and new functions were added.
@@ -236,14 +236,14 @@ In the existing Firefox, the following nightmare unfolded when the setting scree
 <p align="center">
   <img src="https://user-images.githubusercontent.com/25581533/142256597-5e5b8e76-ce3d-4aa0-9545-038b488f8204.png" alt="Settings popup UI"/>
   <div align="center">Settings popup UI [<a href="http://www.donotlick.com/2014/05/20/firefoxs-redesigned-preferences-feel-more-like-the-web/">Firefox’s Redesigned Preferences Feel More like the Web</a>]</div>
-</p>
+</p><br/>
 
 However, with the creation of a content-based UI that manages tabs,
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/25581533/142256908-b23f9aff-20c5-48e7-98f0-e33728f71be1.png" alt="Contents based Setting UI"/>
   <div align="center">Contents based Setting UI</div>
-</p>
+</p><br/>
 
 improvements have been made in various aspects.
 - Consistency between devices/OS: can be displayed with a similar interface whether it is PC or mobile
@@ -299,13 +299,13 @@ For a visual redesign, the tab shape has been changed to a right angle, and the 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/25581533/142760037-80328576-4bb3-40df-b317-1fbbaa6831bf.png" alt="Tab UI"/>
   <div align="center">Tab UI</div>
-</p>
+</p><br/>
 
 Grid type panels, which many people hated, have been changed to list format.
 <p align="center">
   <img src="https://user-images.githubusercontent.com/25581533/142760037-80328576-4bb3-40df-b317-1fbbaa6831bf.png" alt="List panel"/>
   <div align="center">List panel on Windows 10 and Mac [<a href="https://dolske.wordpress.com/category/photonupdate/">Photon Engineering Newsletter</a>]</div>
-</p>
+</p><br/>
 
 The page action menu was an element that could keep the address bar neat and customizable.
 <p align="center">
@@ -317,8 +317,7 @@ As for the combined bookmark menu, a library menu that bundles several things at
 <p align="center">
   <img src="https://user-images.githubusercontent.com/25581533/142759364-4160beed-8266-4147-8f77-d6f67feed359.png" alt="Libray button"/>
   <div align="center">Libray button</div>
-</p>
-
+</p><br/>
 
 When the Photon design is adopted, the point of differentiation from other browsers is the animation.<br/>
 The [cubic curve values](https://cubic-bezier.com/#.07,.95,0,1) ​​show that it is designed to stand out and be responsive, and it takes full advantage of the compositor with the [SVG filmstrip technique](https://msuja.ws/svg.html).
@@ -371,8 +370,7 @@ The title bar is designed to take advantage of OS-specific features such as high
 <p align="center">
   <img src="https://user-images.githubusercontent.com/25581533/142760276-106c7b79-dd6f-44e8-a992-d38c4356a26e.png" alt="Mac Vibrancy Effect"/>
   <div align="center">Mac Vibrancy Effect</div>
-</p>
-
+</p><br/>
 
 In addition, it supports various screen sizes and input devices thanks to the density setting and the drag space setting.
 
@@ -383,7 +381,7 @@ In addition, it supports various screen sizes and input devices thanks to the de
 <p align="center">
   <img src="https://user-images.githubusercontent.com/25581533/142760512-450b82b2-aa7f-47d0-a458-1cdfa35f8569.gif" alt="Drag space setting"/>
   <div align="center">Drag space setting</div>
-</p>
+</p><br/>
 
 Photon also actively tried performance improvements as part of Firefox Quantum.
 
@@ -445,7 +443,7 @@ What I like the most about Proton is that the menus and modal boxes are also sty
   <img src="https://user-images.githubusercontent.com/25581533/142770881-8ef0b072-ae2a-496f-9dd7-2e6a16261f7a.png" alt="Dialog"/>
   <img src="https://user-images.githubusercontent.com/25581533/142770920-fc744d1f-26d3-4659-be91-70d7e8fed1f8.png" alt="Popup Box"/>
   <div align="center">Dialog & Popup Box[<a href="https://blog.mozilla.org/ux/2021/06/content-design-considerations-for-the-new-firefox/">Content design considerations for the new Firefox</a>]</div>
-</p>
+</p><br/>
 
 Comparing colors and icons, more consistent color tones, thinner icons, and rounding stand out.
 
@@ -457,7 +455,7 @@ Comparing colors and icons, more consistent color tones, thinner icons, and roun
 <p align="center">
   <img src="" alt="Proton's UI"/>
   <div align="center">Proton's Consistent Colors/Thin Icons/Rounding</div>
-</p>
+</p><br/>
 
 I also like the overall animation change, which is pretty neat.
 
@@ -465,7 +463,7 @@ I also like the overall animation change, which is pretty neat.
   <img src="https://user-images.githubusercontent.com/25581533/142771051-b9cd2e05-4c94-48ea-95be-9c4f8a56f288.gif" alt="Reload animation"/>
   <img src="https://user-images.githubusercontent.com/25581533/142771072-87c121d2-73ba-4adb-b5ea-d13dba8b1654.gif" alt="Download animation"/>
   <div align="center">Reload & Download animation</div>
-</p>
+</p><br/>
 
 Another important change is the introduction of a skeleton screen to make the start feel fast. (Only windows)
 
@@ -478,7 +476,7 @@ Another important change is the introduction of a skeleton screen to make the st
 <p align="center">
   <img src="https://user-images.githubusercontent.com/25581533/142771312-aa11bfe2-5a13-40c4-a22a-eddf7eca011d.png" alt="Skeleton Screen"/>
   <div align="center">Skeleton Screen</div>
-</p>
+</p><br/>
 
 Other small but useful changes are when there is no favicon information, it is properly processed and displayed in a new tab.
 
@@ -491,7 +489,7 @@ Other small but useful changes are when there is no favicon information, it is p
 <p align="center">
   <img src="https://user-images.githubusercontent.com/25581533/142771609-559de849-e6aa-45da-8be4-87052f0382d4.png" alt="Automatically generated"/>
   <div align="center">Automatically generated favicons (top row)</div>
-</p>
+</p><br/>
 
 One of Proton's most puzzling decisions was the removal of the Page Actions menu button.<br/>
 From heatmaps via telemetry
@@ -499,7 +497,7 @@ From heatmaps via telemetry
 <p align="center">
   <img src="https://user-images.githubusercontent.com/25581533/142771152-714b68da-f0c6-41f0-9839-956d22512df2.png" alt="Photon Hitmap"/>
   <div align="center">Photon Hitmap [<a href="https://blog.mozilla.org/en/mozilla/news/modern-clean-new-firefox-clears-the-way-to-all-you-need-online/">Modern, clean new Firefox clears the way to all you need online</a>]</div>
-</p>
+</p><br/>
 
 The significance of the page action menu was to serve as a kind of overflow menu to cleanly drive infrequently used functions.<br/>
 The low frequency of the heatmap was justified for its purpose and is not a reason to remove it.
@@ -509,6 +507,6 @@ Existing Australis also organized the menu based on the heat map, but it was lim
 <p align="center">
   <img src="https://user-images.githubusercontent.com/25581533/142771381-8cf3be6f-f49a-4d29-9d01-d194f8d75eb2.png" alt="Australis Heatmaps"/>
   <div align="center">Australis Heatmaps</div>
-</p>
+</p><br/>
 
 Here, we only dealt with the UI of Firefox, but we are trying to achieve a competitive advantage by analyzing the strengths and weaknesses of at least 10 different browsers excluding Firefox and including them in the roadmap.
