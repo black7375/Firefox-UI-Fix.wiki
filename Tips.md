@@ -154,6 +154,33 @@ or Using this addon
 Use this code:
 - https://github.com/WesleyBranton/Remove-Firefox-Megabar/blob/master/remove_megabar.css
 
+
+## Always show close button on background tab only on hover
+
+```css
+.tabbrowser-tab:not([visuallyselected]) .tab-close-button {
+  visibility: collapse !important;
+  opacity: 0;
+}
+.tabbrowser-tab:hover .tab-close-button {
+  visibility: visible !important;
+  opacity: 1;
+}
+
+/* Animate */
+@media (prefers-reduced-motion: no-preference) {
+  /* Fade out */
+  .tabbrowser-tab:not([visuallyselected]) .tab-close-button {
+    transition: opacity 0.1s var(--animation-easing-function) !important;
+  }
+
+  /* Fade in */
+  .tabbrowser-tab:hover .tab-close-button {
+    transition: opacity 0.25s var(--animation-easing-function) !important;
+  }
+}
+```
+
 ## Center Tab Label
 
 **Before - After**
@@ -317,33 +344,6 @@ And also use this code:
   }
 }
 ```
-
-## Show close button on background tab only on hover
-
-```css
-.tabbrowser-tab:not([visuallyselected]) .tab-close-button {
-  visibility: collapse !important;
-  opacity: 0;
-}
-.tabbrowser-tab:hover .tab-close-button {
-  visibility: visible !important;
-  opacity: 1;
-}
-
-/* Animate */
-@media (prefers-reduced-motion: no-preference) {
-  /* Fade out */
-  .tabbrowser-tab:not([visuallyselected]) .tab-close-button {
-    transition: opacity 0.1s var(--animation-easing-function) !important;
-  }
-
-  /* Fade in */
-  .tabbrowser-tab:hover .tab-close-button {
-    transition: opacity 0.25s var(--animation-easing-function) !important;
-  }
-}
-```
-
 
 ## Account Panel Layout
 **Original**
