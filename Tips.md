@@ -1,3 +1,12 @@
+## Privacy
+
+Please refer to the following settings:
+
+- [arkenfox/user.js](https://github.com/arkenfox/user.js/)
+- [pyllyukko/user.js](https://github.com/pyllyukko/user.js/)
+- [Narsil/desktop_user.js](https://git.nixnet.services/Narsil/desktop_user.js)
+- [LibreWolf settings](https://gitlab.com/librewolf-community/settings)
+
 ## Only Sharpen Scrolling
 
 **Before - After**
