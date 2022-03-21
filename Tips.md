@@ -205,7 +205,7 @@ Use this code:
 Use this code:
 ```css
 /* Based on https://github.com/MrOtherGuy/firefox-csshacks/blob/master/chrome/centered_tab_label.css */
-.tab-label-container{ display: grid; justify-content: safe center; }
+.tab-label-container{ display: grid; justify-content: safe center; align-items: safe center; }
 .tab-label,.tab-secondary-label{ overflow: hidden; }
 
 .tabbrowser-tab[selected]:not(:hover) .tab-label-container:not([textoverflow]),
