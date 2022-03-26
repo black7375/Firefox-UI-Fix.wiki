@@ -303,7 +303,7 @@ For a visual redesign, the tab shape has been changed to a right angle, and the 
 
 Grid type panels, which many people hated, have been changed to list format.
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/25581533/142760037-80328576-4bb3-40df-b317-1fbbaa6831bf.png" alt="List panel"/>
+  <img src="https://user-images.githubusercontent.com/25581533/160223950-8656c6e1-827e-4112-999c-ba1499414c9d.png" alt="List panel"/>
   <div align="center">List panel on Windows 10 and Mac [<a href="https://dolske.wordpress.com/category/photonupdate/">Photon Engineering Newsletter</a>]</div>
 </p><br/>
 
