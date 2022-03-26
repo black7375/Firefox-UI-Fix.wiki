@@ -491,12 +491,12 @@ What I like the most about Proton is that the menus and modal boxes are also sty
 Comparing colors and icons, more consistent color tones, thinner icons, and rounding stand out.
 
 <p align="center">
-  <img src="" alt="Photon's UI"/>
+  <img src="https://user-images.githubusercontent.com/25581533/160223432-119b82ab-bbc9-4f53-9916-a02f616c4203.png" alt="Photon's UI"/>
   <div align="center">Different Kinds of Colors / Thick Icons / Right Angles in Photon</div>
 </p>
 
 <p align="center">
-  <img src="" alt="Proton's UI"/>
+  <img src="https://user-images.githubusercontent.com/25581533/160223580-729991ac-5a7a-4ed2-8502-5c8c80565cba.png" alt="Proton's UI"/>
   <div align="center">Proton's Consistent Colors/Thin Icons/Rounding</div>
 </p><br/>
 
