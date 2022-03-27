@@ -450,7 +450,7 @@ This is the moment I started working on themes.
 ### Features
 
 - Neatly organized menu
-- Iscon that are pretty enough to remind of the edge
+- Icon that are pretty enough to remind of the edge
 - Some of animations that I like & skeleton screens
 - Stylish color scheme
 - Moderate rounding
