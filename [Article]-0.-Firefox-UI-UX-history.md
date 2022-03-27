@@ -273,7 +273,7 @@ There is a fork browser called [Basilisk](https://www.basilisk-browser.org).
   <div align="center">Basilisk's customization UI</div>
 </p>
 
-## Photon (v57, 2017)
+## Photon (v57, 2017.11)
 
 [Photon](https://design.firefox.com/photon/) was a generally well-received update to the UI that was used until June of this year(2021), when Proton appeared.
 
