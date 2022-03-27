@@ -73,7 +73,7 @@ A fork that still retains the UI from this time is [SeaMonkey](https://www.seamo
   <div align="center">SeaMonkey</div>
 </p>
 
-## Classic (v4, 2016.10)
+## Classic (v4, 2011.3)
 
 Thus, v4.0 was released after a [large-scale UI reconstruction project](https://wiki.mozilla.org/Firefox/Projects/New_Theme) was launched!!<br/>
 It is the longest-lived UI and loved by many people.<br/>
@@ -255,6 +255,7 @@ Parts where you can feel other details
   <img src="https://user-images.githubusercontent.com/25581533/142257159-5ce04e6a-d4a2-4647-a6ca-8e1c69e31a85.png" alt="Australis UI detail"/>
   <div align="center">Australis UI detail</div>
 </p>
+
 - Go forward only when it is possible to go forward.
 - Download button is available only when there is a download
 - Combine Bookmarks and Bookmarks menu
