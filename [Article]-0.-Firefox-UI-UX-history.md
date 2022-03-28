@@ -554,3 +554,6 @@ Existing Australis also organized the menu based on the heat map, but it was lim
 </p><br/>
 
 Here, we only dealt with the UI of Firefox, but we are trying to achieve a competitive advantage by analyzing the strengths and weaknesses of at least 10 different browsers excluding Firefox and including them in the roadmap.
+
+
+Discuss on [Hacker News](https://news.ycombinator.com/item?id=30820894).
