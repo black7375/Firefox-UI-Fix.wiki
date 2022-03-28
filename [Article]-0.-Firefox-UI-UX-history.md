@@ -21,7 +21,7 @@ There are colors in the icon, and abstraction is not achieved.
 It was similar to Internet Explorer 6.
 <p align="center">
   <img src="https://user-images.githubusercontent.com/25581533/141685183-fc98a7d8-4dc8-4cca-84a7-349c267c19b3.png" alt="Internet Explorer 6" />
-  <div align="center">Internet Explorer 6(2021, 08) [<a href="https://www.reddit.com/r/nostalgia/comments/5n1xlg/internet_explorer_6_despite_how_bad_this_browser/">Internet Explorer 6... Despite how bad this browser was, its layout gives me a nostalgic feeling of surfing the web at a young age...</a>]</div>
+  <div align="center">Internet Explorer 6(2001, 08) [<a href="https://www.reddit.com/r/nostalgia/comments/5n1xlg/internet_explorer_6_despite_how_bad_this_browser/">Internet Explorer 6... Despite how bad this browser was, its layout gives me a nostalgic feeling of surfing the web at a young age...</a>]</div>
 </p>
 
 ### Features
