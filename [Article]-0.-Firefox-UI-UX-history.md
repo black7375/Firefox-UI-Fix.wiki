@@ -302,11 +302,35 @@ For a visual redesign, the tab shape has been changed to a right angle, and the 
   <div align="center">Tab UI</div>
 </p><br/>
 
-Grid type panels, which many people hated, have been changed to list format.
+Grid type panels, which many people hated, have been changed to list format.  
 <p align="center">
   <img src="https://user-images.githubusercontent.com/25581533/160223950-8656c6e1-827e-4112-999c-ba1499414c9d.png" alt="List panel"/>
   <div align="center">List panel on Windows 10 and Mac [<a href="https://dolske.wordpress.com/category/photonupdate/">Photon Engineering Newsletter</a>]</div>
 </p><br/>
+
+There may be disagreements, but I think the [list form is appropriate](https://github.com/mozilla-mobile/fenix/issues/14320#issuecomment-699557248).
+<details><summary>Grid vs List</summary>
+<blockquote><b>When to use a grid view:</b>
+<ul>
+<li>If the image of the result item is most important to the user.</li>
+<li>If a user needs to be able to compare items visually (e.g. to compare shoes).</li>
+</ul>
+
+<b>When to use a list:</b>
+<ul>
+<li>If your results need descriptions or supporting text.</li>
+<li>If your images are all similar and need a description to differentiate.</li>
+</ul>
+<div align="right">- <a href="https://uxdesign.cc/ui-cheat-sheet-list-vs-grids-48151a7262a7">UI cheat sheet: list vs grids</a></div>
+
+<br/>
+<ul>
+<li>List View Prevents Overscrolling: Many designers use grid view because it’s more appealing to the eye. But the problem is that grid view forces users to scroll more. Grid view includes images which make the page much longer.</li>
+<li>List View Prevents Hasty Selections: Not only does grid view force users to scroll more, but it causes them to make hasty selections. Users get so stimulated by images that they’ll select the first option that appeals to them.</li>
+</ul>
+<div align="right">- <a href="https://uxmovement.com/mobile/list-vs-grid-view-when-to-use-which-on-mobile/">List vs. Grid View: When to Use Which on Mobile</a></div>
+</blockquote>
+</details>
 
 The page action menu was an element that could keep the address bar neat and customizable.
 <p align="center">
