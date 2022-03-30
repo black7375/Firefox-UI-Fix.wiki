@@ -161,10 +161,8 @@ It was a change that put [a lot of effort](https://web.archive.org/web/201412050
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/25581533/142030775-2ffdb6dc-b360-4e32-b736-7a69b937503d.png" alt="Australis"/>
-  <div align="center">Australis</div>
+  <div align="center">Linux, Mac, Windows’s Australis [<a href="http://www.donotlick.com/2014/04/28/firefox-and-flux-a-new-beautiful-browser-is-coming/">Firefox and Flux: A New, Beautiful Browser is Coming</a>]</div>
 </p><br/>
-
-Linux, Mac, Windows’s Firefox [Firefox and Flux: A New, Beautiful Browser is Coming](http://www.donotlick.com/2014/04/28/firefox-and-flux-a-new-beautiful-browser-is-coming/)
 
 ### Features
 
