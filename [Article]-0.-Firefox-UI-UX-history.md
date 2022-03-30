@@ -303,12 +303,8 @@ For a visual redesign, the tab shape has been changed to a right angle, and the 
 </p><br/>
 
 Grid type panels, which many people hated, have been changed to list format.  
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/25581533/160223950-8656c6e1-827e-4112-999c-ba1499414c9d.png" alt="List panel"/>
-  <div align="center">List panel on Windows 10 and Mac [<a href="https://dolske.wordpress.com/category/photonupdate/">Photon Engineering Newsletter</a>]</div>
-</p><br/>
-
 There may be disagreements, but I think the [list form is appropriate](https://github.com/mozilla-mobile/fenix/issues/14320#issuecomment-699557248).
+
 <details><summary>Grid vs List</summary>
 <blockquote><b>When to use a grid view:</b>
 <ul>
@@ -331,6 +327,10 @@ There may be disagreements, but I think the [list form is appropriate](https://g
 <div align="right">- <a href="https://uxmovement.com/mobile/list-vs-grid-view-when-to-use-which-on-mobile/">List vs. Grid View: When to Use Which on Mobile</a></div>
 </blockquote>
 </details>
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25581533/160223950-8656c6e1-827e-4112-999c-ba1499414c9d.png" alt="List panel"/>
+  <div align="center">List panel on Windows 10 and Mac [<a href="https://dolske.wordpress.com/category/photonupdate/">Photon Engineering Newsletter</a>]</div>
+</p><br/>
 
 The page action menu was an element that could keep the address bar neat and customizable.
 <p align="center">
