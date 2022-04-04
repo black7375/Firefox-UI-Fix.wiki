@@ -8,7 +8,8 @@ It's also one of the ways to prevent divisions in the community, given that ther
   <div align="center">Phoenix(2002, 09) returns from the ashes following Netscape's maintenance [<a href="https://en.wikipedia.org/wiki/Firefox_early_version_history">Firefox early version history</a>]</div>
 </p><br/>
 
-Big orange buttons stand out.
+Big orange buttons stand out.  
+For a history from Netscape, see: [A Visual Browser History, from Netscape 4 to Mozilla Firefox](http://www.andrewturnbull.net/mozilla/history.html)
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/25581533/141685010-e7804ca8-abb8-4bad-aa81-a4fb29f2ef08.png" alt="Firefox v1~v3" />
