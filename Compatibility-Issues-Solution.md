@@ -84,6 +84,7 @@ Refer [#28](https://github.com/black7375/Firefox-UI-Fix/issues/28) [#40](https:/
 
 <details><summary><b>Legacy</b></summary>
 Add this code
+
 ```css
   /** Panel - View ************************************************************/
   :root #appMenu-popup panelview {
@@ -102,6 +103,7 @@ Refer [#99](https://github.com/black7375/Firefox-UI-Fix/issues/99)
 
 <details><summary><b>Legacy</b></summary>
 Add this code
+
 ```css
   #nav-bar {
     box-shadow: none !important;
