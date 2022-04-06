@@ -1,3 +1,9 @@
+## Reddit Support Threads
+
+- [Firefox 89.0 release (Proton UI): let's help each other make the transition! (support thread)
+](https://www.reddit.com/r/firefox/comments/npdb3p/firefox_890_release_proton_ui_lets_help_each/)
+- [Download Behavior FF v98 above](https://www.reddit.com/r/firefox/comments/tdohiy/firefox_98_download_manager_support_thread/)
+
 ## Privacy
 
 Please refer to the following settings:
