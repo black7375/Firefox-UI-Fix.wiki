@@ -13,6 +13,11 @@ Please refer to the following settings:
 
 Refer: https://github.com/black7375/Firefox-UI-Fix/issues/188
 
+Other refs:
+- https://www.reddit.com/r/firefox/comments/kojli8/actually_smooth_scrolling_for_firefox_now/
+- https://www.reddit.com/r/firefox/comments/oqrejt/every_week_or_so_i_have_to_go_into_aboutconfig/
+- https://www.reddit.com/r/archlinux/comments/p2gngf/firefox_91_overrides_the_systems_scroll_settings/
+
 **Apply**
 
 https://github.com/black7375/Firefox-UI-Fix/blob/9ae9cc29e8e7549b85570977982544c1cc0bad5d/user.js#L193-L198
@@ -29,11 +34,6 @@ user_pref("general.smoothScroll.currentVelocityWeighting", "0.15"); //   "0.25"
 user_pref("general.smoothScroll.stopDecelerationWeighting", "0.6"); //    "0.4"
 ```
 </details>
-
-Other refs:
-- https://www.reddit.com/r/firefox/comments/kojli8/actually_smooth_scrolling_for_firefox_now/
-- https://www.reddit.com/r/firefox/comments/oqrejt/every_week_or_so_i_have_to_go_into_aboutconfig/
-- https://www.reddit.com/r/archlinux/comments/p2gngf/firefox_91_overrides_the_systems_scroll_settings/
 
 
 ## Smooth Scrolling
@@ -117,7 +117,8 @@ Search & replace from
 
 **Apply**
 
-- `browser.tabs.drawInTitlebar` to `false`
+- `browser.tabs.inTitlebar` to `1` (FF v96 Above)
+- `browser.tabs.drawInTitlebar` to `false` (FF v95 Below)
 
 ## Audio Label Show
 **Before - After**
@@ -126,6 +127,8 @@ Search & replace from
 ![Show Audio Label](https://user-images.githubusercontent.com/25581533/120107276-f8761f00-c14f-11eb-9655-2f7cef887b95.png)
 
 **Apply**
+
+- `userChrome.tab.sound_show_label` to `true`
 
 <details><summary><b>Legacy</b></summary>
 
@@ -150,6 +153,8 @@ Replace https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01dcce
 
 **Apply**
 
+- `userChrome.tab.always_show_tab_icon` to `true`
+
 <details><summary><b>Legacy</b></summary>
 
 ```css
@@ -173,6 +178,9 @@ or Using this addon
 Refer: [#280](https://github.com/black7375/Firefox-UI-Fix/pull/280)
 
 **Apply**
+
+- `userChrome.tab.close_button_at_hover` to `true` (Default)
+- `userChrome.tab.close_button_at_hover.always` to `true`
 
 <details><summary><b>Legacy</b></summary>
 
@@ -202,6 +210,27 @@ Refer: [#280](https://github.com/black7375/Firefox-UI-Fix/pull/280)
 
 </details>
 
+## Remove Closed Button at Pinned Tab
+**Before - After**
+
+![Close Button Removed](https://user-images.githubusercontent.com/77958663/119453060-9d1be980-bd69-11eb-8217-4279b260ad5e.png)
+![Close Button](https://user-images.githubusercontent.com/25581533/120107795-e4332180-c151-11eb-88df-80bfaba365b6.png)
+
+**Apply**
+
+- `userChrome.tab.close_button_at_pinned` to `true`
+
+<details><summary><b>Legacy</b></summary>
+
+Refer this code
+- https://github.com/black7375/Firefox-UI-Fix/blob/5858485e367106cc74bf36662d020038af88867f/userChrome.css#L390-L434
+- https://github.com/black7375/Firefox-UI-Fix/blob/5858485e367106cc74bf36662d020038af88867f/userChrome.css#L390-L467
+
+or Refer this
+- https://github.com/black7375/Firefox-UI-Fix/compare/hide-closebutton-at-pinned
+
+</details>
+
 ## Restore Megabar
 **Before - After**
 
@@ -209,6 +238,12 @@ Refer: [#280](https://github.com/black7375/Firefox-UI-Fix/pull/280)
 ![Restore Megabar](https://user-images.githubusercontent.com/25581533/121616280-21e95180-ca52-11eb-9a85-4386acf1bfd7.png)
 
 **Apply**
+
+- `userChrome.padding.urlView_expanding` to `true`
+- `userChrome.padding.urlView_result` to `true`
+- `userChrome.urlView.move_icon_to_left` to `true`
+- `userChrome.urlView.go_button_when_typing` to `true`
+- `userChrome.urlView.always_show_page_actions` to `true`
 
 <details><summary><b>Legacy</b></summary>
 
@@ -219,12 +254,18 @@ Use this code:
 
 ## Center Tab Label
 
+Refer: [issue #71](https://github.com/black7375/Firefox-UI-Fix/issues/71)
+
 **Before - After**
 
 ![original label](https://user-images.githubusercontent.com/25581533/124237128-b94c3c80-db06-11eb-8dee-3f15210c4d2e.png)
 ![centered label](https://user-images.githubusercontent.com/25581533/124236130-a127ed80-db05-11eb-9f8a-9233c34a0d21.png)
 
 **Apply**
+
+- `userChrome.tab.centered_label` to `true`
+
+<details><summary><b>Legacy</b></summary>
 
 Use this code:
 ```css
@@ -239,9 +280,11 @@ Use this code:
 #tabbrowser-tabs[closebuttons="activetab"] .tabbrowser-tab:not([selected]):not(:hover, [pinned]) .tab-label-container:not([textoverflow]) { margin-inline-end: 19px; }
 ```
 
-Refer: [issue #71](https://github.com/black7375/Firefox-UI-Fix/issues/71)
+</details>
 
 ## Drag Space
+
+Refer: [issue #210](https://github.com/black7375/Firefox-UI-Fix/issues/210)
 
 **Before-After**
 
@@ -249,6 +292,8 @@ Refer: [issue #71](https://github.com/black7375/Firefox-UI-Fix/issues/71)
 ![Drag space](https://user-images.githubusercontent.com/25581533/136696260-c9aab69a-e859-410b-b9f1-6f272eca5571.png)
 
 **Apply**
+
+- `userChrome.padding.drag_space` to `true`
 
 <details><summary><b>Legacy</b></summary>
 
@@ -265,9 +310,9 @@ https://github.com/black7375/Firefox-UI-Fix/blob/7acbf850ec212602c5845b640a2fb88
 
 </details>
 
-Refer: [issue #210](https://github.com/black7375/Firefox-UI-Fix/issues/210)
-
 ## First tab space
+
+Refer: [issue #229](https://github.com/black7375/Firefox-UI-Fix/issues/229)
 
 **Before-After**
 
@@ -275,6 +320,8 @@ Refer: [issue #210](https://github.com/black7375/Firefox-UI-Fix/issues/210)
 ![First tab space](https://user-images.githubusercontent.com/25581533/136699866-94591ba3-7ee6-4aa5-956f-e25dea40e2a9.png)
 
 **Apply**
+
+- `userChrome.padding.first_tab` to `true`
 
 <details><summary><b>Legacy</b></summary>
 
@@ -291,8 +338,6 @@ https://github.com/black7375/Firefox-UI-Fix/blob/dabc91cde340d5a85d092ba03bcdce1
 
 </details>
 
-Refer: [issue #229](https://github.com/black7375/Firefox-UI-Fix/issues/229)
-
 ## Tabs on bottom
 
 **Before-After**
@@ -302,9 +347,12 @@ Refer: [issue #229](https://github.com/black7375/Firefox-UI-Fix/issues/229)
 ![Tabs-on-bottom like IE](https://user-images.githubusercontent.com/25581533/133336720-ee26817d-d3de-4690-b82a-6c9c5ab06e17.png)
 - Before
 - After
-- After (like IE)
+- After (Above bookmark)
 
 **Apply**
+
+- `userChrome.tab.on_bottom` to `true`
+- `userChrome.tab.on_bottom.above_bookmark` to `true` (Above bookmark)
 
 <details><summary><b>Legacy</b></summary>
 
@@ -408,6 +456,8 @@ Replace Target: https://github.com/black7375/Firefox-UI-Fix/blob/5858485e367106c
 
 ![Image to right](https://user-images.githubusercontent.com/25581533/120108311-2b221680-c154-11eb-97f2-e4b6a5fd47c3.png)
 
+- `userChrome.icon.account_image_to_right` to `true`
+
 <details><summary><b>Legacy</b></summary>
 
 ```css
@@ -423,6 +473,8 @@ Replace Target: https://github.com/black7375/Firefox-UI-Fix/blob/5858485e367106c
 **Text to right**
 
 ![Text to Right](https://user-images.githubusercontent.com/25581533/120108331-39703280-c154-11eb-9a8a-ccf67b3fbbf5.png)
+
+- `userChrome.icon.account_label_to_right` to `true`
 
 <details><summary><b>Legacy</b></summary>
 
@@ -441,6 +493,9 @@ Replace Target: https://github.com/black7375/Firefox-UI-Fix/blob/5858485e367106c
 **Both to right**
 
 ![Both to Right](https://user-images.githubusercontent.com/25581533/120108325-35441500-c154-11eb-8470-0f9ae6296c1b.png)
+
+- `userChrome.icon.account_image_to_right` to `true`
+- `userChrome.icon.account_label_to_right` to `true`
 
 <details><summary><b>Legacy</b></summary>
 
@@ -465,6 +520,8 @@ Replace Target: https://github.com/black7375/Firefox-UI-Fix/blob/5858485e367106c
 ![Small Padding](https://user-images.githubusercontent.com/25581533/129913972-c341fd25-02aa-41de-998b-3fba3fd9d368.png)
 
 **Apply**
+
+- `userChrome.padding.menu_compact` to `true`
 
 <details><summary><b>Legacy</b></summary>
 
@@ -492,6 +549,9 @@ Change to
 
 **Apply**
 
+- `userChrome.padding.global_menubar` to `false`
+- `userChrome.icon.global_menubar` to `false`
+
 <details><summary><b>Legacy</b></summary>
 
 Remove this code
@@ -501,34 +561,23 @@ Remove this code
 
 </details>
 
-## Remove Closed Button at Pinned Tab
-**Before - After**
-
-![Close Button](https://user-images.githubusercontent.com/25581533/120107795-e4332180-c151-11eb-88df-80bfaba365b6.png)
-![Close Button Removed](https://user-images.githubusercontent.com/77958663/119453060-9d1be980-bd69-11eb-8217-4279b260ad5e.png)
-
-**Apply**
-
-<details><summary><b>Legacy</b></summary>
-
-Remove this code
-- https://github.com/black7375/Firefox-UI-Fix/blob/5858485e367106cc74bf36662d020038af88867f/userChrome.css#L390-L434
-- https://github.com/black7375/Firefox-UI-Fix/blob/5858485e367106cc74bf36662d020038af88867f/userChrome.css#L390-L467
-
-or Refer this
-- https://github.com/black7375/Firefox-UI-Fix/compare/hide-closebutton-at-pinned
-
-</details>
-
 ## Remove Close Button at Hover
 ![Hover close button](https://user-images.githubusercontent.com/25581533/129666378-42d7a817-255e-4139-80c2-f0c5d1b5d68c.png)
 
 **Apply**
 
+- `userChrome.tab.close_button_at_hover` to `false`
+
+<details><summary><b>Legacy</b></summary>
+
 Remove this code
 - https://github.com/black7375/Firefox-UI-Fix/blob/bcac6caf338b5aaed798ccae4cbdab97f0342298/userChrome.css#L1304-L1312
 
+</details>
+
 ## Remove Panel Strip
+
+Refer: [#148](https://github.com/black7375/Firefox-UI-Fix/issues/148), [#33](https://github.com/black7375/Firefox-UI-Fix/issues/33)
 
 **Before - After**
 
@@ -536,6 +585,8 @@ Remove this code
 ![Panel Strip Removed](https://user-images.githubusercontent.com/15121782/129254708-309a829a-42ec-4539-80cf-5b112c98fde2.png)
 
 **Apply**
+
+- `userChrome.panel.remove_strip` to `true`
 
 <details><summary><b>Legacy</b></summary>
 
@@ -547,8 +598,6 @@ Remove this code
 
 </details>
 
-Releate: [#148](https://github.com/black7375/Firefox-UI-Fix/issues/148), [#33](https://github.com/black7375/Firefox-UI-Fix/issues/33)
-
 ## Remove Panel Animation
 
 **Before - After**
@@ -557,6 +606,8 @@ Releate: [#148](https://github.com/black7375/Firefox-UI-Fix/issues/148), [#33](h
 ![Panel Animation Removed](https://user-images.githubusercontent.com/25581533/120108042-f06bae80-c152-11eb-9b1d-94f1355b5571.gif)
 
 **Apply**
+
+- `userChrome.decoration.disable_panel_animate` to `true`
 
 <details><summary><b>Legacy</b></summary>
 
@@ -572,6 +623,8 @@ Add Follow code
 ## Back to the original download panel
 
 **Apply**
+
+- `userChrome.decoration.download_panel` to `false`
 
 <details><summary><b>Legacy</b></summary>
 
