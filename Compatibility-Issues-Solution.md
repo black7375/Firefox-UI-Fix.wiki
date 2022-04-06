@@ -4,9 +4,11 @@ They are the OS and version that works best.
 
 ## Windows 7 minimize maximize close buttons hidden
 
+Refer [#218](https://github.com/black7375/Firefox-UI-Fix/issues/218)
+
 ![](https://user-images.githubusercontent.com/90575777/133000889-9839fb9a-7339-4d1c-9a5c-61c9910f89ed.png)
 
-Download [ff_win7_darkmode.reg](https://gist.githubusercontent.com/black7375/12852a63bd1d355dbdd3c2a723b29328/raw/5849f55c57651abf756042715c9d9c078103e3e4/ff_win7_darkmode.reg) and double-clicking on it. [#218](https://github.com/black7375/Firefox-UI-Fix/issues/218)
+Download [ff_win7_darkmode.reg](https://gist.githubusercontent.com/black7375/12852a63bd1d355dbdd3c2a723b29328/raw/5849f55c57651abf756042715c9d9c078103e3e4/ff_win7_darkmode.reg) and double-clicking on it.
 
 ## Not works darkmode in contents
 
