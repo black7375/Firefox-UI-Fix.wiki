@@ -639,6 +639,9 @@ You can just use https://github.com/black7375/Firefox-UI-Fix/tree/photon-like-ta
 
 ### Tab Width like Photon
 
+- `userChrome.tab.lepton_like_padding` to `false`
+- `userChrome.tab.photon_like_padding` to `true`
+
 <details><summary><b>Legacy</b></summary>
 
 Replace https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01dcce2df397439e02b4387/userChrome.css#L81-L83
@@ -696,6 +699,8 @@ Replace https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01dcce
 
 ### Context Line like Photon
 
+- `userChrome.tab.photon_like_contextline` to `true`
+
 <details><summary><b>Legacy</b></summary>
 
 ```css
@@ -733,6 +738,10 @@ Replace https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01dcce
 
 ### Right Angle Tab Shape like Photon
 
+- `userChrome.tab.box_shadow` to `false`
+- `userChrome.tab.bottom_rounded_corner` to `false`
+- `userChrome.rounding.square_tab` to `true`
+
 <details><summary><b>Legacy</b></summary>
 
 Replace https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01dcce2df397439e02b4387/userChrome.css#L10
@@ -750,6 +759,8 @@ https://github.com/black7375/Firefox-UI-Fix/blob/00b7d9fc123060a7448ad37f714c524
 </details>
 
 ### Tab Divide Line(seperator) like Photon
+
+- `userChrome.tab.static_separator` to `true`
 
 <details><summary><b>Legacy</b></summary>
 
@@ -789,6 +800,8 @@ Replace to https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01d
 You can just use https://github.com/black7375/Firefox-UI-Fix/tree/photon-like-panel
 
 ![photon like panel](https://user-images.githubusercontent.com/25581533/119942659-9ff12700-bf81-11eb-832f-8de2601baf84.png)
+
+- `userChrome.icon.panel_sparse` to `true`
 
 <details><summary><b>Legacy</b></summary>
 
