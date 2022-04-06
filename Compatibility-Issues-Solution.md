@@ -129,9 +129,9 @@ Change this code https://github.com/black7375/Firefox-UI-Fix/blob/ae2d5c89d02e7b
 
 ## Different context menu colors for content and toolbar
 
+Refer [#300](https://github.com/black7375/Firefox-UI-Fix/issues/300)
+
 ![image](https://user-images.githubusercontent.com/25581533/147965750-61ba2f9d-6978-441a-be16-e720aa547034.png)
 ![image](https://user-images.githubusercontent.com/25581533/147965725-650338bf-c066-4131-bf36-2d7288272321.png)
-
-Refer [#300](https://github.com/black7375/Firefox-UI-Fix/issues/300)
 
 - `widget.gtk.alt-theme.dark` to `false`.
