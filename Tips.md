@@ -11,9 +11,13 @@ Please refer to the following settings:
 
 **Before - After**
 
-Ref: https://github.com/black7375/Firefox-UI-Fix/issues/188
+Refer: https://github.com/black7375/Firefox-UI-Fix/issues/188
 
 **Apply**
+
+https://github.com/black7375/Firefox-UI-Fix/blob/9ae9cc29e8e7549b85570977982544c1cc0bad5d/user.js#L193-L198
+
+<details><summary><b>Legacy</b></summary>
 
 Add this codes at `user.js`
 
@@ -24,6 +28,7 @@ user_pref("general.smoothScroll.mouseWheel.durationMinMS",     80); //       50
 user_pref("general.smoothScroll.currentVelocityWeighting", "0.15"); //   "0.25"
 user_pref("general.smoothScroll.stopDecelerationWeighting", "0.6"); //    "0.4"
 ```
+</details>
 
 Other refs:
 - https://www.reddit.com/r/firefox/comments/kojli8/actually_smooth_scrolling_for_firefox_now/
@@ -33,9 +38,11 @@ Other refs:
 
 ## Smooth Scrolling
 
-Ref: https://github.com/black7375/Firefox-UI-Fix/issues/188
+Refer: https://github.com/black7375/Firefox-UI-Fix/issues/188
 
 **Apply**
+
+<details><summary><b>Legacy</b></summary>
 
 Add this codes at `user.js`
 
@@ -87,6 +94,8 @@ user_pref("toolkit.scrollbox.horizontalScrollDistance",         4);            /
 user_pref("toolkit.scrollbox.verticalScrollDistance",           3);            ///        3
 ```
 
+</details>
+
 ## System Accent Color
 - `-moz-accent-color`: Accent Color
 - `-moz-accent-color-foreground`: Accent Color with text color
@@ -108,7 +117,7 @@ Search & replace from
 
 **Apply**
 
-`about:config` => `browser.tabs.drawInTitlebar` to `false`
+- `browser.tabs.drawInTitlebar` to `false`
 
 ## Audio Label Show
 **Before - After**
@@ -118,6 +127,8 @@ Search & replace from
 
 **Apply**
 
+<details><summary><b>Legacy</b></summary>
+
 Replace https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01dcce2df397439e02b4387/userChrome.css#L281-L283
 
 ```css
@@ -125,6 +136,8 @@ Replace https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01dcce
   display: -moz-box !important;
 }
 ```
+
+</details>
 
 ## Always Show Tab Icon
 
@@ -137,6 +150,7 @@ Replace https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01dcce
 
 **Apply**
 
+<details><summary><b>Legacy</b></summary>
 
 ```css
 .tab-icon-image:not([src], [pinned], [crashed], [busy]) {
@@ -147,6 +161,8 @@ Replace https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01dcce
 And Remove These Codes:
 - https://github.com/black7375/Firefox-UI-Fix/blob/v4.0.0/userChrome.css#L1287-L1306
 
+</details>
+
 or Using this addon
 
 ![favioli](https://user-images.githubusercontent.com/25581533/121150744-4fa47f80-c833-11eb-875a-8addbab9d313.png)
@@ -154,9 +170,11 @@ or Using this addon
 
 ## Always show close button on background tab only on hover
 
-Related: [#280](https://github.com/black7375/Firefox-UI-Fix/pull/280)
+Refer: [#280](https://github.com/black7375/Firefox-UI-Fix/pull/280)
 
 **Apply**
+
+<details><summary><b>Legacy</b></summary>
 
 ```css
 .tabbrowser-tab:not([visuallyselected]) .tab-close-button {
@@ -182,6 +200,8 @@ Related: [#280](https://github.com/black7375/Firefox-UI-Fix/pull/280)
 }
 ```
 
+</details>
+
 ## Restore Megabar
 **Before - After**
 
@@ -190,8 +210,12 @@ Related: [#280](https://github.com/black7375/Firefox-UI-Fix/pull/280)
 
 **Apply**
 
+<details><summary><b>Legacy</b></summary>
+
 Use this code:
 - https://github.com/WesleyBranton/Remove-Firefox-Megabar/blob/master/remove_megabar.css
+
+</details>
 
 ## Center Tab Label
 
@@ -226,6 +250,8 @@ Refer: [issue #71](https://github.com/black7375/Firefox-UI-Fix/issues/71)
 
 **Apply**
 
+<details><summary><b>Legacy</b></summary>
+
 Set `--space-above-tabbar` to `8px`.
 
 https://github.com/black7375/Firefox-UI-Fix/blob/7acbf850ec212602c5845b640a2fb887e8d93bc9/userChrome.css#L1180-L1183
@@ -236,6 +262,8 @@ https://github.com/black7375/Firefox-UI-Fix/blob/7acbf850ec212602c5845b640a2fb88
     --space-above-tabbar: 8px; /* If you want drag space, set to 8px */
   }
 ```
+
+</details>
 
 Refer: [issue #210](https://github.com/black7375/Firefox-UI-Fix/issues/210)
 
@@ -248,6 +276,8 @@ Refer: [issue #210](https://github.com/black7375/Firefox-UI-Fix/issues/210)
 
 **Apply**
 
+<details><summary><b>Legacy</b></summary>
+
 Set `--space-left-tabbar` to `8px`.
 
 https://github.com/black7375/Firefox-UI-Fix/blob/dabc91cde340d5a85d092ba03bcdce12db9e6f4e/userChrome.css#L1120-L1123
@@ -258,6 +288,8 @@ https://github.com/black7375/Firefox-UI-Fix/blob/dabc91cde340d5a85d092ba03bcdce1
     --space-left-tabbar: 8px; /* If you want drag space, set to 8px */ 
   } 
 ```
+
+</details>
 
 Refer: [issue #229](https://github.com/black7375/Firefox-UI-Fix/issues/229)
 
@@ -273,6 +305,8 @@ Refer: [issue #229](https://github.com/black7375/Firefox-UI-Fix/issues/229)
 - After (like IE)
 
 **Apply**
+
+<details><summary><b>Legacy</b></summary>
 
 First use this code: https://github.com/MrOtherGuy/firefox-csshacks/blob/master/chrome/tabs_on_bottom.css
 
@@ -357,16 +391,25 @@ And also use this code:
 }
 ```
 
+</details>
+
 ## Account Panel Layout
 **Original**
 
 ![Account Panel Original](https://user-images.githubusercontent.com/25581533/120108306-265d6280-c154-11eb-8a20-0d8ebe64184a.png)
 
+<details><summary><b>Legacy</b></summary>
+
 Replace Target: https://github.com/black7375/Firefox-UI-Fix/blob/5858485e367106cc74bf36662d020038af88867f/userChrome.css#L685-L689
+
+</details>
 
 **Image to right**
 
 ![Image to right](https://user-images.githubusercontent.com/25581533/120108311-2b221680-c154-11eb-97f2-e4b6a5fd47c3.png)
+
+<details><summary><b>Legacy</b></summary>
+
 ```css
   #fxa-menu-avatar {
     display: -moz-inline-box !important;
@@ -374,10 +417,15 @@ Replace Target: https://github.com/black7375/Firefox-UI-Fix/blob/5858485e367106c
     -moz-box-ordinal-group: 2 !important;
   }
 ```
+
+</details>
 
 **Text to right**
 
 ![Text to Right](https://user-images.githubusercontent.com/25581533/120108331-39703280-c154-11eb-9a8a-ccf67b3fbbf5.png)
+
+<details><summary><b>Legacy</b></summary>
+
 ```css
   #fxa-menu-avatar {
     display: -moz-inline-box !important;
@@ -388,9 +436,14 @@ Replace Target: https://github.com/black7375/Firefox-UI-Fix/blob/5858485e367106c
   }
 ```
 
+</details>
+
 **Both to right**
 
 ![Both to Right](https://user-images.githubusercontent.com/25581533/120108325-35441500-c154-11eb-8470-0f9ae6296c1b.png)
+
+<details><summary><b>Legacy</b></summary>
+
 ```css
   #fxa-menu-avatar {
     display: -moz-inline-box !important;
@@ -401,6 +454,8 @@ Replace Target: https://github.com/black7375/Firefox-UI-Fix/blob/5858485e367106c
     text-align: right;
   }
 ```
+
+</details>
 
 ## Reduce menu padding
 
@@ -410,6 +465,8 @@ Replace Target: https://github.com/black7375/Firefox-UI-Fix/blob/5858485e367106c
 ![Small Padding](https://user-images.githubusercontent.com/25581533/129913972-c341fd25-02aa-41de-998b-3fba3fd9d368.png)
 
 **Apply**
+
+<details><summary><b>Legacy</b></summary>
 
 - https://github.com/black7375/Firefox-UI-Fix/blob/3b69ca3db5b032fc4c01da6543633aa42b8199de/userChrome.css#L659-L664
 
@@ -423,6 +480,8 @@ Change to
   }
 ```
 
+</details>
+
 ## Remove Menubar Icon
 
 **Before - After**
@@ -433,10 +492,14 @@ Change to
 
 **Apply**
 
+<details><summary><b>Legacy</b></summary>
+
 Remove this code
 - https://github.com/black7375/Firefox-UI-Fix/blob/7acbf850ec212602c5845b640a2fb887e8d93bc9/userChrome.css#L2590
 - https://github.com/black7375/Firefox-UI-Fix/blob/7acbf850ec212602c5845b640a2fb887e8d93bc9/userChrome.css#L2634-L2647
 - https://github.com/black7375/Firefox-UI-Fix/blob/7acbf850ec212602c5845b640a2fb887e8d93bc9/userChrome.css#L3515-L3537
+
+</details>
 
 ## Remove Closed Button at Pinned Tab
 **Before - After**
@@ -446,12 +509,16 @@ Remove this code
 
 **Apply**
 
+<details><summary><b>Legacy</b></summary>
+
 Remove this code
 - https://github.com/black7375/Firefox-UI-Fix/blob/5858485e367106cc74bf36662d020038af88867f/userChrome.css#L390-L434
 - https://github.com/black7375/Firefox-UI-Fix/blob/5858485e367106cc74bf36662d020038af88867f/userChrome.css#L390-L467
 
 or Refer this
 - https://github.com/black7375/Firefox-UI-Fix/compare/hide-closebutton-at-pinned
+
+</details>
 
 ## Remove Close Button at Hover
 ![Hover close button](https://user-images.githubusercontent.com/25581533/129666378-42d7a817-255e-4139-80c2-f0c5d1b5d68c.png)
@@ -470,11 +537,15 @@ Remove this code
 
 **Apply**
 
+<details><summary><b>Legacy</b></summary>
+
 ```css
 #appMenu-fxa-separator {
   display: none;
 }
 ```
+
+</details>
 
 Releate: [#148](https://github.com/black7375/Firefox-UI-Fix/issues/148), [#33](https://github.com/black7375/Firefox-UI-Fix/issues/33)
 
@@ -487,6 +558,8 @@ Releate: [#148](https://github.com/black7375/Firefox-UI-Fix/issues/148), [#33](h
 
 **Apply**
 
+<details><summary><b>Legacy</b></summary>
+
 Add Follow code
 ```css
 :root {
@@ -494,18 +567,27 @@ Add Follow code
 }
 ```
 
+</details>
+
 ## Back to the original download panel
 
 **Apply**
 
+<details><summary><b>Legacy</b></summary>
+
 Remove this code
 - https://github.com/black7375/Firefox-UI-Fix/blob/c40b4e28fd97e233d75d633ed68a0667ede2da09/userChrome.css#L395-L443
+
+</details>
 
 ## Photon like Tab
 You can just use https://github.com/black7375/Firefox-UI-Fix/tree/photon-like-tab
 ![Photon like Tabbar](https://user-images.githubusercontent.com/25581533/119920351-bb493b80-bf5b-11eb-8d51-1ee2bba27a1e.png)
 
 ### Tab Width like Photon
+
+<details><summary><b>Legacy</b></summary>
+
 Replace https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01dcce2df397439e02b4387/userChrome.css#L81-L83
 
 ```css
@@ -514,7 +596,12 @@ Replace https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01dcce
 }
 ```
 
+</details>
+
 ### Tab Height like Photon
+
+<details><summary><b>Legacy</b></summary>
+
 Replace https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01dcce2df397439e02b4387/userChrome.css#L99-L111
 
 ```css
@@ -552,7 +639,11 @@ Replace https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01dcce
   }
 ```
 
+</details>
+
 ### Context Line like Photon
+
+<details><summary><b>Legacy</b></summary>
 
 ```css
 .tab-context-line {
@@ -585,7 +676,12 @@ Replace https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01dcce
 }
 ```
 
+</details>
+
 ### Right Angle Tab Shape like Photon
+
+<details><summary><b>Legacy</b></summary>
+
 Replace https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01dcce2df397439e02b4387/userChrome.css#L10
 
 ```
@@ -598,7 +694,11 @@ Replace https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01dcce
 and remove Bottom rounded corner
 https://github.com/black7375/Firefox-UI-Fix/blob/00b7d9fc123060a7448ad37f714c5242996de5b5/userChrome.css#L167-L204
 
+</details>
+
 ### Tab Divide Line(seperator) like Photon
+
+<details><summary><b>Legacy</b></summary>
 
 Replace to https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01dcce2df397439e02b4387/userChrome.css#L222-L259
 
@@ -630,10 +730,14 @@ Replace to https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01d
 }
 ```
 
+</details>
+
 ## Photon like Panel
 You can just use https://github.com/black7375/Firefox-UI-Fix/tree/photon-like-panel
 
 ![photon like panel](https://user-images.githubusercontent.com/25581533/119942659-9ff12700-bf81-11eb-832f-8de2601baf84.png)
+
+<details><summary><b>Legacy</b></summary>
 
 Replace https://github.com/black7375/Firefox-UI-Fix/blob/d989be1c59c4f8b862ff40cc6e0d9f7938d2b5ce/userChrome.css#L560-L676
 
@@ -748,3 +852,5 @@ Replace https://github.com/black7375/Firefox-UI-Fix/blob/d989be1c59c4f8b862ff40c
   list-style-image: url(chrome://global/skin/icons/settings.svg);
 }
 ```
+
+</details>
