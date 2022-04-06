@@ -14,8 +14,13 @@ Refer [#250](https://github.com/black7375/Firefox-UI-Fix/issues/250)
 
 If `privacy.resistFingerprinting` is `true`, dark mode is not applied to general content.
 
+- `privacy.resistFingerprinting` to `false`
+
 ## Tabs and toolbars to have different colors theme
 
+- `userChrome.tab.color_like_toolbar` to `false`
+
+<details><summary><b>Legacy</b></summary>
 Remove follow lines:
 
 https://github.com/black7375/Firefox-UI-Fix/blob/4948226abe1c93e716e6b690e6098eda1223c706/userChrome.css#L101-L105
@@ -26,10 +31,16 @@ https://github.com/black7375/Firefox-UI-Fix/blob/4948226abe1c93e716e6b690e6098ed
     background-image: linear-gradient(var(--toolbar-bgcolor, transparent), var(--toolbar-bgcolor, transparent)), linear-gradient(var(--toolbar-bgcolor), var(--toolbar-bgcolor)), var(--lwt-header-image, none) !important;
   }
 ```
+</details>
 
 ## Unselected Tab Separators - Color
 
-Try to change `background-color` [#4](https://github.com/black7375/Firefox-UI-Fix/issues/4)
+Refer: [#4](https://github.com/black7375/Firefox-UI-Fix/issues/4)
+
+- `userChrome.compatibility.dynamic_separator` to `true`
+
+<details><summary><b>Legacy</b></summary>
+Try to change <code>background-color</code>
 
 - `--tabs-border-color`
 - `--lwt-selected-tab-background-color`
@@ -43,10 +54,12 @@ Try to change `background-color` [#4](https://github.com/black7375/Firefox-UI-Fi
     background-color: var(--toolbarseparator-color) !important;
   }
 ```
+</details>
 
 ## Unselected Tab Separators - Don't show
 
-Try to add `box-shadow`
+<details><summary><b>Legacy</b></summary>
+Try to add <code>box-shadow</code>
 
 ```css
   /** Unselected Tab - Divide line ********************************************/
@@ -57,32 +70,52 @@ Try to add `box-shadow`
     box-shadow: 0 0 1px 0 color-mix(in srgb, currentColor 60%, transparent);
   }
 ```
+</details>
 
 ## Panel text cut off in some language
+
+Refer [#28](https://github.com/black7375/Firefox-UI-Fix/issues/28) [#40](https://github.com/black7375/Firefox-UI-Fix/pull/40)
+
 ![Panel text cut off](https://user-images.githubusercontent.com/47362439/120897219-f2a4a000-c65f-11eb-8feb-08ea4463e8af.png)
 
-Add this code [#28](https://github.com/black7375/Firefox-UI-Fix/issues/28) [#40](https://github.com/black7375/Firefox-UI-Fix/pull/40)
+- `userChrome.compatibility.panel_cutoff` to `true`
+
+<details><summary><b>Legacy</b></summary>
+Add this code
 ```css
   /** Panel - View ************************************************************/
   :root #appMenu-popup panelview {
     width: 25em !important; /* can modify panel width, Original: 22.5em */
   }
 ```
+</details>
 
 ## White outline on the top of address bar
 
+Refer [#99](https://github.com/black7375/Firefox-UI-Fix/issues/99)
+
 ![image](https://user-images.githubusercontent.com/25581533/124436944-10038180-dd66-11eb-8933-c285a7b7e5c7.png)
 
-Add this code [#99](https://github.com/black7375/Firefox-UI-Fix/issues/99)
+- `userChrome.compatibility.navbar_top_border` to `true`
+
+<details><summary><b>Legacy</b></summary>
+Add this code
 ```css
   #nav-bar {
     box-shadow: none !important;
   }
 ```
+</details>
 
 ## Header's background image rate(2500px >=)
 
-Change this code [#170](https://github.com/black7375/Firefox-UI-Fix/issues/170) https://github.com/black7375/Firefox-UI-Fix/blob/ae2d5c89d02e7b6766478b422100547a5599e4e4/userChrome.css#L31-L35
+Refer [#170](https://github.com/black7375/Firefox-UI-Fix/issues/170)
+
+- `userChrome.compatibility.covered_header_image` to `true`
+
+<details><summary><b>Legacy</b></summary>
+
+Change this code https://github.com/black7375/Firefox-UI-Fix/blob/ae2d5c89d02e7b6766478b422100547a5599e4e4/userChrome.css#L31-L35
 ```css
   @media (min-width: 2500px) {
     :root[lwtheme-image] {
@@ -90,6 +123,7 @@ Change this code [#170](https://github.com/black7375/Firefox-UI-Fix/issues/170) 
     }
   }
 ```
+</details>
 
 ## Different context menu colors for content and toolbar
 
@@ -98,4 +132,4 @@ Change this code [#170](https://github.com/black7375/Firefox-UI-Fix/issues/170) 
 
 Refer [#300](https://github.com/black7375/Firefox-UI-Fix/issues/300)
 
-Set `widget.gtk.alt-theme.dark` to `false`.
+- `widget.gtk.alt-theme.dark` to `false`.
