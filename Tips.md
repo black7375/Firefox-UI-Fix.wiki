@@ -3,6 +3,7 @@
 - [Firefox 89.0 release (Proton UI): let's help each other make the transition! (support thread)
 ](https://www.reddit.com/r/firefox/comments/npdb3p/firefox_890_release_proton_ui_lets_help_each/)
 - [Download Behavior FF v98 above](https://www.reddit.com/r/firefox/comments/tdohiy/firefox_98_download_manager_support_thread/)
+  - https://support.mozilla.org/en-US/forums/contributors/715624?last=83071#post-83070
 - [Linux VA-API](https://www.reddit.com/r/firefox/comments/r5wilh/the_road_to_vaapi_on_linux_by_default_looks/)
 
 ## Sync UI
