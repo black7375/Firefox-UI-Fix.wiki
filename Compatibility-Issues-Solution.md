@@ -1,3 +1,12 @@
+
+---
+
+:bell::bell:  Various flags are exclusively for `v5.0.0`.
+
+Previous versions must edit the code directly by referring to Legacy tips.
+
+---
+
 This project makes on Manjaro KDE Firefox Nightly, tested with Windows 10 Nightly, Developer edition.
 
 They are the OS and version that works best.
