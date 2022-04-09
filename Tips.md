@@ -1,3 +1,12 @@
+
+---
+
+:bell::bell:  Various flags are exclusively for `v5.0.0`.
+
+Previous versions must edit the code directly by referring to Legacy tips.
+
+---
+
 ## Reddit Support Threads
 
 - [Firefox 89.0 release (Proton UI): let's help each other make the transition! (support thread)
