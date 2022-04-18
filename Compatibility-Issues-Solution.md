@@ -27,6 +27,15 @@ If `privacy.resistFingerprinting` is `true`, dark mode is not applied to general
 
 - `privacy.resistFingerprinting` to `false`
 
+## Linux's non nagative titlebar button
+
+**Before - After**
+
+![image](https://user-images.githubusercontent.com/25581533/163780233-bd7891e7-facd-40da-8392-c0d6611ef3a9.png)
+![image](https://user-images.githubusercontent.com/25581533/163780045-af7d8713-f69b-41ba-803a-a0ab0f0796d9.png)
+
+- `userChrome.compatiblity.os.linux_non_native_titlebar_button` to `true`
+
 ## Tabs and toolbars to have different colors theme
 
 - `userChrome.tab.color_like_toolbar` to `false`
