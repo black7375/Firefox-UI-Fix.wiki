@@ -11,6 +11,27 @@ This project makes on Manjaro KDE Firefox Nightly, tested with Windows 10 Nightl
 
 They are the OS and version that works best.
 
+## Windows 7 Powershell script not works
+
+Powershell script not working with the following issues? [Choco::#2459](https://github.com/chocolatey/choco/issues/2459)
+
+```
+Exception setting "SecurityProtocol": "Cannot convert value "3072" to type "System.Net.SecurityProtocolType" due to invalid enumeration values. Specify one o f the following enumeration values and try again. The possible enumeration values are "Ssl3, Tls"."
+At line:1 char:35
++ [System.Net.ServicePointManager]:: <<<< SecurityProtocol = 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/in stall.ps1'))
+    + CategoryInfo          : InvalidOperation: (:) [], RuntimeException
+    + FullyQualifiedErrorId : PropertyAssignmentException
+
+Exception calling "DownloadString" with "1" argument(s): "The underlying connection was closed: An unexpected error occurred on a send."
+At line:1 char:113
++ [System.Net.ServicePointManager]::SecurityProtocol = 3072; iex ((New-Object System.Net.WebClient).DownloadString <<<< ('https://community.chocolatey.org/in stall.ps1'))
+    + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException
+    + FullyQualifiedErrorId : DotNetMethodException
+```
+
+1. Download & Install [.NET Framework](https://dotnet.microsoft.com/en-us/download/dotnet-framework) - Download [.NET Framework 4.8 direct link](https://go.microsoft.com/fwlink/?LinkId=2085155)
+2. Download & Install [Windows Management Framework](https://www.microsoft.com/en-us/download/details.aspx?id=54616) - Download [Win7AndW2K8R2-KB3191566-x64.zip direct link](https://www.microsoft.com/en-us/download/confirmation.aspx?id=54616&6B49FDFB-8E5B-4B07-BC31-15695C5A2143=1)
+
 ## Windows 7 minimize maximize close buttons hidden
 
 Refer [#218](https://github.com/black7375/Firefox-UI-Fix/issues/218)
