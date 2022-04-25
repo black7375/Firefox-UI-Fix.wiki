@@ -120,6 +120,118 @@ user_pref("userChrome.tab.bottom_rounded_corner",      true);
 - `userChrome.decoration.disable_panel_animate`
 - `userChrome.decoration.disable_sidebar_animate`
 
+## Tab Bar
+### Audio Label Show
+**Before - After**
+
+![No Audio Label](https://user-images.githubusercontent.com/25581533/120107145-5eae7200-c14f-11eb-919b-dae24922e084.png)
+![Show Audio Label](https://user-images.githubusercontent.com/25581533/120107276-f8761f00-c14f-11eb-9655-2f7cef887b95.png)
+
+**Apply**
+
+- `userChrome.tab.sound_show_label` to `true`
+
+<details><summary><b>Legacy</b></summary>
+
+Replace https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01dcce2df397439e02b4387/userChrome.css#L281-L283
+
+```css
+.tab-secondary-label:is([soundplaying], [muted], [activemedia-blocked], [pictureinpicture]){
+  display: -moz-box !important;
+}
+```
+
+</details>
+
+### Always Show Tab Icon
+
+- Sample site: https://www.phoronix.com/forums/
+
+**Before - After**
+
+![No Tab Icon](https://user-images.githubusercontent.com/25581533/120106503-aa135100-c14c-11eb-89b1-521ec1f44917.png)
+![Always Tab Icon](https://user-images.githubusercontent.com/25581533/120107026-d3cd7780-c14e-11eb-97f7-e05cb5ee8716.png)
+
+**Apply**
+
+- `userChrome.tab.always_show_tab_icon` to `true`
+
+<details><summary><b>Legacy</b></summary>
+
+```css
+.tab-icon-image:not([src], [pinned], [crashed], [busy]) {
+  display: -moz-inline-box !important;
+}
+```
+
+And Remove These Codes:
+- https://github.com/black7375/Firefox-UI-Fix/blob/v4.0.0/userChrome.css#L1287-L1306
+
+</details>
+
+or Using this addon
+
+![favioli](https://user-images.githubusercontent.com/25581533/121150744-4fa47f80-c833-11eb-875a-8addbab9d313.png)
+- https://addons.mozilla.org/en-US/firefox/addon/favioli/
+
+### Always show close button on background tab only on hover
+
+Refer: [#280](https://github.com/black7375/Firefox-UI-Fix/pull/280)
+
+**Apply**
+
+- `userChrome.tab.close_button_at_hover` to `true` (Default)
+- `userChrome.tab.close_button_at_hover.always` to `true`
+
+<details><summary><b>Legacy</b></summary>
+
+```css
+.tabbrowser-tab:not([visuallyselected]) .tab-close-button {
+  visibility: collapse !important;
+  opacity: 0;
+}
+.tabbrowser-tab:hover .tab-close-button {
+  visibility: visible !important;
+  opacity: 1;
+}
+
+/* Animate */
+@media (prefers-reduced-motion: no-preference) {
+  /* Fade out */
+  .tabbrowser-tab:not([visuallyselected]) .tab-close-button {
+    transition: opacity 0.1s var(--animation-easing-function) !important;
+  }
+
+  /* Fade in */
+  .tabbrowser-tab:hover .tab-close-button {
+    transition: opacity 0.25s var(--animation-easing-function) !important;
+  }
+}
+```
+
+</details>
+
+### Remove Closed Button at Pinned Tab
+**Before - After**
+
+![Close Button Removed](https://user-images.githubusercontent.com/77958663/119453060-9d1be980-bd69-11eb-8217-4279b260ad5e.png)
+![Close Button](https://user-images.githubusercontent.com/25581533/120107795-e4332180-c151-11eb-88df-80bfaba365b6.png)
+
+**Apply**
+
+- `userChrome.tab.close_button_at_pinned` to `true`
+
+<details><summary><b>Legacy</b></summary>
+
+Refer this code
+- https://github.com/black7375/Firefox-UI-Fix/blob/5858485e367106cc74bf36662d020038af88867f/userChrome.css#L390-L434
+- https://github.com/black7375/Firefox-UI-Fix/blob/5858485e367106cc74bf36662d020038af88867f/userChrome.css#L390-L467
+
+or Refer this
+- https://github.com/black7375/Firefox-UI-Fix/compare/hide-closebutton-at-pinned
+
+</details>
+
 ## Restore Megabar
 **Before - After**
 
@@ -140,3 +252,4 @@ Use this code:
 - https://github.com/WesleyBranton/Remove-Firefox-Megabar/blob/master/remove_megabar.css
 
 </details>
+
