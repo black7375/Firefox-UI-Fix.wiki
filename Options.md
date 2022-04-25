@@ -45,3 +45,8 @@ As with `user.js`, conflicting settings must be explicitly set.
 In the case of the above example.
 - `userChrome.tab.newtab_button_like_tab` to `false`
 - `userChrome.tab.newtab_button_smaller` to `true`
+
+## Etcs..
+
+- [Wiki:Compatibility Issues Solution](https://github.com/black7375/Firefox-UI-Fix/wiki/Compatibility-Issues-Solution): Compatibility related options, tips
+- [Wiki:Tips](https://github.com/black7375/Firefox-UI-Fix/wiki/Tips): Tips except for options
