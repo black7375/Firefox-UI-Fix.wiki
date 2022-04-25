@@ -50,3 +50,48 @@ In the case of the above example.
 
 - [Wiki:Compatibility Issues Solution](https://github.com/black7375/Firefox-UI-Fix/wiki/Compatibility-Issues-Solution): Compatibility related options, tips
 - [Wiki:Tips](https://github.com/black7375/Firefox-UI-Fix/wiki/Tips): Tips except for options
+
+## Distribution Settings
+
+This is the difference between the default value of [`photon-style`](https://github.com/black7375/Firefox-UI-Fix/tree/photon-style) and [`proton-style`](https://github.com/black7375/Firefox-UI-Fix/tree/proton-style)
+
+```javascript
+user_pref("userChrome.tab.connect_to_window",          true); // Original, Photon
+user_pref("userChrome.tab.color_like_toolbar",         true); // Original, Photon
+
+user_pref("userChrome.tab.lepton_like_padding",        true); // Original
+// user_pref("userChrome.tab.photon_like_padding",     true); // Photon
+
+user_pref("userChrome.tab.dynamic_separtor",           true); // Original, Proton
+// user_pref("userChrome.tab.static_separator",        true); // Photon
+
+user_pref("userChrome.tab.newtab_button_like_tab",     true); // Original
+// user_pref("userChrome.tab.newtab_button_smaller",   true); // Photon
+// user_pref("userChrome.tab.newtab_button_proton",    true); // Proton
+
+user_pref("userChrome.icon.panel_full",                true); // Original, Proton
+// user_pref("userChrome.icon.panel_photon",           true); // Photon
+// user_pref("userChrome.icon.panel_sparse",           true); // Just option
+
+// Original Only
+user_pref("userChrome.tab.box_shadow",                 true);
+user_pref("userChrome.tab.bottom_rounded_corner",      true);
+
+// Photon Only
+// user_pref("userChrome.tab.photon_like_contextline", true);
+// user_pref("userChrome.rounding.square_tab",         true);
+```
+
+### Blue accent color
+
+![image](https://user-images.githubusercontent.com/25581533/163772304-1acabf5a-63f5-4a81-9277-e057fd76a063.png)
+
+- `userChrome.theme.proton_color.dark_blue_accent` to `true`
+- `userContent.page.proton_color.dark_blue_accent` to `true`
+  - Conflict with `userContent.page.proton_color.system_accent`
+
+### System accent color
+
+![image](https://user-images.githubusercontent.com/25581533/163772017-c3a04f9e-4d76-4ac5-92f4-9f953be5f761.png)
+- `userContent.page.proton_color.system_accent`
+  - Conflict with `userContent.page.proton_color.dark_blue_accent`
