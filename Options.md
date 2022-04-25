@@ -112,7 +112,7 @@ user_pref("userChrome.tab.bottom_rounded_corner",      true);
 ## Decoration
 ### Defaults
 - `userChrome.decoration.cursor`
-- `user_pref("userChrome.decoration.field_border`
+- `userChrome.decoration.field_border`
 - `userChrome.decoration.download_panel`
 - `userChrome.decoration.animate`
 
@@ -120,3 +120,23 @@ user_pref("userChrome.tab.bottom_rounded_corner",      true);
 - `userChrome.decoration.disable_panel_animate`
 - `userChrome.decoration.disable_sidebar_animate`
 
+## Restore Megabar
+**Before - After**
+
+![Current Megabar](https://user-images.githubusercontent.com/25581533/121616225-03835600-ca52-11eb-854c-f238f81c1db3.png)
+![Restore Megabar](https://user-images.githubusercontent.com/25581533/121616280-21e95180-ca52-11eb-9a85-4386acf1bfd7.png)
+
+**Apply**
+
+- `userChrome.padding.urlView_expanding` to `true`
+- `userChrome.padding.urlView_result` to `true`
+- `userChrome.urlView.move_icon_to_left` to `true`
+- `userChrome.urlView.go_button_when_typing` to `true`
+- `userChrome.urlView.always_show_page_actions` to `true`
+
+<details><summary><b>Legacy</b></summary>
+
+Use this code:
+- https://github.com/WesleyBranton/Remove-Firefox-Megabar/blob/master/remove_megabar.css
+
+</details>
