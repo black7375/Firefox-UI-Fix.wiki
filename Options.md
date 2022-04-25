@@ -19,6 +19,10 @@ The option system is built using [`CSS -moz-bool-pref() @supports function`](htt
 
 For more information, see [Doc: Restrictions](https://github.com/black7375/Firefox-UI-Fix/blob/dev/docs/Restrictions.md#supports).
 
+**Using scripts**
+
+https://github.com/black7375/Firefox-UI-Fix/blob/dev/docs/Project_Structure.md#overriding
+
 **Using user.js**
 
 File `user.js` must modify the file located in `<FIREFOX_PROFILE>/user.js`, not `<FIREFOX_PROFILE>/chrome/user.js`.
