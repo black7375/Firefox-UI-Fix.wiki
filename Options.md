@@ -83,7 +83,7 @@ user_pref("userChrome.tab.bottom_rounded_corner",      true);
 ```
 
 ## Theme
-###Defaults
+### Defaults
 - `userChrome.theme.built_in_contrast`
 - `userChrome.theme.system_default`
 - `userChrome.theme.proton_color`
@@ -107,3 +107,16 @@ user_pref("userChrome.tab.bottom_rounded_corner",      true);
 ![image](https://user-images.githubusercontent.com/25581533/163772017-c3a04f9e-4d76-4ac5-92f4-9f953be5f761.png)
 - `userContent.page.proton_color.system_accent`
   - Conflict with `userContent.page.proton_color.dark_blue_accent`
+
+
+## Decoration
+### Defaults
+- `userChrome.decoration.cursor`
+- `user_pref("userChrome.decoration.field_border`
+- `userChrome.decoration.download_panel`
+- `userChrome.decoration.animate`
+
+### Disable animate
+- `userChrome.decoration.disable_panel_animate`
+- `userChrome.decoration.disable_sidebar_animate`
+
