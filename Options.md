@@ -231,7 +231,7 @@ Refer: [#280](https://github.com/black7375/Firefox-UI-Fix/pull/280)
 
 </details>
 
-### Remove Closed Button at Pinned Tab
+### Closed Button at Pinned Tab
 **Before - After**
 
 ![Close Button Removed](https://user-images.githubusercontent.com/77958663/119453060-9d1be980-bd69-11eb-8217-4279b260ad5e.png)
