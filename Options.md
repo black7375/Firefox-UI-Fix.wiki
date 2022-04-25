@@ -82,6 +82,18 @@ user_pref("userChrome.tab.bottom_rounded_corner",      true);
 // user_pref("userChrome.rounding.square_tab",         true);
 ```
 
+## Theme
+###Defaults
+- `userChrome.theme.built_in_contrast`
+- `userChrome.theme.system_default`
+- `userChrome.theme.proton_color`
+- `userChrome.theme.proton_chrome`
+  - Need `userChrome.theme.proton_color`
+- `userChrome.theme.fully_color`
+  - Need `userChrome.theme.proton_color`
+- `userChrome.theme.fully_dark`
+  - Need `userChrome.theme.proton_color`
+
 ### Blue accent color
 
 ![image](https://user-images.githubusercontent.com/25581533/163772304-1acabf5a-63f5-4a81-9277-e057fd76a063.png)
