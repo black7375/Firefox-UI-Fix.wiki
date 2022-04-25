@@ -11,6 +11,7 @@ Previous versions must edit the code directly by referring to Legacy tips.
 Since `v5.0.0`, it has become easier than modifying CSS directly, but there are still caveats.
 
 **Common**
+
 *Restart* is required after setting up.
 
 The option system is built using [`CSS -moz-bool-pref() @supports function`](https://udn.realityripple.com/docs/Mozilla/Gecko/Chrome/CSS/-moz-bool-pref) as a base.  
