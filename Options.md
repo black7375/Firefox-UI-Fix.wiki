@@ -10,7 +10,7 @@ Previous versions must edit the code directly by referring to Legacy tips.
 
 Since `v5.0.0`, it has become easier than modifying CSS directly, but there are still caveats.
 
-**Common**
+### Common
 
 *Restart* is required after setting up.
 
@@ -19,11 +19,27 @@ The option system is built using [`CSS -moz-bool-pref() @supports function`](htt
 
 For more information, see [Doc: Restrictions](https://github.com/black7375/Firefox-UI-Fix/blob/dev/docs/Restrictions.md#supports).
 
-**Using scripts**
+### Using scripts
 
-https://github.com/black7375/Firefox-UI-Fix/blob/dev/docs/Project_Structure.md#overriding
+Scripts such as 
+[`install.sh`](https://github.com/black7375/Firefox-UI-Fix/blob/master/install.sh) and [`install.ps1`](https://github.com/black7375/Firefox-UI-Fix/blob/master/install.ps1) can easily override styles and settings.
 
-**Using user.js**
+userChrome overrides
+- `./userChrome-overrides.css` (Will be copied `<FIREFOX_PROFILE>/chrome/`)
+- `<FIREFOX_PROFILE>/chrome/`
+
+userContent overrides
+- `./userContent-overrides.css` (Will be copied `<FIREFOX_PROFILE>/chrome/`)
+- `<FIREFOX_PROFILE>/chrome/userContent-overrides.css`
+
+user.js overrides
+- `<FIREFOX_PROFILE>/user-overrides.js`
+- `./user-overrides.js` (Will be copied `<FIREFOX_PROFILE>/chrome/`)
+- `<FIREFOX_PROFILE>/chrome/user-overrides.js`
+
+from [Doc: Project Structure](https://github.com/black7375/Firefox-UI-Fix/blob/dev/docs/Project_Structure.md#overriding)
+
+### Using user.js
 
 File `user.js` must modify the file located in `<FIREFOX_PROFILE>/user.js`, not `<FIREFOX_PROFILE>/chrome/user.js`.
 
@@ -40,7 +56,7 @@ user_pref("userChrome.tab.newtab_button_like_tab",  false); // Original
 user_pref("userChrome.tab.newtab_button_smaller",   true);  // Photon
 ```
 
-**Using about:configs**
+### Using about:configs
 
 It is recommended to erase `<FIREFOX_PROFILE>/user.js` after first run.  
 If not, [firefox will overwrite](https://github.com/black7375/Firefox-UI-Fix/blob/dev/docs/Preference.md#userjs) it back to `user.js`'s value every time it restarts.
