@@ -421,6 +421,20 @@ And also use this code:
 
 </details>
 
+### Remove Close Button at Hover
+![Hover close button](https://user-images.githubusercontent.com/25581533/129666378-42d7a817-255e-4139-80c2-f0c5d1b5d68c.png)
+
+**Apply**
+
+- `userChrome.tab.close_button_at_hover` to `false`
+
+<details><summary><b>Legacy</b></summary>
+
+Remove this code
+- https://github.com/black7375/Firefox-UI-Fix/blob/bcac6caf338b5aaed798ccae4cbdab97f0342298/userChrome.css#L1304-L1312
+
+</details>
+
 ## Restore Megabar
 **Before - After**
 
@@ -439,6 +453,149 @@ And also use this code:
 
 Use this code:
 - https://github.com/WesleyBranton/Remove-Firefox-Megabar/blob/master/remove_megabar.css
+
+</details>
+
+## Account Panel Layout
+**Original**
+
+![Account Panel Original](https://user-images.githubusercontent.com/25581533/120108306-265d6280-c154-11eb-8a20-0d8ebe64184a.png)
+
+<details><summary><b>Legacy</b></summary>
+
+Replace Target: https://github.com/black7375/Firefox-UI-Fix/blob/5858485e367106cc74bf36662d020038af88867f/userChrome.css#L685-L689
+
+</details>
+
+**Image to right**
+
+![Image to right](https://user-images.githubusercontent.com/25581533/120108311-2b221680-c154-11eb-97f2-e4b6a5fd47c3.png)
+
+- `userChrome.icon.account_image_to_right` to `true`
+
+<details><summary><b>Legacy</b></summary>
+
+```css
+  #fxa-menu-avatar {
+    display: -moz-inline-box !important;
+    margin-inline-end: var(--arrowpanel-menuitem-padding);
+    -moz-box-ordinal-group: 2 !important;
+  }
+```
+
+</details>
+
+**Text to right**
+
+![Text to Right](https://user-images.githubusercontent.com/25581533/120108331-39703280-c154-11eb-9a8a-ccf67b3fbbf5.png)
+
+- `userChrome.icon.account_label_to_right` to `true`
+
+<details><summary><b>Legacy</b></summary>
+
+```css
+  #fxa-menu-avatar {
+    display: -moz-inline-box !important;
+    margin-inline-end: var(--arrowpanel-menuitem-padding);
+  }
+  #fxa-menu-header-title, #fxa-menu-header-description {
+    text-align: right;
+  }
+```
+
+</details>
+
+**Both to right**
+
+![Both to Right](https://user-images.githubusercontent.com/25581533/120108325-35441500-c154-11eb-8470-0f9ae6296c1b.png)
+
+- `userChrome.icon.account_image_to_right` to `true`
+- `userChrome.icon.account_label_to_right` to `true`
+
+<details><summary><b>Legacy</b></summary>
+
+```css
+  #fxa-menu-avatar {
+    display: -moz-inline-box !important;
+    margin-inline-end: var(--arrowpanel-menuitem-padding);
+    -moz-box-ordinal-group: 2 !important;
+  }
+  #fxa-menu-header-title, #fxa-menu-header-description {
+    text-align: right;
+  }
+```
+
+</details>
+
+## Reduce menu padding
+
+**Before - After**
+
+![Large Padding](https://user-images.githubusercontent.com/25581533/129913813-5ba8f2e6-8297-4c1c-859d-c714b790b8c6.png)
+![Small Padding](https://user-images.githubusercontent.com/25581533/129913972-c341fd25-02aa-41de-998b-3fba3fd9d368.png)
+
+**Apply**
+
+- `userChrome.padding.menu_compact` to `true`
+
+<details><summary><b>Legacy</b></summary>
+
+- https://github.com/black7375/Firefox-UI-Fix/blob/3b69ca3db5b032fc4c01da6543633aa42b8199de/userChrome.css#L659-L664
+
+Change to
+```css
+  :root {
+    --menu-padding: 2px;
+  }
+  :root[uidensity=compact] {
+    --menu-padding: 0px;
+  }
+```
+
+</details>
+
+## Remove Menubar Icon
+
+**Before - After**
+
+![image](https://user-images.githubusercontent.com/25581533/131792064-f768dca3-0a75-472c-8803-9412fcd70466.png)
+![image](https://user-images.githubusercontent.com/25581533/131792151-35d9298c-161b-4b55-97a0-ad31abf82ad2.png)
+
+
+**Apply**
+
+- `userChrome.padding.global_menubar` to `false`
+- `userChrome.icon.global_menubar` to `false`
+
+<details><summary><b>Legacy</b></summary>
+
+Remove this code
+- https://github.com/black7375/Firefox-UI-Fix/blob/7acbf850ec212602c5845b640a2fb887e8d93bc9/userChrome.css#L2590
+- https://github.com/black7375/Firefox-UI-Fix/blob/7acbf850ec212602c5845b640a2fb887e8d93bc9/userChrome.css#L2634-L2647
+- https://github.com/black7375/Firefox-UI-Fix/blob/7acbf850ec212602c5845b640a2fb887e8d93bc9/userChrome.css#L3515-L3537
+
+</details>
+
+## Remove Panel Strip
+
+Refer: [#148](https://github.com/black7375/Firefox-UI-Fix/issues/148), [#33](https://github.com/black7375/Firefox-UI-Fix/issues/33)
+
+**Before - After**
+
+![Panel Strip](https://user-images.githubusercontent.com/15121782/129254488-32e4564b-0d8b-474f-a176-9fabb2bfad38.png)
+![Panel Strip Removed](https://user-images.githubusercontent.com/15121782/129254708-309a829a-42ec-4539-80cf-5b112c98fde2.png)
+
+**Apply**
+
+- `userChrome.panel.remove_strip` to `true`
+
+<details><summary><b>Legacy</b></summary>
+
+```css
+#appMenu-fxa-separator {
+  display: none;
+}
+```
 
 </details>
 
