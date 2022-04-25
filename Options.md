@@ -232,6 +232,195 @@ or Refer this
 
 </details>
 
+### Center Tab Label
+
+Refer: [issue #71](https://github.com/black7375/Firefox-UI-Fix/issues/71)
+
+**Before - After**
+
+![original label](https://user-images.githubusercontent.com/25581533/124237128-b94c3c80-db06-11eb-8dee-3f15210c4d2e.png)
+![centered label](https://user-images.githubusercontent.com/25581533/124236130-a127ed80-db05-11eb-9f8a-9233c34a0d21.png)
+
+**Apply**
+
+- `userChrome.tab.centered_label` to `true`
+
+<details><summary><b>Legacy</b></summary>
+
+Use this code:
+```css
+/* Based on https://github.com/MrOtherGuy/firefox-csshacks/blob/master/chrome/centered_tab_label.css */
+.tab-label-container{ display: grid; justify-content: safe center; align-items: safe center; }
+.tab-label,.tab-secondary-label{ overflow: hidden; }
+
+.tabbrowser-tab[selected]:not(:hover) .tab-label-container:not([textoverflow]),
+.tabbrowser-tab:not(:hover,[pinned]) .tab-label-container:not([textoverflow]) { margin-inline-end: 5px; }
+
+#tabbrowser-tabs[closebuttons="activetab"] .tabbrowser-tab:not(:hover,[pinned]) .tab-label-container:not([textoverflow]) { margin-inline-end: 1px; }
+#tabbrowser-tabs[closebuttons="activetab"] .tabbrowser-tab:not([selected]):not(:hover, [pinned]) .tab-label-container:not([textoverflow]) { margin-inline-end: 19px; }
+```
+
+</details>
+
+### Drag Space
+
+Refer: [issue #210](https://github.com/black7375/Firefox-UI-Fix/issues/210)
+
+**Before-After**
+
+![Non drag space](https://user-images.githubusercontent.com/25581533/136696285-f2cca267-c2a4-434c-a636-4abe7c601afe.png)
+![Drag space](https://user-images.githubusercontent.com/25581533/136696260-c9aab69a-e859-410b-b9f1-6f272eca5571.png)
+
+**Apply**
+
+- `userChrome.padding.drag_space` to `true`
+
+<details><summary><b>Legacy</b></summary>
+
+Set `--space-above-tabbar` to `8px`.
+
+https://github.com/black7375/Firefox-UI-Fix/blob/7acbf850ec212602c5845b640a2fb887e8d93bc9/userChrome.css#L1180-L1183
+
+```css
+  /* for Extra Drag Space */
+  :root {
+    --space-above-tabbar: 8px; /* If you want drag space, set to 8px */
+  }
+```
+
+</details>
+
+### First tab space
+
+Refer: [issue #229](https://github.com/black7375/Firefox-UI-Fix/issues/229)
+
+**Before-After**
+
+![Non First tab space](https://user-images.githubusercontent.com/25581533/136699910-8350f814-7eed-457f-a50a-9fa96432dfb6.png)
+![First tab space](https://user-images.githubusercontent.com/25581533/136699866-94591ba3-7ee6-4aa5-956f-e25dea40e2a9.png)
+
+**Apply**
+
+- `userChrome.padding.first_tab` to `true`
+
+<details><summary><b>Legacy</b></summary>
+
+Set `--space-left-tabbar` to `8px`.
+
+https://github.com/black7375/Firefox-UI-Fix/blob/dabc91cde340d5a85d092ba03bcdce12db9e6f4e/userChrome.css#L1120-L1123
+
+```css
+  /* for First Tab Space */ 
+  :root { 
+    --space-left-tabbar: 8px; /* If you want drag space, set to 8px */ 
+  } 
+```
+
+</details>
+
+### Tabs on bottom
+
+**Before-After**
+
+![Original Tab Position](https://user-images.githubusercontent.com/25581533/133336866-ce458592-f29b-4774-834f-f7064394e0fa.png)
+![Tabs-on-bottom](https://user-images.githubusercontent.com/25581533/133336503-d4e02554-0b48-4a04-a055-2c8b2abfc47e.png)
+![Tabs-on-bottom like IE](https://user-images.githubusercontent.com/25581533/133336720-ee26817d-d3de-4690-b82a-6c9c5ab06e17.png)
+- Before
+- After
+- After (Above bookmark)
+
+**Apply**
+
+- `userChrome.tab.on_bottom` to `true`
+- `userChrome.tab.on_bottom.above_bookmark` to `true` (Above bookmark)
+
+<details><summary><b>Legacy</b></summary>
+
+First use this code: https://github.com/MrOtherGuy/firefox-csshacks/blob/master/chrome/tabs_on_bottom.css
+
+And also use this code:
+```css
+/* If Do you want like IE, Add this  */
+/*
+#PersonalToolbar {
+  -moz-box-ordinal-group: 2;
+}
+*/
+
+/* Navigator toolbox bottom border.
+   If Do you want like IE, Remove this
+ */
+#navigator-toolbox {
+  border-bottom-color: var(--toolbar-bgcolor) !important; /* Original: 1px solid var(--chrome-content-separator-color); */
+}
+
+/* At Activated Menubar */
+:root:not([chromehidden~="menubar"]) #toolbar-menubar:not([autohide="true"]) + #TabsToolbar > .titlebar-buttonbox-container {
+  display: block !important;
+}
+:root:not([chromehidden~="menubar"]) #toolbar-menubar:not([autohide="true"]) .titlebar-buttonbox-container {
+  visibility: hidden;
+}
+
+/* Customized https://github.com/MrOtherGuy/firefox-csshacks/blob/master/chrome/window_control_placeholder_support.css */
+:root[tabsintitlebar] {
+  --uc-window-control-width: 84px; /* Same as .titlebar-buttonbox-container      -  Space reserved for window controls, 84px is default value of linux */
+  --uc-window-drag-space-pre: 30px; /* Same as .titlebar-spacer[type="pre-tabs"]  - Extra space reserved on both sides of the nav-bar to be able to drag the window */
+  --uc-window-drag-space-post: 25px; /* Same as .titlebar-spacer[type="post-tabs"] */
+}
+:root[tabsintitlebar][sizemode="maximized"] {
+  --uc-window-drag-space-pre: 0px; /* Remove pre space */
+}
+
+:root[sizemode="fullscreen"] .titlebar-buttonbox-container {
+  display: none !important;
+}
+:root[sizemode="fullscreen"] #window-controls {
+  position: fixed;
+  display: flex;
+  top: 0;
+  right: 0;
+  height: 40px;
+}
+:root[uidensity="compact"][sizemode="fullscreen"] #window-controls {
+  height: 32px;
+}
+#nav-bar {
+  border-inline-start-width: var(--uc-window-drag-space-pre, 0px);
+  border-inline-end-width: calc(var(--uc-window-control-width, 0px) + var(--uc-window-drag-space-post, 0px));
+
+  border-inline-style: solid !important;
+  border-inline-color: var(--toolbar-bgcolor);
+}
+
+/* Windows */
+@media (-moz-os-version: windows-win7), (-moz-os-version: windows-win8) {
+  :root[tabsintitlebar] {
+    --uc-window-control-width: 105px;
+  }
+}
+
+@media (-moz-os-version: windows-win10) {
+  :root[tabsintitlebar] {
+    --uc-window-control-width: 138px;
+  }
+}
+
+/* Use this pref to check Mac OS where window controls are on left */
+/* This pref defaults to true on Mac and doesn't actually do anything on other platforms. So if your system has window controls on LEFT side you can set the pref to true */
+@supports -moz-bool-pref("layout.css.osx-font-smoothing.enabled") {
+  :root {
+    --uc-window-control-width: 72px;
+  }
+  :root[tabsintitlebar="true"]:not([inFullscreen]) #nav-bar {
+    border-inline-start-width: calc(var(--uc-window-control-width, 0px) + var(--uc-window-drag-space-post, 0px));
+    border-inline-end-width: var(--uc-window-drag-space-pre, 0px);
+  }
+}
+```
+
+</details>
+
 ## Restore Megabar
 **Before - After**
 
