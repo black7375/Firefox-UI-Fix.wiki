@@ -441,6 +441,9 @@ And also use this code:
 
 </details>
 
+![tabs on bottom with menubar on top](https://user-images.githubusercontent.com/25581533/160282980-60123932-577c-4fd0-b31a-cacc90e908aa.png)
+- `userChrome.tab.on_bottom.menubar_on_top` to true
+
 ### Remove Close Button at Hover
 ![Hover close button](https://user-images.githubusercontent.com/25581533/129666378-42d7a817-255e-4139-80c2-f0c5d1b5d68c.png)
 
