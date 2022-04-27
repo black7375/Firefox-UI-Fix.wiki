@@ -148,6 +148,13 @@ Search & replace from
 - `browser.tabs.inTitlebar` to `1` (FF v96 Above)
 - `browser.tabs.drawInTitlebar` to `false` (FF v95 Below)
 
+## Customize Context Menu
+
+I don't think it's my project scope.
+
+See:
+- https://github.com/stonecrusher/simpleMenuWizard
+
 ## Remove Panel Animation
 
 **Before - After**
