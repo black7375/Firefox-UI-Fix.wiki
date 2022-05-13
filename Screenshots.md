@@ -48,7 +48,7 @@ windows 7
 
 ## Tab State Comparison
 - Photon (Ver 88)
-- Proron (Ver 89+)
+- Proton (Ver 89+)
 - Lepton (This Project)
 
 ![Tab State Photon, Proton, Lepton 0](https://user-images.githubusercontent.com/25581533/120058603-99bf8100-c03b-11eb-841f-78cb9c02283e.png)
