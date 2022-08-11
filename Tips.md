@@ -34,6 +34,7 @@ Please refer to the following settings:
 - [pyllyukko/user.js](https://github.com/pyllyukko/user.js/)
 - [Narsil/desktop_user.js](https://git.nixnet.services/Narsil/desktop_user.js)
 - [LibreWolf settings](https://gitlab.com/librewolf-community/settings)
+- [BetterFox](https://github.com/yokoffing/Better-Fox)
 
 ## Only Sharpen Scrolling
 
