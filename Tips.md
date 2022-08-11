@@ -36,6 +36,19 @@ Please refer to the following settings:
 - [LibreWolf settings](https://gitlab.com/librewolf-community/settings)
 - [BetterFox](https://github.com/yokoffing/Better-Fox)
 
+## Another Cool Themes
+
+- [FirefoxCSS Store](https://firefoxcss-store.github.io/)
+- [WaveFox](https://github.com/QNetITQ/WaveFox)
+- [quietfoxReborn](https://github.com/TheGITofTeo997/quietfoxReborn)
+- [duskFox](https://github.com/aminomancer/uc.css.js)
+- [MaterialFox](https://github.com/muckSponge/MaterialFox)
+- [Firefox GNOME theme](https://github.com/rafaelmardojai/firefox-gnome-theme)
+- [Firefox UWP Style](https://github.com/Guerra24/Firefox-UWP-Style)
+- [EdgeFox](https://github.com/23Bluemaster23/EdgeFox), [Edge-Frfox](https://github.com/bmFtZQ/Edge-FrFox)
+- [Firefox Safari theme](https://github.com/vinceliuice/WhiteSur-gtk-theme/tree/master/src/other/firefox), [Firefox WhiteSur theme](https://github.com/adamxweb/WhiteSurFirefoxThemeMacOS)
+- [Opera-Gx Theme to Firefox Css](https://github.com/Godiesc/opera-gx)
+
 ## Only Sharpen Scrolling
 
 **Before - After**
