@@ -1,4 +1,3 @@
-
 ---
 
 :bell::bell:  Various flags are exclusively for `v5.0.0`.
@@ -47,6 +46,21 @@ Refer [#250](https://github.com/black7375/Firefox-UI-Fix/issues/250)
 If `privacy.resistFingerprinting` is `true`, dark mode is not applied to general content.
 
 - `privacy.resistFingerprinting` to `false`
+
+## Windows's accent color at `v102` or lower
+
+Refer: [#433](https://github.com/black7375/Firefox-UI-Fix/issues/433) [#437](https://github.com/black7375/Firefox-UI-Fix/issues/437)
+
+There is a `accent color`-related **breaking change of `v103` version or higher**.
+This is because Mozilla has completely removed the `-moz-accent-color`/`-moz-accent-color-foreground` property. [mozilla/gecko-dev@4c5f201](https://github.com/mozilla/gecko-dev/commit/4c5f20179e8d3b963dc588efb9dc2c7b49e7bb31)
+
+Unlike selector issues, backward compatibility cannot be guaranteed.
+
+Users with `v102` or lower versions must use this option!!!
+
+![Windows Accent Color](https://user-images.githubusercontent.com/25581533/184549785-c5ec8053-b614-4df3-974b-2a9e3fe41bab.png)
+
+- `userChrome.compatibility.accent_color` to `true`
 
 ## Linux's non nagative titlebar button
 
