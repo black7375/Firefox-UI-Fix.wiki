@@ -75,32 +75,101 @@ In the case of the above example.
 
 This is the difference between the default value of [`photon-style`](https://github.com/black7375/Firefox-UI-Fix/tree/photon-style) and [`proton-style`](https://github.com/black7375/Firefox-UI-Fix/tree/proton-style)
 
+<details><summary><b>Original (Click)</b></summary>
+
 ```javascript
 user_pref("userChrome.tab.connect_to_window",          true); // Original, Photon
 user_pref("userChrome.tab.color_like_toolbar",         true); // Original, Photon
 
 user_pref("userChrome.tab.lepton_like_padding",        true); // Original
-// user_pref("userChrome.tab.photon_like_padding",     true); // Photon
+user_pref("userChrome.tab.photon_like_padding",       false); // Photon
 
 user_pref("userChrome.tab.dynamic_separtor",           true); // Original, Proton
-// user_pref("userChrome.tab.static_separator",        true); // Photon
+user_pref("userChrome.tab.static_separator",          false); // Photon
+user_pref("userChrome.tab.static_separator.selected_accent", false); // Just option
 
 user_pref("userChrome.tab.newtab_button_like_tab",     true); // Original
-// user_pref("userChrome.tab.newtab_button_smaller",   true); // Photon
-// user_pref("userChrome.tab.newtab_button_proton",    true); // Proton
+user_pref("userChrome.tab.newtab_button_smaller",     false); // Photon
+user_pref("userChrome.tab.newtab_button_proton",      false); // Proton
 
 user_pref("userChrome.icon.panel_full",                true); // Original, Proton
-// user_pref("userChrome.icon.panel_photon",           true); // Photon
-// user_pref("userChrome.icon.panel_sparse",           true); // Just option
+user_pref("userChrome.icon.panel_photon",             false); // Photon
+user_pref("userChrome.icon.panel_sparse",             false); // Just option
 
 // Original Only
 user_pref("userChrome.tab.box_shadow",                 true);
 user_pref("userChrome.tab.bottom_rounded_corner",      true);
 
 // Photon Only
-// user_pref("userChrome.tab.photon_like_contextline", true);
-// user_pref("userChrome.rounding.square_tab",         true);
+user_pref("userChrome.tab.photon_like_contextline",   false);
+user_pref("userChrome.rounding.square_tab",           false);
 ```
+
+</details>
+
+<details><summary><b>Photon Style (Click)</b></summary>
+
+```javascript
+user_pref("userChrome.tab.connect_to_window",          true); // Original, Photon
+user_pref("userChrome.tab.color_like_toolbar",         true); // Original, Photon
+
+user_pref("userChrome.tab.lepton_like_padding",       false); // Original
+user_pref("userChrome.tab.photon_like_padding",        true); // Photon
+
+user_pref("userChrome.tab.dynamic_separtor",          false); // Original, Proton
+user_pref("userChrome.tab.static_separator",           true); // Photon
+user_pref("userChrome.tab.static_separator.selected_accent", false); // Just option
+
+user_pref("userChrome.tab.newtab_button_like_tab",    false); // Original
+user_pref("userChrome.tab.newtab_button_smaller",      true); // Photon
+user_pref("userChrome.tab.newtab_button_proton",      false); // Proton
+
+user_pref("userChrome.icon.panel_full",               false); // Original, Proton
+user_pref("userChrome.icon.panel_photon",              true); // Photon
+user_pref("userChrome.icon.panel_sparse",             false); // Just option
+
+// Original Only
+user_pref("userChrome.tab.box_shadow",                false);
+user_pref("userChrome.tab.bottom_rounded_corner",     false);
+
+// Photon Only
+user_pref("userChrome.tab.photon_like_contextline",    true);
+user_pref("userChrome.rounding.square_tab",            true);
+```
+
+</details>
+
+<details><summary><b>Proton Style (Click)</b></summary>
+
+```javascript
+user_pref("userChrome.tab.connect_to_window",         false); // Original, Photon
+user_pref("userChrome.tab.color_like_toolbar",        false); // Original, Photon
+
+user_pref("userChrome.tab.lepton_like_padding",       false); // Original
+user_pref("userChrome.tab.photon_like_padding",       false); // Photon
+
+user_pref("userChrome.tab.dynamic_separtor",           true); // Original, Proton
+user_pref("userChrome.tab.static_separator",          false); // Photon
+user_pref("userChrome.tab.static_separator.selected_accent", false); // Just option
+
+user_pref("userChrome.tab.newtab_button_like_tab",    false); // Original
+user_pref("userChrome.tab.newtab_button_smaller",     false); // Photon
+user_pref("userChrome.tab.newtab_button_proton",       true); // Proton
+
+user_pref("userChrome.icon.panel_full",                true); // Original, Proton
+user_pref("userChrome.icon.panel_photon",             false); // Photon
+user_pref("userChrome.icon.panel_sparse",             false); // Just option
+
+// Original Only
+user_pref("userChrome.tab.box_shadow",                false);
+user_pref("userChrome.tab.bottom_rounded_corner",     false);
+
+// Photon Only
+user_pref("userChrome.tab.photon_like_contextline",   false);
+user_pref("userChrome.rounding.square_tab",           false);
+```
+
+</details>
 
 ## Theme
 ### Defaults
