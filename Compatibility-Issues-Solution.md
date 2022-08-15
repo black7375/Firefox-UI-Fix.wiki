@@ -182,6 +182,14 @@ Change this code https://github.com/black7375/Firefox-UI-Fix/blob/ae2d5c89d02e7b
 ```
 </details>
 
+## The top of tab bar is not clicked at windows
+
+Rerfer: [#384](https://github.com/black7375/Firefox-UI-Fix/issues/384)
+
+[![image](https://user-images.githubusercontent.com/25581533/184658027-5cfa6e0c-f7db-423f-b99b-0764c171f7eb.png)](https://github.com/black7375/Firefox-UI-Fix/issues/384)
+
+- `userChrome.compatibility.os.windows_maximized` to `true`
+
 ## Different context menu colors for content and toolbar
 
 Refer [#300](https://github.com/black7375/Firefox-UI-Fix/issues/300)
