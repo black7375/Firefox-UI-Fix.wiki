@@ -691,3 +691,23 @@ Refer: [#148](https://github.com/black7375/Firefox-UI-Fix/issues/148), [#33](htt
 
 </details>
 
+## Video Player
+
+### Defaults
+- `userContent.player.ui`
+- `userContent.player.icon`
+- `userContent.player.noaudio`
+- `userContent.player.size`
+- `userContent.player.click_to_play`
+- `userContent.player.animate`
+
+### Two Line
+
+**Before - After**
+
+![image](https://user-images.githubusercontent.com/25581533/154871502-e2ea01df-92a4-48ff-95c1-901bfeeefa2d.png)
+![image](https://user-images.githubusercontent.com/25581533/154871507-a8f0801e-677b-4b81-a295-6f122b4ba7f8.png)
+
+**Apply**
+
+- `userContent.player.ui.twoline` to `true`
