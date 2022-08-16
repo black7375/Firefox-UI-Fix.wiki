@@ -62,67 +62,20 @@ Users with `v102` or lower versions must use this option!!!
 
 - `userChrome.compatibility.accent_color` to `true`
 
-## Linux's non nagative titlebar button
+## Header's background image rate(2500px >=)
 
-**Before - After**
+Refer [#170](https://github.com/black7375/Firefox-UI-Fix/issues/170)
 
-![image](https://user-images.githubusercontent.com/25581533/163780233-bd7891e7-facd-40da-8392-c0d6611ef3a9.png)
-![image](https://user-images.githubusercontent.com/25581533/163780045-af7d8713-f69b-41ba-803a-a0ab0f0796d9.png)
-
-- `userChrome.compatiblity.os.linux_non_native_titlebar_button` to `true`
-
-## Tabs and toolbars to have different colors theme
-
-- `userChrome.tab.color_like_toolbar` to `false`
+- `userChrome.compatibility.covered_header_image` to `true`
 
 <details><summary><b>Legacy</b></summary>
-Remove follow lines:
 
-https://github.com/black7375/Firefox-UI-Fix/blob/4948226abe1c93e716e6b690e6098eda1223c706/userChrome.css#L101-L105
-
+Change this code https://github.com/black7375/Firefox-UI-Fix/blob/ae2d5c89d02e7b6766478b422100547a5599e4e4/userChrome.css#L31-L35
 ```css
-  /** Selected Tab - Color like toolbar ***************************************/
-  #tabbrowser-tabs:not([movingtab]) > #tabbrowser-arrowscrollbox > .tabbrowser-tab > .tab-stack > .tab-background[multiselected="true"]:-moz-lwtheme, #tabbrowser-tabs:not([movingtab]) > #tabbrowser-arrowscrollbox > .tabbrowser-tab > .tab-stack > .tab-background[selected="true"]:-moz-lwtheme {
-    background-image: linear-gradient(var(--toolbar-bgcolor, transparent), var(--toolbar-bgcolor, transparent)), linear-gradient(var(--toolbar-bgcolor), var(--toolbar-bgcolor)), var(--lwt-header-image, none) !important;
-  }
-```
-</details>
-
-## Unselected Tab Separators - Color
-
-Refer: [#4](https://github.com/black7375/Firefox-UI-Fix/issues/4)
-
-- `userChrome.compatibility.dynamic_separator` to `true`
-
-<details><summary><b>Legacy</b></summary>
-Try to change <code>background-color</code>
-
-- `--tabs-border-color`
-- `--lwt-selected-tab-background-color`
-
-```css
-  /** Unselected Tab - Divide line ********************************************/
-  #tabbrowser-arrowscrollbox:not([overflowing]) .tabbrowser-tab[first-visible-unpinned-tab] .tab-background::before,
-  .tabbrowser-tab:not([visuallyselected], [multiselected], :hover, :first-child) .tab-background::before,
-  #tabbrowser-arrowscrollbox:not([overflowing]) .tabbrowser-tab:not([visuallyselected], [multiselected], :hover)[last-visible-tab] .tab-background::after {
-    /*codes*/
-    background-color: var(--toolbarseparator-color) !important;
-  }
-```
-</details>
-
-## Unselected Tab Separators - Don't show
-
-<details><summary><b>Legacy</b></summary>
-Try to add <code>box-shadow</code>
-
-```css
-  /** Unselected Tab - Divide line ********************************************/
-  #tabbrowser-arrowscrollbox:not([overflowing]) .tabbrowser-tab[first-visible-unpinned-tab] .tab-background::before,
-  .tabbrowser-tab:not([visuallyselected], [multiselected], :hover, :first-child) .tab-background::before,
-  #tabbrowser-arrowscrollbox:not([overflowing]) .tabbrowser-tab:not([visuallyselected], [multiselected], :hover)[last-visible-tab] .tab-background::after {
-    /*codes*/
-    box-shadow: 0 0 1px 0 color-mix(in srgb, currentColor 60%, transparent);
+  @media (min-width: 2500px) {
+    :root[lwtheme-image] {
+      background-size: cover;
+    }
   }
 ```
 </details>
@@ -164,20 +117,72 @@ Add this code
 ```
 </details>
 
-## Header's background image rate(2500px >=)
+## Unselected Tab Separators - Color
 
-Refer [#170](https://github.com/black7375/Firefox-UI-Fix/issues/170)
+Refer: [#4](https://github.com/black7375/Firefox-UI-Fix/issues/4)
 
-- `userChrome.compatibility.covered_header_image` to `true`
+**Before - After**
+
+![image](https://user-images.githubusercontent.com/5470108/116992315-33e61080-acac-11eb-80c1-daa419c3282d.png)
+![image](https://user-images.githubusercontent.com/5470108/116992445-66900900-acac-11eb-9935-f0ad22c9344d.png)
+
+- `userChrome.compatibility.dynamic_separator` to `true`
 
 <details><summary><b>Legacy</b></summary>
+Try to change <code>background-color</code>
 
-Change this code https://github.com/black7375/Firefox-UI-Fix/blob/ae2d5c89d02e7b6766478b422100547a5599e4e4/userChrome.css#L31-L35
+- `--tabs-border-color`
+- `--lwt-selected-tab-background-color`
+
 ```css
-  @media (min-width: 2500px) {
-    :root[lwtheme-image] {
-      background-size: cover;
-    }
+  /** Unselected Tab - Divide line ********************************************/
+  #tabbrowser-arrowscrollbox:not([overflowing]) .tabbrowser-tab[first-visible-unpinned-tab] .tab-background::before,
+  .tabbrowser-tab:not([visuallyselected], [multiselected], :hover, :first-child) .tab-background::before,
+  #tabbrowser-arrowscrollbox:not([overflowing]) .tabbrowser-tab:not([visuallyselected], [multiselected], :hover)[last-visible-tab] .tab-background::after {
+    /*codes*/
+    background-color: var(--toolbarseparator-color) !important;
+  }
+```
+</details>
+
+## Unselected Tab Separators - Don't show
+
+<details><summary><b>Legacy</b></summary>
+Try to add <code>box-shadow</code>
+
+```css
+  /** Unselected Tab - Divide line ********************************************/
+  #tabbrowser-arrowscrollbox:not([overflowing]) .tabbrowser-tab[first-visible-unpinned-tab] .tab-background::before,
+  .tabbrowser-tab:not([visuallyselected], [multiselected], :hover, :first-child) .tab-background::before,
+  #tabbrowser-arrowscrollbox:not([overflowing]) .tabbrowser-tab:not([visuallyselected], [multiselected], :hover)[last-visible-tab] .tab-background::after {
+    /*codes*/
+    box-shadow: 0 0 1px 0 color-mix(in srgb, currentColor 60%, transparent);
+  }
+```
+</details>
+
+## Linux's non nagative titlebar button
+
+**Before - After**
+
+![image](https://user-images.githubusercontent.com/25581533/163780233-bd7891e7-facd-40da-8392-c0d6611ef3a9.png)
+![image](https://user-images.githubusercontent.com/25581533/163780045-af7d8713-f69b-41ba-803a-a0ab0f0796d9.png)
+
+- `userChrome.compatiblity.os.linux_non_native_titlebar_button` to `true`
+
+## Tabs and toolbars to have different colors theme
+
+- `userChrome.tab.color_like_toolbar` to `false`
+
+<details><summary><b>Legacy</b></summary>
+Remove follow lines:
+
+https://github.com/black7375/Firefox-UI-Fix/blob/4948226abe1c93e716e6b690e6098eda1223c706/userChrome.css#L101-L105
+
+```css
+  /** Selected Tab - Color like toolbar ***************************************/
+  #tabbrowser-tabs:not([movingtab]) > #tabbrowser-arrowscrollbox > .tabbrowser-tab > .tab-stack > .tab-background[multiselected="true"]:-moz-lwtheme, #tabbrowser-tabs:not([movingtab]) > #tabbrowser-arrowscrollbox > .tabbrowser-tab > .tab-stack > .tab-background[selected="true"]:-moz-lwtheme {
+    background-image: linear-gradient(var(--toolbar-bgcolor, transparent), var(--toolbar-bgcolor, transparent)), linear-gradient(var(--toolbar-bgcolor), var(--toolbar-bgcolor)), var(--lwt-header-image, none) !important;
   }
 ```
 </details>
