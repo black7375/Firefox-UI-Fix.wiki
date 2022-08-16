@@ -58,7 +58,7 @@ Unlike selector issues, backward compatibility cannot be guaranteed.
 
 Users with `v102` or lower versions must use this option!!!
 
-![Windows Accent Color](https://user-images.githubusercontent.com/25581533/184549785-c5ec8053-b614-4df3-974b-2a9e3fe41bab.png)
+![windows_accent_color](https://user-images.githubusercontent.com/25581533/184784421-92b7aa68-94c3-4d74-b5d5-fbdf3ef1816a.png)
 
 - `userChrome.compatibility.accent_color` to `true`
 
