@@ -47,7 +47,7 @@ If `privacy.resistFingerprinting` is `true`, dark mode is not applied to general
 
 - `privacy.resistFingerprinting` to `false`
 
-## Windows's accent color at `v102` or lower
+## Accent color at `v102` or lower
 
 Refer: [#433](https://github.com/black7375/Firefox-UI-Fix/issues/433) [#437](https://github.com/black7375/Firefox-UI-Fix/issues/437)
 
@@ -56,9 +56,10 @@ This is because Mozilla has completely removed the `-moz-accent-color`/`-moz-acc
 
 Unlike selector issues, backward compatibility cannot be guaranteed.
 
-Users with `v102` or lower versions must use this option!!!
+**Users with `v102` or lower versions** must use this option!!!
 
 ![windows_accent_color](https://user-images.githubusercontent.com/25581533/184784421-92b7aa68-94c3-4d74-b5d5-fbdf3ef1816a.png)
+![Linux's accent color](https://user-images.githubusercontent.com/25581533/184823564-b218fa54-0bf1-416d-a22b-89b885688508.png)
 
 - `userChrome.compatibility.accent_color` to `true`
 
@@ -171,6 +172,13 @@ Try to add <code>box-shadow</code>
 - `userChrome.compatiblity.os.linux_non_native_titlebar_button` to `true`
 
 ## Tabs and toolbars to have different colors theme
+
+If the color of the tab is different like the theme [horizon-dark-rb9](https://addons.mozilla.org/en-US/firefox/addon/horizon-dark-rb9/),
+
+**Before - After**
+
+![Same color like navbar](https://user-images.githubusercontent.com/25581533/184822210-eb801b3d-1480-4b21-894f-9ce97c61d3f1.png)
+![Different color](https://user-images.githubusercontent.com/25581533/184822205-82062743-c3d7-4da2-9e8f-41f8169fc2df.png)
 
 - `userChrome.tab.color_like_toolbar` to `false`
 
