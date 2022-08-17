@@ -287,175 +287,20 @@ Add Follow code
 - `userChrome.rounding.square_field` to `true`
 - `userChrome.rounding.square_checklabel` to `true`
 
-## Tab Bar
-### Audio Label Show
-**Before - After**
-
-![No Audio Label](https://user-images.githubusercontent.com/25581533/120107145-5eae7200-c14f-11eb-919b-dae24922e084.png)
-![Show Audio Label](https://user-images.githubusercontent.com/25581533/120107276-f8761f00-c14f-11eb-9655-2f7cef887b95.png)
-
-**Apply**
-
-- `userChrome.tab.sound_show_label` to `true`
-
-<details><summary><b>Legacy</b></summary>
-
-Replace https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01dcce2df397439e02b4387/userChrome.css#L281-L283
-
-```css
-.tab-secondary-label:is([soundplaying], [muted], [activemedia-blocked], [pictureinpicture]){
-  display: -moz-box !important;
-}
-```
-
-</details>
-
-### Always Show Tab Icon
-
-- Sample site: https://www.phoronix.com/forums/
-
-**Before - After**
-
-![No Tab Icon](https://user-images.githubusercontent.com/25581533/120106503-aa135100-c14c-11eb-89b1-521ec1f44917.png)
-![Always Tab Icon](https://user-images.githubusercontent.com/25581533/120107026-d3cd7780-c14e-11eb-97f7-e05cb5ee8716.png)
-
-**Apply**
-
-- `userChrome.tab.always_show_tab_icon` to `true`
-
-<details><summary><b>Legacy</b></summary>
-
-```css
-.tab-icon-image:not([src], [pinned], [crashed], [busy]) {
-  display: -moz-inline-box !important;
-}
-```
-
-And Remove These Codes:
-- https://github.com/black7375/Firefox-UI-Fix/blob/v4.0.0/userChrome.css#L1287-L1306
-
-</details>
-
-or Using this addon
-
-![favioli](https://user-images.githubusercontent.com/25581533/121150744-4fa47f80-c833-11eb-875a-8addbab9d313.png)
-- https://addons.mozilla.org/en-US/firefox/addon/favioli/
-
-### Always show close button on background tab only on hover
-
-Refer: [#280](https://github.com/black7375/Firefox-UI-Fix/pull/280)
-
-**Apply**
-
-- `userChrome.tab.close_button_at_hover` to `true` (Default)
-- `userChrome.tab.close_button_at_hover.always` to `true`
-
-<details><summary><b>Legacy</b></summary>
-
-```css
-.tabbrowser-tab:not([visuallyselected]) .tab-close-button {
-  visibility: collapse !important;
-  opacity: 0;
-}
-.tabbrowser-tab:hover .tab-close-button {
-  visibility: visible !important;
-  opacity: 1;
-}
-
-/* Animate */
-@media (prefers-reduced-motion: no-preference) {
-  /* Fade out */
-  .tabbrowser-tab:not([visuallyselected]) .tab-close-button {
-    transition: opacity 0.1s var(--animation-easing-function) !important;
-  }
-
-  /* Fade in */
-  .tabbrowser-tab:hover .tab-close-button {
-    transition: opacity 0.25s var(--animation-easing-function) !important;
-  }
-}
-```
-
-</details>
-
-### Closed Button at Pinned Tab
-**Before - After**
-
-![Close Button Removed](https://user-images.githubusercontent.com/77958663/119453060-9d1be980-bd69-11eb-8217-4279b260ad5e.png)
-![Close Button](https://user-images.githubusercontent.com/25581533/120107795-e4332180-c151-11eb-88df-80bfaba365b6.png)
-
-**Apply**
-
-- `userChrome.tab.close_button_at_pinned` to `true`
-
-<details><summary><b>Legacy</b></summary>
-
-Refer this code
-- https://github.com/black7375/Firefox-UI-Fix/blob/5858485e367106cc74bf36662d020038af88867f/userChrome.css#L390-L434
-- https://github.com/black7375/Firefox-UI-Fix/blob/5858485e367106cc74bf36662d020038af88867f/userChrome.css#L390-L467
-
-or Refer this
-- https://github.com/black7375/Firefox-UI-Fix/compare/hide-closebutton-at-pinned
-
-</details>
-
-### Center Tab Label
-
-Refer: [issue #71](https://github.com/black7375/Firefox-UI-Fix/issues/71)
-
-**Before - After**
-
-![original label](https://user-images.githubusercontent.com/25581533/124237128-b94c3c80-db06-11eb-8dee-3f15210c4d2e.png)
-![centered label](https://user-images.githubusercontent.com/25581533/124236130-a127ed80-db05-11eb-9f8a-9233c34a0d21.png)
-
-**Apply**
-
-- `userChrome.tab.centered_label` to `true`
-
-<details><summary><b>Legacy</b></summary>
-
-Use this code:
-```css
-/* Based on https://github.com/MrOtherGuy/firefox-csshacks/blob/master/chrome/centered_tab_label.css */
-.tab-label-container{ display: grid; justify-content: safe center; align-items: safe center; }
-.tab-label,.tab-secondary-label{ overflow: hidden; }
-
-.tabbrowser-tab[selected]:not(:hover) .tab-label-container:not([textoverflow]),
-.tabbrowser-tab:not(:hover,[pinned]) .tab-label-container:not([textoverflow]) { margin-inline-end: 5px; }
-
-#tabbrowser-tabs[closebuttons="activetab"] .tabbrowser-tab:not(:hover,[pinned]) .tab-label-container:not([textoverflow]) { margin-inline-end: 1px; }
-#tabbrowser-tabs[closebuttons="activetab"] .tabbrowser-tab:not([selected]):not(:hover, [pinned]) .tab-label-container:not([textoverflow]) { margin-inline-end: 19px; }
-```
-
-</details>
-
-### Drag Space
-
-Refer: [issue #210](https://github.com/black7375/Firefox-UI-Fix/issues/210)
-
-**Before-After**
-
-![Non drag space](https://user-images.githubusercontent.com/25581533/136696285-f2cca267-c2a4-434c-a636-4abe7c601afe.png)
-![Drag space](https://user-images.githubusercontent.com/25581533/136696260-c9aab69a-e859-410b-b9f1-6f272eca5571.png)
-
-**Apply**
-
-- `userChrome.padding.drag_space` to `true`
-
-<details><summary><b>Legacy</b></summary>
-
-Set `--space-above-tabbar` to `8px`.
-
-https://github.com/black7375/Firefox-UI-Fix/blob/7acbf850ec212602c5845b640a2fb887e8d93bc9/userChrome.css#L1180-L1183
-
-```css
-  /* for Extra Drag Space */
-  :root {
-    --space-above-tabbar: 8px; /* If you want drag space, set to 8px */
-  }
-```
-
-</details>
+## Padding
+### Defaults
+- `userChrome.padding.tabbar_width`
+- `userChrome.padding.tabbar_height`
+- `userChrome.padding.toolbar_button`
+- `userChrome.padding.navbar_width`
+- `userChrome.padding.urlbar`
+- `userChrome.padding.bookmarkbar`
+- `userChrome.padding.infobar`
+- `userChrome.padding.menu`
+- `userChrome.padding.bookmark_menu`
+- `userChrome.padding.global_menubar`
+- `userChrome.padding.panel`
+- `userChrome.padding.popup_panel`
 
 ### First tab space
 
@@ -485,6 +330,93 @@ https://github.com/black7375/Firefox-UI-Fix/blob/dabc91cde340d5a85d092ba03bcdce1
 
 </details>
 
+### Drag Space
+
+Refer: [issue #210](https://github.com/black7375/Firefox-UI-Fix/issues/210)
+
+**Before-After**
+
+![Non drag space](https://user-images.githubusercontent.com/25581533/136696285-f2cca267-c2a4-434c-a636-4abe7c601afe.png)
+![Drag space](https://user-images.githubusercontent.com/25581533/136696260-c9aab69a-e859-410b-b9f1-6f272eca5571.png)
+
+**Apply**
+
+- `userChrome.padding.drag_space` to `true`
+- `userChrome.padding.drag_space.maximized` to `true`: Maintaining drag space even when maximized mode
+
+<details><summary><b>Legacy</b></summary>
+
+Set `--space-above-tabbar` to `8px`.
+
+https://github.com/black7375/Firefox-UI-Fix/blob/7acbf850ec212602c5845b640a2fb887e8d93bc9/userChrome.css#L1180-L1183
+
+```css
+  /* for Extra Drag Space */
+  :root {
+    --space-above-tabbar: 8px; /* If you want drag space, set to 8px */
+  }
+```
+
+</details>
+
+### Reduce menu padding
+
+**Before - After**
+
+![Large Padding](https://user-images.githubusercontent.com/25581533/129913813-5ba8f2e6-8297-4c1c-859d-c714b790b8c6.png)
+![Small Padding](https://user-images.githubusercontent.com/25581533/129913972-c341fd25-02aa-41de-998b-3fba3fd9d368.png)
+
+**Apply**
+
+- `userChrome.padding.menu_compact` to `true`
+
+<details><summary><b>Legacy</b></summary>
+
+- https://github.com/black7375/Firefox-UI-Fix/blob/3b69ca3db5b032fc4c01da6543633aa42b8199de/userChrome.css#L659-L664
+
+Change to
+```css
+  :root {
+    --menu-padding: 2px;
+  }
+  :root[uidensity=compact] {
+    --menu-padding: 0px;
+  }
+```
+
+</details>
+
+### Others
+
+The following items can be found in 
+[Restore Megabar](https://github.com/black7375/Firefox-UI-Fix/wiki/Options#restore-megabar).
+
+- `userChrome.padding.urlView_expanding`
+- `userChrome.padding.urlView_result`
+
+## URL View
+### Restore Megabar
+**Before - After**
+
+![Current Megabar](https://user-images.githubusercontent.com/25581533/121616225-03835600-ca52-11eb-854c-f238f81c1db3.png)
+![Restore Megabar](https://user-images.githubusercontent.com/25581533/121616280-21e95180-ca52-11eb-9a85-4386acf1bfd7.png)
+
+**Apply**
+
+- `userChrome.padding.urlView_expanding` to `true`
+- `userChrome.padding.urlView_result` to `true`
+- `userChrome.urlView.move_icon_to_left` to `true`
+- `userChrome.urlView.go_button_when_typing` to `true`
+- `userChrome.urlView.always_show_page_actions` to `true`
+
+<details><summary><b>Legacy</b></summary>
+
+Use this code:
+- https://github.com/WesleyBranton/Remove-Firefox-Megabar/blob/master/remove_megabar.css
+
+</details>
+
+## Tab Bar
 ### Tabs on bottom
 
 **Before-After**
@@ -591,6 +523,37 @@ And also use this code:
 ![tabs on bottom with menubar on top](https://user-images.githubusercontent.com/25581533/160282980-60123932-577c-4fd0-b31a-cacc90e908aa.png)
 - `userChrome.tab.on_bottom.menubar_on_top` to true
 
+### Always Show Tab Icon
+
+- Sample site: https://www.phoronix.com/forums/
+
+**Before - After**
+
+![No Tab Icon](https://user-images.githubusercontent.com/25581533/120106503-aa135100-c14c-11eb-89b1-521ec1f44917.png)
+![Always Tab Icon](https://user-images.githubusercontent.com/25581533/120107026-d3cd7780-c14e-11eb-97f7-e05cb5ee8716.png)
+
+**Apply**
+
+- `userChrome.tab.always_show_tab_icon` to `true`
+
+<details><summary><b>Legacy</b></summary>
+
+```css
+.tab-icon-image:not([src], [pinned], [crashed], [busy]) {
+  display: -moz-inline-box !important;
+}
+```
+
+And Remove These Codes:
+- https://github.com/black7375/Firefox-UI-Fix/blob/v4.0.0/userChrome.css#L1287-L1306
+
+</details>
+
+or Using this addon
+
+![favioli](https://user-images.githubusercontent.com/25581533/121150744-4fa47f80-c833-11eb-875a-8addbab9d313.png)
+- https://addons.mozilla.org/en-US/firefox/addon/favioli/
+
 ### Remove Close Button at Hover
 ![Hover close button](https://user-images.githubusercontent.com/25581533/129666378-42d7a817-255e-4139-80c2-f0c5d1b5d68c.png)
 
@@ -605,28 +568,165 @@ Remove this code
 
 </details>
 
-## Restore Megabar
-**Before - After**
+### Always show close button on background tab only on hover
 
-![Current Megabar](https://user-images.githubusercontent.com/25581533/121616225-03835600-ca52-11eb-854c-f238f81c1db3.png)
-![Restore Megabar](https://user-images.githubusercontent.com/25581533/121616280-21e95180-ca52-11eb-9a85-4386acf1bfd7.png)
+Refer: [#280](https://github.com/black7375/Firefox-UI-Fix/pull/280)
 
 **Apply**
 
-- `userChrome.padding.urlView_expanding` to `true`
-- `userChrome.padding.urlView_result` to `true`
-- `userChrome.urlView.move_icon_to_left` to `true`
-- `userChrome.urlView.go_button_when_typing` to `true`
-- `userChrome.urlView.always_show_page_actions` to `true`
+- `userChrome.tab.close_button_at_hover` to `true` (Default)
+- `userChrome.tab.close_button_at_hover.always` to `true`
+
+<details><summary><b>Legacy</b></summary>
+
+```css
+.tabbrowser-tab:not([visuallyselected]) .tab-close-button {
+  visibility: collapse !important;
+  opacity: 0;
+}
+.tabbrowser-tab:hover .tab-close-button {
+  visibility: visible !important;
+  opacity: 1;
+}
+
+/* Animate */
+@media (prefers-reduced-motion: no-preference) {
+  /* Fade out */
+  .tabbrowser-tab:not([visuallyselected]) .tab-close-button {
+    transition: opacity 0.1s var(--animation-easing-function) !important;
+  }
+
+  /* Fade in */
+  .tabbrowser-tab:hover .tab-close-button {
+    transition: opacity 0.25s var(--animation-easing-function) !important;
+  }
+}
+```
+
+</details>
+
+### Closed Button at Pinned Tab
+**Before - After**
+
+![Close Button Removed](https://user-images.githubusercontent.com/77958663/119453060-9d1be980-bd69-11eb-8217-4279b260ad5e.png)
+![Close Button](https://user-images.githubusercontent.com/25581533/120107795-e4332180-c151-11eb-88df-80bfaba365b6.png)
+
+**Apply**
+
+- `userChrome.tab.close_button_at_pinned` to `true`
+
+<details><summary><b>Legacy</b></summary>
+
+Refer this code
+- https://github.com/black7375/Firefox-UI-Fix/blob/5858485e367106cc74bf36662d020038af88867f/userChrome.css#L390-L434
+- https://github.com/black7375/Firefox-UI-Fix/blob/5858485e367106cc74bf36662d020038af88867f/userChrome.css#L390-L467
+
+or Refer this
+- https://github.com/black7375/Firefox-UI-Fix/compare/hide-closebutton-at-pinned
+
+</details>
+
+### Audio Label Show
+**Before - After**
+
+![No Audio Label](https://user-images.githubusercontent.com/25581533/120107145-5eae7200-c14f-11eb-919b-dae24922e084.png)
+![Show Audio Label](https://user-images.githubusercontent.com/25581533/120107276-f8761f00-c14f-11eb-9655-2f7cef887b95.png)
+
+**Apply**
+
+- `userChrome.tab.sound_show_label` to `true`
+
+<details><summary><b>Legacy</b></summary>
+
+Replace https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01dcce2df397439e02b4387/userChrome.css#L281-L283
+
+```css
+.tab-secondary-label:is([soundplaying], [muted], [activemedia-blocked], [pictureinpicture]){
+  display: -moz-box !important;
+}
+```
+
+</details>
+
+### Center Tab Label
+
+Refer: [issue #71](https://github.com/black7375/Firefox-UI-Fix/issues/71)
+
+**Before - After**
+
+![original label](https://user-images.githubusercontent.com/25581533/124237128-b94c3c80-db06-11eb-8dee-3f15210c4d2e.png)
+![centered label](https://user-images.githubusercontent.com/25581533/124236130-a127ed80-db05-11eb-9f8a-9233c34a0d21.png)
+
+**Apply**
+
+- `userChrome.tab.centered_label` to `true`
 
 <details><summary><b>Legacy</b></summary>
 
 Use this code:
-- https://github.com/WesleyBranton/Remove-Firefox-Megabar/blob/master/remove_megabar.css
+```css
+/* Based on https://github.com/MrOtherGuy/firefox-csshacks/blob/master/chrome/centered_tab_label.css */
+.tab-label-container{ display: grid; justify-content: safe center; align-items: safe center; }
+.tab-label,.tab-secondary-label{ overflow: hidden; }
+
+.tabbrowser-tab[selected]:not(:hover) .tab-label-container:not([textoverflow]),
+.tabbrowser-tab:not(:hover,[pinned]) .tab-label-container:not([textoverflow]) { margin-inline-end: 5px; }
+
+#tabbrowser-tabs[closebuttons="activetab"] .tabbrowser-tab:not(:hover,[pinned]) .tab-label-container:not([textoverflow]) { margin-inline-end: 1px; }
+#tabbrowser-tabs[closebuttons="activetab"] .tabbrowser-tab:not([selected]):not(:hover, [pinned]) .tab-label-container:not([textoverflow]) { margin-inline-end: 19px; }
+```
 
 </details>
 
-## Account Panel Layout
+## Panel
+### Remove Panel Strip
+
+Refer: [#148](https://github.com/black7375/Firefox-UI-Fix/issues/148), [#33](https://github.com/black7375/Firefox-UI-Fix/issues/33)
+
+**Before - After**
+
+![Panel Strip](https://user-images.githubusercontent.com/15121782/129254488-32e4564b-0d8b-474f-a176-9fabb2bfad38.png)
+![Panel Strip Removed](https://user-images.githubusercontent.com/15121782/129254708-309a829a-42ec-4539-80cf-5b112c98fde2.png)
+
+**Apply**
+
+- `userChrome.panel.remove_strip` to `true`
+
+<details><summary><b>Legacy</b></summary>
+
+```css
+#appMenu-fxa-separator {
+  display: none;
+}
+```
+
+</details>
+
+## Icons
+
+### Remove Menubar Icon
+
+**Before - After**
+
+![image](https://user-images.githubusercontent.com/25581533/131792064-f768dca3-0a75-472c-8803-9412fcd70466.png)
+![image](https://user-images.githubusercontent.com/25581533/131792151-35d9298c-161b-4b55-97a0-ad31abf82ad2.png)
+
+
+**Apply**
+
+- `userChrome.padding.global_menubar` to `false`
+- `userChrome.icon.global_menubar` to `false`
+
+<details><summary><b>Legacy</b></summary>
+
+Remove this code
+- https://github.com/black7375/Firefox-UI-Fix/blob/7acbf850ec212602c5845b640a2fb887e8d93bc9/userChrome.css#L2590
+- https://github.com/black7375/Firefox-UI-Fix/blob/7acbf850ec212602c5845b640a2fb887e8d93bc9/userChrome.css#L2634-L2647
+- https://github.com/black7375/Firefox-UI-Fix/blob/7acbf850ec212602c5845b640a2fb887e8d93bc9/userChrome.css#L3515-L3537
+
+</details>
+
+### Account Panel Layout
 **Original**
 
 ![Account Panel Original](https://user-images.githubusercontent.com/25581533/120108306-265d6280-c154-11eb-8a20-0d8ebe64184a.png)
@@ -697,79 +797,7 @@ Replace Target: https://github.com/black7375/Firefox-UI-Fix/blob/5858485e367106c
 
 </details>
 
-## Reduce menu padding
-
-**Before - After**
-
-![Large Padding](https://user-images.githubusercontent.com/25581533/129913813-5ba8f2e6-8297-4c1c-859d-c714b790b8c6.png)
-![Small Padding](https://user-images.githubusercontent.com/25581533/129913972-c341fd25-02aa-41de-998b-3fba3fd9d368.png)
-
-**Apply**
-
-- `userChrome.padding.menu_compact` to `true`
-
-<details><summary><b>Legacy</b></summary>
-
-- https://github.com/black7375/Firefox-UI-Fix/blob/3b69ca3db5b032fc4c01da6543633aa42b8199de/userChrome.css#L659-L664
-
-Change to
-```css
-  :root {
-    --menu-padding: 2px;
-  }
-  :root[uidensity=compact] {
-    --menu-padding: 0px;
-  }
-```
-
-</details>
-
-## Remove Menubar Icon
-
-**Before - After**
-
-![image](https://user-images.githubusercontent.com/25581533/131792064-f768dca3-0a75-472c-8803-9412fcd70466.png)
-![image](https://user-images.githubusercontent.com/25581533/131792151-35d9298c-161b-4b55-97a0-ad31abf82ad2.png)
-
-
-**Apply**
-
-- `userChrome.padding.global_menubar` to `false`
-- `userChrome.icon.global_menubar` to `false`
-
-<details><summary><b>Legacy</b></summary>
-
-Remove this code
-- https://github.com/black7375/Firefox-UI-Fix/blob/7acbf850ec212602c5845b640a2fb887e8d93bc9/userChrome.css#L2590
-- https://github.com/black7375/Firefox-UI-Fix/blob/7acbf850ec212602c5845b640a2fb887e8d93bc9/userChrome.css#L2634-L2647
-- https://github.com/black7375/Firefox-UI-Fix/blob/7acbf850ec212602c5845b640a2fb887e8d93bc9/userChrome.css#L3515-L3537
-
-</details>
-
-## Remove Panel Strip
-
-Refer: [#148](https://github.com/black7375/Firefox-UI-Fix/issues/148), [#33](https://github.com/black7375/Firefox-UI-Fix/issues/33)
-
-**Before - After**
-
-![Panel Strip](https://user-images.githubusercontent.com/15121782/129254488-32e4564b-0d8b-474f-a176-9fabb2bfad38.png)
-![Panel Strip Removed](https://user-images.githubusercontent.com/15121782/129254708-309a829a-42ec-4539-80cf-5b112c98fde2.png)
-
-**Apply**
-
-- `userChrome.panel.remove_strip` to `true`
-
-<details><summary><b>Legacy</b></summary>
-
-```css
-#appMenu-fxa-separator {
-  display: none;
-}
-```
-
-</details>
-
-## Video Player
+## Media Player
 
 ### Defaults
 - `userContent.player.ui`
@@ -789,3 +817,12 @@ Refer: [#148](https://github.com/black7375/Firefox-UI-Fix/issues/148), [#33](htt
 **Apply**
 
 - `userContent.player.ui.twoline` to `true`
+
+## Page
+### Defaults
+
+### Others
+
+The following items can be found in each list
+- `userContent.page.proton_color.dark_blue_accent`: [Theme/Blue accent color](https://github.com/black7375/Firefox-UI-Fix/wiki/Options#blue-accent-color)
+- `userContent.page.proton_color.system_accent`: [Theme/System accent color](https://github.com/black7375/Firefox-UI-Fix/wiki/Options#system-accent-color)
