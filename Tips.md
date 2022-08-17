@@ -169,28 +169,6 @@ I don't think it's my project scope.
 See:
 - https://github.com/stonecrusher/simpleMenuWizard
 
-## Remove Panel Animation
-
-**Before - After**
-
-![Penel Animation](https://user-images.githubusercontent.com/25581533/120108041-ef3a8180-c152-11eb-8bb4-358f3b63f8be.gif)
-![Panel Animation Removed](https://user-images.githubusercontent.com/25581533/120108042-f06bae80-c152-11eb-9b1d-94f1355b5571.gif)
-
-**Apply**
-
-- `userChrome.decoration.disable_panel_animate` to `true`
-
-<details><summary><b>Legacy</b></summary>
-
-Add Follow code
-```css
-:root {
-  --panelui-subview-transition-duration: 1ms !important; /* Disable top right corner menu sliding animation (0ms will not work!) */
-}
-```
-
-</details>
-
 ## Back to the original download panel
 
 **Apply**
