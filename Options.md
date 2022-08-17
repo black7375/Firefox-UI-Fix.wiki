@@ -205,9 +205,38 @@ user_pref("userChrome.rounding.square_tab",           false);
 - `userChrome.decoration.download_panel`
 - `userChrome.decoration.animate`
 
-### Disable animate
-- `userChrome.decoration.disable_panel_animate`
-- `userChrome.decoration.disable_sidebar_animate`
+### Remove Panel Animation
+
+**Before - After**
+
+![Panel Animation](https://user-images.githubusercontent.com/25581533/120108041-ef3a8180-c152-11eb-8bb4-358f3b63f8be.gif)
+![Panel Animation Removed](https://user-images.githubusercontent.com/25581533/120108042-f06bae80-c152-11eb-9b1d-94f1355b5571.gif)
+
+**Apply**
+
+- `userChrome.decoration.disable_panel_animate` to `true`
+
+<details><summary><b>Legacy</b></summary>
+
+Add Follow code
+```css
+:root {
+  --panelui-subview-transition-duration: 1ms !important; /* Disable top right corner menu sliding animation (0ms will not work!) */
+}
+```
+
+</details>
+
+### Remove Sidebar Animation
+
+**Before - After**
+
+![Sidebar Animation](https://user-images.githubusercontent.com/25581533/185017935-cb20eed6-c255-4258-889d-9f92610e1433.gif)
+![Sidebar Animation Removed](https://user-images.githubusercontent.com/25581533/185017937-c6597430-81ec-4cf1-abb3-c91c157b735c.gif)
+
+**Apply**
+
+- `userChrome.decoration.disable_sidebar_animate` to `true`
 
 ## Tab Bar
 ### Audio Label Show
