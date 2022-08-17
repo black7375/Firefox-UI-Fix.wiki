@@ -231,8 +231,8 @@ Add Follow code
 
 **Before - After**
 
-![Sidebar Animation](https://user-images.githubusercontent.com/25581533/185017935-cb20eed6-c255-4258-889d-9f92610e1433.gif)
-![Sidebar Animation Removed](https://user-images.githubusercontent.com/25581533/185017937-c6597430-81ec-4cf1-abb3-c91c157b735c.gif)
+![Sidebar Animation](https://user-images.githubusercontent.com/25581533/185017937-c6597430-81ec-4cf1-abb3-c91c157b735c.gif)
+![Sidebar Animation Removed](https://user-images.githubusercontent.com/25581533/185017935-cb20eed6-c255-4258-889d-9f92610e1433.gif)
 
 **Apply**
 
