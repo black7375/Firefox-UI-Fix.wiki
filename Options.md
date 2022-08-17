@@ -384,35 +384,40 @@ Change to
 
 </details>
 
-### Others
-
-The following items can be found in 
-[Restore Megabar](https://github.com/black7375/Firefox-UI-Fix/wiki/Options#restore-megabar).
-
-- `userChrome.padding.urlView_expanding`
-- `userChrome.padding.urlView_result`
-
-## URL View
-### Restore Megabar
+### URL View expanding
 **Before - After**
 
-![Current Megabar](https://user-images.githubusercontent.com/25581533/121616225-03835600-ca52-11eb-854c-f238f81c1db3.png)
-![Restore Megabar](https://user-images.githubusercontent.com/25581533/121616280-21e95180-ca52-11eb-9a85-4386acf1bfd7.png)
-
-**Apply**
+![Expanding](https://user-images.githubusercontent.com/25581533/185226434-106058d1-5fef-4c6d-ae58-079f602e407e.png)
+![Remove expanding](https://user-images.githubusercontent.com/25581533/185226110-d650beeb-2652-49a7-900d-dc3f324a4726.png)
 
 - `userChrome.padding.urlView_expanding` to `true`
+
+![Remove Padding](https://user-images.githubusercontent.com/25581533/185225800-c8a1b08b-bf25-4a78-b226-e13a428a0743.png)
+
 - `userChrome.padding.urlView_result` to `true`
+
+## URL View
+
+### Icon to Left
+
+![Icon to left](https://user-images.githubusercontent.com/25581533/185223837-30ba1209-379c-42a4-b12f-616a0a99a4b7.png)
+
 - `userChrome.urlView.move_icon_to_left` to `true`
+
+### Go button
+
+![Go button](https://user-images.githubusercontent.com/25581533/185224116-69d04f3b-bc4d-4c8b-9ad5-fa5edb390db6.png)
+
 - `userChrome.urlView.go_button_when_typing` to `true`
+
+### Pageaction button
+
+**Before-After**
+
+![No Pageaction button](https://user-images.githubusercontent.com/25581533/185226779-7b13edc4-f139-4d39-bf5e-3b7285ba1e54.png)
+![Pageaction button](https://user-images.githubusercontent.com/25581533/185226644-1fc19966-ccde-4f99-aaa5-fa90ddd4a591.png)
+
 - `userChrome.urlView.always_show_page_actions` to `true`
-
-<details><summary><b>Legacy</b></summary>
-
-Use this code:
-- https://github.com/WesleyBranton/Remove-Firefox-Megabar/blob/master/remove_megabar.css
-
-</details>
 
 ## Tab Bar
 ### Defaults
