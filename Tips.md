@@ -169,6 +169,64 @@ I don't think it's my project scope.
 See:
 - https://github.com/stonecrusher/simpleMenuWizard
 
+## Theme
+### Blue accent color
+
+![image](https://user-images.githubusercontent.com/25581533/163772304-1acabf5a-63f5-4a81-9277-e057fd76a063.png)
+
+- `userChrome.theme.proton_color.dark_blue_accent` to `true`
+- `userContent.page.proton_color.dark_blue_accent` to `true`
+  - Conflict with `userContent.page.proton_color.system_accent`
+
+### System accent color
+
+![image](https://user-images.githubusercontent.com/25581533/163772017-c3a04f9e-4d76-4ac5-92f4-9f953be5f761.png)
+- `userContent.page.proton_color.system_accent`
+  - Conflict with `userContent.page.proton_color.dark_blue_accent`
+
+## Restore Megabar
+**Before - After**
+
+![Current Megabar](https://user-images.githubusercontent.com/25581533/121616225-03835600-ca52-11eb-854c-f238f81c1db3.png)
+![Restore Megabar](https://user-images.githubusercontent.com/25581533/121616280-21e95180-ca52-11eb-9a85-4386acf1bfd7.png)
+
+**Apply**
+
+- `userChrome.padding.urlView_expanding` to `true`
+- `userChrome.padding.urlView_result` to `true`
+- `userChrome.urlView.move_icon_to_left` to `true`
+- `userChrome.urlView.go_button_when_typing` to `true`
+- `userChrome.urlView.always_show_page_actions` to `true`
+
+<details><summary><b>Legacy</b></summary>
+
+Use this code:
+- https://github.com/WesleyBranton/Remove-Firefox-Megabar/blob/master/remove_megabar.css
+
+</details>
+
+## Remove Menubar Icon
+
+**Before - After**
+
+![image](https://user-images.githubusercontent.com/25581533/131792064-f768dca3-0a75-472c-8803-9412fcd70466.png)
+![image](https://user-images.githubusercontent.com/25581533/131792151-35d9298c-161b-4b55-97a0-ad31abf82ad2.png)
+
+
+**Apply**
+
+- `userChrome.padding.global_menubar` to `false`
+- `userChrome.icon.global_menubar` to `false`
+
+<details><summary><b>Legacy</b></summary>
+
+Remove this code
+- https://github.com/black7375/Firefox-UI-Fix/blob/7acbf850ec212602c5845b640a2fb887e8d93bc9/userChrome.css#L2590
+- https://github.com/black7375/Firefox-UI-Fix/blob/7acbf850ec212602c5845b640a2fb887e8d93bc9/userChrome.css#L2634-L2647
+- https://github.com/black7375/Firefox-UI-Fix/blob/7acbf850ec212602c5845b640a2fb887e8d93bc9/userChrome.css#L3515-L3537
+
+</details>
+
 ## Back to the original download panel
 
 **Apply**
