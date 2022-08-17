@@ -418,11 +418,15 @@ Use this code:
 
 ## Tab Bar
 ### Defaults
-- ``
-- ``
-- ``
-- ``
-- ``
+- `userChrome.tab.multi_selected`
+- `userChrome.tab.unloaded`
+- `userChrome.tab.letters_cleary`
+- `userChrome.tab.close_button_at_hover`
+- `userChrome.tab.sound_hide_label`
+- `userChrome.tab.sound_with_favicons`
+- `userChrome.tab.pip`
+- `userChrome.tab.container`
+- `userChrome.tab.crashed`
 
 ### Tabs on bottom
 
@@ -709,7 +713,19 @@ Refer: [#148](https://github.com/black7375/Firefox-UI-Fix/issues/148), [#33](htt
 
 </details>
 
+## Full Screen
+### Defaults
+- `userChrome.fullscreen.overlap`
+- `userChrome.fullscreen.show_bookmarkbar`
+
 ## Icons
+### Defaults
+- `userChrome.icon.library`
+- `userChrome.icon.panel`
+- `userChrome.icon.menu`
+- `userChrome.icon.context_menu`
+- `userChrome.icon.global_menu`
+- `userChrome.icon.global_menubar`
 
 ### Remove Menubar Icon
 
@@ -805,7 +821,6 @@ Replace Target: https://github.com/black7375/Firefox-UI-Fix/blob/5858485e367106c
 </details>
 
 ## Media Player
-
 ### Defaults
 - `userContent.player.ui`
 - `userContent.player.icon`
@@ -825,8 +840,22 @@ Replace Target: https://github.com/black7375/Firefox-UI-Fix/blob/5858485e367106c
 
 - `userContent.player.ui.twoline` to `true`
 
+## New Tab
+### Defaults
+- `userContent.newTab.field_border`
+- `userContent.newTab.full_icon`
+- `userContent.newTab.animate`
+- `userContent.newTab.pocket_to_last`
+- `userContent.newTab.searchbar`
+
 ## Page
 ### Defaults
+- `userContent.page.illustration`
+- `userContent.page.proton_color`
+- `userContent.page.dark_mode`
+  - Need `userContent.page.proton_color`
+- `userContent.page.proton`
+  - Need `userContent.page.proton_color`
 
 ### Others
 
