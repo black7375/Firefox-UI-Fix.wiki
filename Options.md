@@ -417,6 +417,13 @@ Use this code:
 </details>
 
 ## Tab Bar
+### Defaults
+- ``
+- ``
+- ``
+- ``
+- ``
+
 ### Tabs on bottom
 
 **Before-After**
