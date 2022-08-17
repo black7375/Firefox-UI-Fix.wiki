@@ -185,18 +185,16 @@ user_pref("userChrome.rounding.square_tab",           false);
 
 ### Blue accent color
 
-![image](https://user-images.githubusercontent.com/25581533/163772304-1acabf5a-63f5-4a81-9277-e057fd76a063.png)
+Change the accent color of the built-in dark theme to blue.
+
+**Before - After**
+
+![Original Accent Color](https://user-images.githubusercontent.com/25581533/185070995-1d25ff20-2e26-4c61-877f-03cca4843141.png)
+![Blue Accent Color](https://user-images.githubusercontent.com/25581533/185070669-a692b7bb-1654-4cf7-a975-609c5c019ce9.png)
+
+**Apply**
 
 - `userChrome.theme.proton_color.dark_blue_accent` to `true`
-- `userContent.page.proton_color.dark_blue_accent` to `true`
-  - Conflict with `userContent.page.proton_color.system_accent`
-
-### System accent color
-
-![image](https://user-images.githubusercontent.com/25581533/163772017-c3a04f9e-4d76-4ac5-92f4-9f953be5f761.png)
-- `userContent.page.proton_color.system_accent`
-  - Conflict with `userContent.page.proton_color.dark_blue_accent`
-
 
 ## Decoration
 ### Defaults
@@ -857,8 +855,15 @@ Replace Target: https://github.com/black7375/Firefox-UI-Fix/blob/5858485e367106c
 - `userContent.page.proton`
   - Need `userContent.page.proton_color`
 
-### Others
+### Accent Page Colors
 
-The following items can be found in each list
-- `userContent.page.proton_color.dark_blue_accent`: [Theme/Blue accent color](https://github.com/black7375/Firefox-UI-Fix/wiki/Options#blue-accent-color)
-- `userContent.page.proton_color.system_accent`: [Theme/System accent color](https://github.com/black7375/Firefox-UI-Fix/wiki/Options#system-accent-color)
+**Before - Blue - System**
+
+![Original Accent Page](https://user-images.githubusercontent.com/25581533/185068601-b57a81ae-d3f0-4e20-a0e9-9fb1abe22408.png)
+![Blue Accent Page](https://user-images.githubusercontent.com/25581533/185067823-e747f414-9183-4efb-9d6e-e9b513028ffe.png)
+![System Accent Page](https://user-images.githubusercontent.com/25581533/185068835-db879743-e8d7-4680-8fe5-2b7ec4c8ecc3.png)
+
+**Apply**
+
+- Blue Accent: `userContent.page.proton_color.dark_blue_accent` to `true`
+- System Accent: `userContent.page.proton_color.system_accent` to `true`
