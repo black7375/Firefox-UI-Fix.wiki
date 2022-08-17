@@ -255,6 +255,9 @@ Add Follow code
 
 **Before - After**
 
+![Original Panel](https://user-images.githubusercontent.com/25581533/185037535-46fb2325-827e-49bb-90fd-876928d505e1.png)
+![Square Panel](https://user-images.githubusercontent.com/25581533/185038489-81a6dcb7-6ff8-4c11-b2bb-a54ffa4c3a0a.png)
+
 **Apply**
 
 - `userChrome.rounding.square_panel` to `true`
@@ -264,6 +267,9 @@ Add Follow code
 
 **Before - After**
 
+![Original Popup](https://user-images.githubusercontent.com/25581533/185044188-28e829e8-a740-4fa0-855b-ec2d20796d7f.png)
+![Square Popup](https://user-images.githubusercontent.com/25581533/185044184-c5db1fe3-c031-47cf-a577-30a4aabc18d5.png)
+
 **Apply**
 
 - `userChrome.rounding.square_menupopup` to `true`
@@ -272,6 +278,9 @@ Add Follow code
 ### Square Field & Checkbox
 
 **Before - After**
+
+![Original Field & Checkbox](https://user-images.githubusercontent.com/25581533/185038662-ced5a2ce-f36b-4310-bafc-88dfed95916d.png)
+![Square Field & Checkbox](https://user-images.githubusercontent.com/25581533/185037919-9df1a3c0-36ee-4305-9253-68a4ff2da434.png)
 
 **Apply**
 
