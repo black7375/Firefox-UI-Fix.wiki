@@ -238,6 +238,46 @@ Add Follow code
 
 - `userChrome.decoration.disable_sidebar_animate` to `true`
 
+## Rounding
+
+### Square Button
+
+**Before - After**
+
+![Original Button](https://user-images.githubusercontent.com/25581533/185034241-dcc763c7-f387-43a1-907d-ffdc6d8ee7ea.png)
+![Square Button](https://user-images.githubusercontent.com/25581533/185034003-7381f03c-f024-4780-a5c3-af05b62a5b66.png)
+
+**Apply**
+
+- `userChrome.rounding.square_button` to `true`
+
+### Square Panel & Item
+
+**Before - After**
+
+**Apply**
+
+- `userChrome.rounding.square_panel` to `true`
+- `userChrome.rounding.square_panelitem` to `true`
+
+### Square Popup & Item
+
+**Before - After**
+
+**Apply**
+
+- `userChrome.rounding.square_menupopup` to `true`
+- `userChrome.rounding.square_menuitem` to `true`
+
+### Square Field & Checkbox
+
+**Before - After**
+
+**Apply**
+
+- `userChrome.rounding.square_field` to `true`
+- `userChrome.rounding.square_checklabel` to `true`
+
 ## Tab Bar
 ### Audio Label Show
 **Before - After**
