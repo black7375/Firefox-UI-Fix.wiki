@@ -384,6 +384,16 @@ Change to
 
 </details>
 
+### Panel Header
+**Before - After**
+
+![Panel Header](https://user-images.githubusercontent.com/25581533/185270384-ca058fb9-7c10-4e08-bd31-e76cd42cbb6f.png)
+![Compact Panel Header](https://user-images.githubusercontent.com/25581533/185270479-39c4616f-8f70-493e-a00a-c67b577be752.png)
+
+**Apply**
+
+- `userChrome.padding.panel_header` to `true`
+
 ### URL View expanding
 **Before - After**
 
@@ -695,28 +705,46 @@ Use this code:
 </details>
 
 ## Panel
-### Remove Panel Strip
+### Panel Separator
 
 Refer: [#148](https://github.com/black7375/Firefox-UI-Fix/issues/148), [#33](https://github.com/black7375/Firefox-UI-Fix/issues/33)
 
 **Before - After**
 
-![Panel Strip](https://user-images.githubusercontent.com/15121782/129254488-32e4564b-0d8b-474f-a176-9fabb2bfad38.png)
-![Panel Strip Removed](https://user-images.githubusercontent.com/15121782/129254708-309a829a-42ec-4539-80cf-5b112c98fde2.png)
+![Panel Strip](https://user-images.githubusercontent.com/25581533/185268324-6c7d2018-130d-49f5-ba09-121f6d6ba34a.png)
+![Panel Strip Removed](https://user-images.githubusercontent.com/25581533/185268455-dc163caf-1dff-4509-a7b7-7c727284bdc3.png)
+![Full width Panel Strip](https://user-images.githubusercontent.com/25581533/185269209-e3196729-c030-4bc9-86bd-4f94b2d746b1.png)
+
+- Before
+- After (Remove strip)
+- After (Full width separator)
 
 **Apply**
 
 - `userChrome.panel.remove_strip` to `true`
+- `userChrome.panel.full_width_separator` to `true`
 
 <details><summary><b>Legacy</b></summary>
 
 ```css
+/* Remove panel strip */
 #appMenu-fxa-separator {
   display: none;
 }
 ```
 
 </details>
+
+### Full width padding
+
+**Before - After**
+
+![image](https://user-images.githubusercontent.com/25581533/185269933-5b19d1b4-99fc-4310-96e5-644073533436.png)
+![image](https://user-images.githubusercontent.com/25581533/185269357-4d33083d-b34d-41ca-859d-ba8610f80037.png)
+
+**Apply**
+
+- `userChrome.panel.full_width_padding` to `true`
 
 ## Full Screen
 ### Defaults
@@ -835,6 +863,8 @@ Replace Target: https://github.com/black7375/Firefox-UI-Fix/blob/5858485e367106c
 - `userContent.player.animate`
 
 ### Two Line
+![image](https://user-images.githubusercontent.com/25581533/185268324-6c7d2018-130d-49f5-ba09-121f6d6ba34a.png)
+![image](https://user-images.githubusercontent.com/25581533/185268455-dc163caf-1dff-4509-a7b7-7c727284bdc3.png)
 
 **Before - After**
 
