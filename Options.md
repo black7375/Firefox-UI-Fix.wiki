@@ -622,12 +622,14 @@ Refer: [#280](https://github.com/black7375/Firefox-UI-Fix/pull/280)
 ### Closed Button at Pinned Tab
 **Before - After**
 
-![Close Button Removed](https://user-images.githubusercontent.com/77958663/119453060-9d1be980-bd69-11eb-8217-4279b260ad5e.png)
-![Close Button](https://user-images.githubusercontent.com/25581533/120107795-e4332180-c151-11eb-88df-80bfaba365b6.png)
+![None close button](https://user-images.githubusercontent.com/25581533/185266090-726cb3f8-4744-4d7d-b014-e9818ec2e61d.png)
+![Close button](https://user-images.githubusercontent.com/25581533/185266922-e794762b-4b9f-4f27-9e97-95bb77f5c3e6.png)
 
 **Apply**
 
-- `userChrome.tab.close_button_at_pinned` to `true`
+- `userChrome.tab.close_button_at_pinned` to `true`: Show closebutton when hover to selected pinned tab
+- `userChrome.tab.close_button_at_pinned.alway` to `true`: Show closebutton when selected pinned tab
+- `userChrome.tab.close_button_at_pinned.background` to `true`: Show closebutton when hover to pinned tab
 
 <details><summary><b>Legacy</b></summary>
 
