@@ -853,6 +853,35 @@ Replace Target: https://github.com/black7375/Firefox-UI-Fix/blob/5858485e367106c
 
 </details>
 
+### Full icon menu
+
+The goal is to fill all the menus with icons, but we still missed some things.  
+We wait for your contribution.
+
+Refer: [issue #412](https://github.com/black7375/Firefox-UI-Fix/issues/412)
+
+**Before - After**
+
+![Menu](https://user-images.githubusercontent.com/25581533/185272646-1f55011f-5e06-47b8-bb4c-945a89f7ee2a.png)
+![Full icon Menu](https://user-images.githubusercontent.com/25581533/185272889-ec6ae1f2-55e3-4754-9278-876cb2807fb6.png)
+
+**Apply**
+
+- `userChrome.icon.menu.full` to `true`
+
+### Global menu at Mac
+
+Due to some bugs, it is not enabled by default.
+
+**Before - After**
+
+![No global icons](https://user-images.githubusercontent.com/25581533/185273872-ff24e5e8-a41d-467e-92d1-49f9f2981ff2.png)
+![Global icon](https://user-images.githubusercontent.com/25581533/185273869-9d2db41e-10b3-4dfb-b537-c1e3c0f97508.png)
+
+**Apply**
+
+- `userChrome.icon.global_menu.mac` to `true`
+
 ## Media Player
 ### Defaults
 - `userContent.player.ui`
