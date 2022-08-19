@@ -42,6 +42,7 @@ Please refer to the following settings:
 - [WaveFox](https://github.com/QNetITQ/WaveFox)
 - [quietfoxReborn](https://github.com/TheGITofTeo997/quietfoxReborn)
 - [duskFox](https://github.com/aminomancer/uc.css.js)
+- [Classic Theme](https://github.com/Aris-t2/CustomCSSforFx)
 - [MaterialFox](https://github.com/muckSponge/MaterialFox)
 - [Firefox GNOME theme](https://github.com/rafaelmardojai/firefox-gnome-theme)
 - [Firefox UWP Style](https://github.com/Guerra24/Firefox-UWP-Style)
