@@ -7,9 +7,11 @@ Welcome to the Firefox-UI-Fix wiki!
 [Wiki:Screenshots](https://github.com/black7375/Firefox-UI-Fix/wiki/Screenshots)
 
 ## Options
-- [Wiki:Options](https://github.com/black7375/Firefox-UI-Fix/wiki/Options)
-- [Wiki:Compatibility Issues Solution](https://github.com/black7375/Firefox-UI-Fix/wiki/Compatibility-Issues-Solution)
-- [Wiki:Tips](https://github.com/black7375/Firefox-UI-Fix/wiki/Tips)
+- [Wiki:Tutorial](https://github.com/black7375/Firefox-UI-Fix/wiki/Tutorial): Getting started with Lepton custom
+- [Wiki:Compatibility Issues Solution](https://github.com/black7375/Firefox-UI-Fix/wiki/Compatibility-Issues-Solution): Compatibility issues and options
+- [Wiki:Options](https://github.com/black7375/Firefox-UI-Fix/wiki/Options): Lepton options reference
+- [Wiki:Tips](https://github.com/black7375/Firefox-UI-Fix/wiki/Tips): Other useful content and frequently used option combination
+- [Wiki:Show Off Your Config](https://github.com/black7375/Firefox-UI-Fix/wiki/Show-Off-Your-Config): Lepton custom settings shared by users
 
 ## Articles
 
