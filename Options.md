@@ -196,6 +196,17 @@ Change the accent color of the built-in dark theme to blue.
 
 - `userChrome.theme.proton_color.dark_blue_accent` to `true`
 
+### Monospace
+
+**Before - After**
+
+![Sans Serif UI](https://user-images.githubusercontent.com/25581533/185742805-0b924185-2407-4780-82d6-56b8ef0325c3.png)
+![Monospace UI](https://user-images.githubusercontent.com/25581533/185742968-0f1e721d-610b-431d-9bcf-21352e419a6a.png)
+
+**Apply**
+
+- `userChrome.theme.monospace` to `true`
+
 ## Decoration
 ### Defaults
 - `userChrome.decoration.cursor`
@@ -235,6 +246,262 @@ Add Follow code
 **Apply**
 
 - `userChrome.decoration.disable_sidebar_animate` to `true`
+
+## Auto Hide
+
+### Tab
+
+**After**
+
+![Autohide Tab](https://user-images.githubusercontent.com/25581533/185842507-49065bf2-0958-4c7a-9020-1b5545b14aa9.gif)
+![Autohide Tab with opacity](https://user-images.githubusercontent.com/25581533/185842514-000aa12b-ed6a-4bac-ad57-4f0a896f72bd.gif)
+![Autohide Tab with blur](https://user-images.githubusercontent.com/25581533/185842547-ef9a7ba7-096b-4e46-a74b-424693ddfdde.gif)
+
+- After
+- After (Opacity)
+- After (Blur)
+
+**Apply**
+
+- `userChrome.autohide.tab` to `true`
+- `userChrome.autohide.tab.opacity` to `true` (Opacity)
+- `userChrome.autohide.tab.blur` to `true` (Blur)
+
+### Tab Bar
+
+**After**
+
+![Autohide Tab Bar](https://user-images.githubusercontent.com/25581533/185805032-2daf2655-5236-43e2-8620-7fe52478b480.gif)
+
+**Apply**
+
+- `userChrome.autohide.tabbar` to `true`
+
+### Nav Bar
+
+**After**
+
+![Autohide Nav Bar](https://user-images.githubusercontent.com/25581533/185805334-4ebeb6db-f4d4-4d1d-adb4-f8fa4175dc22.gif)
+
+**Apply**
+
+- `userChrome.autohide.navbar` to `true`
+
+### Boomark Bar
+
+**After**
+
+![Autohide Bookmark Bar](https://user-images.githubusercontent.com/25581533/185805645-2b4997a4-1eb4-49ba-b60f-963219bc875b.gif)
+
+**Apply**
+
+- `userChrome.autohide.bookmarkbar` to `true`
+
+### Side Bar
+
+**After**
+
+![Autohide Sidebar](https://user-images.githubusercontent.com/25581533/185817045-13dd0db5-d9c8-4fa4-81f3-ca80009c0a9c.gif)
+
+**Apply**
+
+- `userChrome.autohide.sidebar` to `true`
+
+### Fill URL Bar
+
+**After**
+
+![Fill URL Bar](https://user-images.githubusercontent.com/25581533/185804450-921e0b03-b8f8-4410-ac56-2f4b438184ff.gif)
+![Fill URL Bar with one liner](https://user-images.githubusercontent.com/25581533/185804647-bfdb5e98-c572-453e-99da-6dc40559ee60.gif)
+
+- After
+- After with [One Liner](#one-liner)
+
+**Apply**
+
+- `userChrome.autohide.fill_urlbar` to `true`
+
+### Buttons
+
+**After**
+
+![Back Button](https://user-images.githubusercontent.com/25581533/185801569-02582a13-7753-4fe3-bc5a-e2418e61a14d.gif)
+![Forward Button](https://user-images.githubusercontent.com/25581533/185801570-3f326a1b-78ac-4ea1-bd37-a279b4c3137e.gif)
+![Page Action](https://user-images.githubusercontent.com/25581533/185802825-58b6e583-185a-4cdd-9afe-73a40fd14a53.gif)
+
+- Back Button
+- Forward Button
+- Page Action
+
+**Apply**
+
+- `userChrome.autohide.back_button` to `true`
+- `userChrome.autohide.forward_button` to `true`
+- `userChrome.autohide.page_action` to `true`
+
+### Toolbar Overlap Mode
+
+**After**
+
+![Overlap Tab Bar](https://user-images.githubusercontent.com/25581533/185807583-3d3d9c17-5ed7-474a-965f-ebb4a3ef49d2.gif)
+![Overlap Nav Bar](https://user-images.githubusercontent.com/25581533/185807591-2a8fc4cf-385d-4973-9f33-a87b6a80fe93.gif)
+![Overlap Bookmark Bar](https://user-images.githubusercontent.com/25581533/185807595-ff898b51-c372-4bcf-9dcd-7d97760b1d51.gif)
+
+**Apply**
+
+- `userChrome.autohide.toolbar_overlap` to `true`
+
+## Hidden
+
+### Tab Icon
+
+**Before - After**
+
+![Tabbar with icons](https://user-images.githubusercontent.com/25581533/185857379-e4b48f1b-f132-4d70-be87-5e86307fb719.png)
+![Tabbar without icons](https://user-images.githubusercontent.com/25581533/185858759-a9e801cc-8596-43fd-8765-6b5f0b3fd5aa.png)
+![Tabbar without icons always](https://user-images.githubusercontent.com/25581533/185859031-11636abe-c96d-48c1-9297-49b884de04bf.png)
+
+- Before
+- After
+- After (Always)
+
+**Apply**
+
+- `userChrome.hidden.tab_icon` to `true`
+- `userChrome.hidden.tab_icon.always` to `true` (Always)
+
+### Tab Bar
+
+**Before - After**
+
+![Tab bar exist](https://user-images.githubusercontent.com/25581533/185757758-0480e816-a5fe-43d0-836b-93c890d25b7d.png)
+![Tab bar hidden](https://user-images.githubusercontent.com/25581533/185762054-1efbb7b2-98fd-4f31-84c5-f765d3df3d63.png)
+
+**Apply**
+
+- `userChrome.hidden.tabbar` to `true`
+
+### Nav Bar
+
+**Before - After**
+
+![Nav bar exist](https://user-images.githubusercontent.com/25581533/185757758-0480e816-a5fe-43d0-836b-93c890d25b7d.png)
+![Nav bar hidden](https://user-images.githubusercontent.com/25581533/185554350-29e4f212-39aa-4d88-a6dd-03c49aa7fe7b.png)
+
+**Apply**
+
+- `userChrome.hidden.navbar` to `true`
+
+### Sidebar Header
+
+**Before - After**
+
+![Sidebar with header](https://user-images.githubusercontent.com/25581533/185762403-121f8ae8-f949-4a0a-ada7-415abe86a5a8.png)
+![Sidebar without header](https://user-images.githubusercontent.com/25581533/185762466-76d5ef06-5675-40d3-a6e8-a1c702b42e97.png)
+
+**Apply**
+
+- `userChrome.hidden.sidebar_header` to `true`
+- `userChrome.hidden.sidebar_header.vertical_tab_only` to `true`: Hide sidebar header only vertical tab addons
+
+### URL Bar Iconbox
+
+**Before - After**
+
+![URL Bar](https://user-images.githubusercontent.com/25581533/185289002-16276b03-8861-4c56-a8ba-7352ecf7dfb2.png)
+![Hidden URL Bar Iconbox](https://user-images.githubusercontent.com/25581533/185290407-66ecf44a-b18a-4869-977c-ad518b6d7606.png)
+
+**Apply**
+
+- `userChrome.hidden.urlbar_iconbox` to `true`
+
+### Bookmark Bar
+
+**Before - After**
+
+![Centered Bookmarkbar](https://user-images.githubusercontent.com/25581533/185309662-20148478-4e8c-4d4a-bfb0-792178bef6db.png)
+![Icon hidden bookmarkbar](https://user-images.githubusercontent.com/25581533/185317071-5283cad8-e7df-4dec-aa5f-1ac9f0520588.png)
+![Label hidden bookmarkbar](https://user-images.githubusercontent.com/25581533/185316689-4f7e2bdf-2f60-466c-9753-c2d92ee242a2.png)
+
+- Before with `userChrome.centered.bookmarkbar`
+- After (Icon)
+- After (Label)
+
+**Apply**
+
+- `userChrome.hidden.bookmarkbar_icon` to `true` (Icon)
+- `userChrome.hidden.bookmarkbar_label` to `true` (Label)
+
+### Disabled Menu
+
+**Before - After**
+
+![Disabled menuitem](https://user-images.githubusercontent.com/25581533/185742160-202a0c0d-902b-4419-8209-f971bc97bd0b.png)
+![Hidden disabled menuitem](https://user-images.githubusercontent.com/25581533/185742384-2c7fb951-81e9-4404-8c9c-5d2df242e396.png)
+
+**Apply**
+
+- `userChrome.hidden.disabled_menu` to `true`
+
+## Centered
+
+### Tab
+
+Refer: [issue #71](https://github.com/black7375/Firefox-UI-Fix/issues/71)
+
+**Before - After**
+
+![None Aligned Tab](https://user-images.githubusercontent.com/25581533/185286383-f6b5fc57-660f-47ee-83a5-fb9f88f6cd00.png)
+![Centered Tab](https://user-images.githubusercontent.com/25581533/185286574-c807e294-87af-4bce-8630-9b4695013aa4.png)
+![Centered Tab Label](https://user-images.githubusercontent.com/25581533/185286720-b6fe3878-8223-425e-9ee7-19e8042a3a12.png)
+
+- Before
+- After
+- After (Lable)
+
+**Apply**
+
+- `userChrome.centered.tab` to `true`
+- `userChrome.centered.tab.label` to `true` (Lable)
+
+<details><summary><b>Legacy</b></summary>
+
+Use this code:
+```css
+/* Based on https://github.com/MrOtherGuy/firefox-csshacks/blob/master/chrome/centered_tab_label.css */
+.tab-label-container{ display: grid; justify-content: safe center; align-items: safe center; }
+.tab-label,.tab-secondary-label{ overflow: hidden; }
+
+.tabbrowser-tab[selected]:not(:hover) .tab-label-container:not([textoverflow]),
+.tabbrowser-tab:not(:hover,[pinned]) .tab-label-container:not([textoverflow]) { margin-inline-end: 5px; }
+
+#tabbrowser-tabs[closebuttons="activetab"] .tabbrowser-tab:not(:hover,[pinned]) .tab-label-container:not([textoverflow]) { margin-inline-end: 1px; }
+#tabbrowser-tabs[closebuttons="activetab"] .tabbrowser-tab:not([selected]):not(:hover, [pinned]) .tab-label-container:not([textoverflow]) { margin-inline-end: 19px; }
+```
+
+</details>
+
+### URL Bar
+
+**Before - After**
+
+![None Aligned URL Bar](https://user-images.githubusercontent.com/25581533/185289002-16276b03-8861-4c56-a8ba-7352ecf7dfb2.png)
+![Centered URL Bar](https://user-images.githubusercontent.com/25581533/185290625-d865ad96-5bb1-4c8b-8da3-c5caef3c7f7c.png)
+
+**Apply**
+
+- `userChrome.centered.urlbar` to `true`
+
+### Bookmark Bar
+
+**Before - After**
+
+![None Aligned Bookmarkbar](https://user-images.githubusercontent.com/25581533/185307713-2682a690-7c85-4dff-b67d-6dc6b7ac197d.png)
+![Centered Bookmarkbar](https://user-images.githubusercontent.com/25581533/185309662-20148478-4e8c-4d4a-bfb0-792178bef6db.png)
+
+**Apply**
+
+- `userChrome.centered.bookmarkbar` to `true`
 
 ## Rounding
 
@@ -384,6 +651,17 @@ Change to
 
 </details>
 
+### Reduce Bookmark menu padding
+
+**Before - After**
+
+![Large bookmark menu](https://user-images.githubusercontent.com/25581533/185756924-53fb57ba-be49-406b-9181-ee4c09f8a97c.png)
+![Compact bookmark menu](https://user-images.githubusercontent.com/25581533/185756901-d332b94a-6bad-40af-8743-e67063cea8d5.png)
+
+**Apply**
+
+- `userChrome.padding.bookmark_menu.compact` to `true`
+
 ### Panel Header
 **Before - After**
 
@@ -430,32 +708,40 @@ Change to
 - `userChrome.urlView.always_show_page_actions` to `true`
 
 ## Tab Bar
-### Defaults
-- `userChrome.tab.multi_selected`
-- `userChrome.tab.unloaded`
-- `userChrome.tab.letters_cleary`
-- `userChrome.tab.close_button_at_hover`
-- `userChrome.tab.sound_hide_label`
-- `userChrome.tab.sound_with_favicons`
-- `userChrome.tab.pip`
-- `userChrome.tab.container`
-- `userChrome.tab.crashed`
+
+### As Titlebar
+
+**Before - After**
+
+![Original Tabbar](https://user-images.githubusercontent.com/25581533/185755498-40c29596-3a05-4c70-a680-689ac661328d.png)
+![Tabbar as titlebar](https://user-images.githubusercontent.com/25581533/185755449-5df26d00-3187-45fe-bef3-711c8f08e12e.png)
+
+**Apply**
+
+- `userChrome.tabbar.as_titlebar` to `true`
 
 ### Tabs on bottom
 
 **Before-After**
 
-![Original Tab Position](https://user-images.githubusercontent.com/25581533/133336866-ce458592-f29b-4774-834f-f7064394e0fa.png)
-![Tabs-on-bottom](https://user-images.githubusercontent.com/25581533/133336503-d4e02554-0b48-4a04-a055-2c8b2abfc47e.png)
-![Tabs-on-bottom like IE](https://user-images.githubusercontent.com/25581533/133336720-ee26817d-d3de-4690-b82a-6c9c5ab06e17.png)
+![Original Tab Position](https://user-images.githubusercontent.com/25581533/185757758-0480e816-a5fe-43d0-836b-93c890d25b7d.png)
+![Tabs-on-bottom](https://user-images.githubusercontent.com/25581533/185758614-63dc7e64-f340-48d0-8cc0-5571089e8e5e.png)
+![Tabs-on-bottom above bookmarkbar](https://user-images.githubusercontent.com/25581533/185758723-59efa8ec-efb3-418a-a0cc-80a69cb4558b.png)
+![Tabs-on-bottom menubar on top](https://user-images.githubusercontent.com/25581533/185759161-afdc0bb3-d5b3-4a37-9ce5-77d830adde16.png)
+![simplescreenrecorder-2022-08-22_14 42 34](https://user-images.githubusercontent.com/25581533/185848065-31dcf4b8-92c2-4146-9383-aa60c1c68d3e.gif)
+
 - Before
 - After
 - After (Above bookmark)
+- After (Menubar on top)
+- After (Hidden single tabmode)
 
 **Apply**
 
-- `userChrome.tab.on_bottom` to `true`
-- `userChrome.tab.on_bottom.above_bookmark` to `true` (Above bookmark)
+- `userChrome.tabbar.on_bottom` to `true`
+- `userChrome.tabbar.on_bottom.above_bookmark` to `true` (Above bookmark)
+- `userChrome.tabbar.on_bottom.menubar_on_top` to `true` (Menubar on top)
+- `userChrome.tabbar.on_bottom.hidden_single_tab` to `true` (Hidden single tab mode)
 
 <details><summary><b>Legacy</b></summary>
 
@@ -544,8 +830,40 @@ And also use this code:
 
 </details>
 
-![tabs on bottom with menubar on top](https://user-images.githubusercontent.com/25581533/160282980-60123932-577c-4fd0-b31a-cacc90e908aa.png)
-- `userChrome.tab.on_bottom.menubar_on_top` to true
+### One Liner
+
+**Before - After**
+
+![Original Tab Bar](https://user-images.githubusercontent.com/25581533/185757758-0480e816-a5fe-43d0-836b-93c890d25b7d.png)
+![One Liner](https://user-images.githubusercontent.com/25581533/185552772-b23f0085-5b45-4320-9e46-e019f536bbc5.png)
+![One Liner combined navbar](https://user-images.githubusercontent.com/25581533/185552664-9f61d93b-bbdd-4ce2-aa55-b103bfa20c29.png)
+![One Liner tabbar first](https://user-images.githubusercontent.com/25581533/185552507-16eacaf1-8be1-4b45-b20f-5a91dc017006.png)
+![One Liner responsive](https://user-images.githubusercontent.com/25581533/185845204-45743323-252f-4f24-8450-39f520a77bc9.gif)
+
+- Before
+- After
+- After (Combined Nav Bar)
+- After (Tab Bar First)
+- After (Responsive Mode)
+
+**Apply**
+
+- `userChrome.tabbar.one_liner` to `true`
+- `userChrome.tabbar.one_liner.combine_navbar` to `true`
+- `userChrome.tabbar.one_liner.tabbar_first` to `true`
+- `userChrome.tabbar.one_liner.responsive` to `true`: One Liner mode works only when the screen size is above `1100px`
+
+## Tab
+### Defaults
+- `userChrome.tab.multi_selected`
+- `userChrome.tab.unloaded`
+- `userChrome.tab.letters_cleary`
+- `userChrome.tab.close_button_at_hover`
+- `userChrome.tab.sound_hide_label`
+- `userChrome.tab.sound_with_favicons`
+- `userChrome.tab.pip`
+- `userChrome.tab.container`
+- `userChrome.tab.crashed`
 
 ### Always Show Tab Icon
 
@@ -655,7 +973,7 @@ or Refer this
 ### Audio Label Show
 **Before - After**
 
-![No Audio Label](https://user-images.githubusercontent.com/25581533/120107145-5eae7200-c14f-11eb-919b-dae24922e084.png)
+![No Audio Label](https://user-images.githubusercontent.com/25581533/185740768-fd4a9c21-dc82-4f41-8d87-6447c95d309c.png)
 ![Show Audio Label](https://user-images.githubusercontent.com/25581533/120107276-f8761f00-c14f-11eb-9655-2f7cef887b95.png)
 
 **Apply**
@@ -670,36 +988,6 @@ Replace https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01dcce
 .tab-secondary-label:is([soundplaying], [muted], [activemedia-blocked], [pictureinpicture]){
   display: -moz-box !important;
 }
-```
-
-</details>
-
-### Center Tab Label
-
-Refer: [issue #71](https://github.com/black7375/Firefox-UI-Fix/issues/71)
-
-**Before - After**
-
-![original label](https://user-images.githubusercontent.com/25581533/124237128-b94c3c80-db06-11eb-8dee-3f15210c4d2e.png)
-![centered label](https://user-images.githubusercontent.com/25581533/124236130-a127ed80-db05-11eb-9f8a-9233c34a0d21.png)
-
-**Apply**
-
-- `userChrome.tab.centered_label` to `true`
-
-<details><summary><b>Legacy</b></summary>
-
-Use this code:
-```css
-/* Based on https://github.com/MrOtherGuy/firefox-csshacks/blob/master/chrome/centered_tab_label.css */
-.tab-label-container{ display: grid; justify-content: safe center; align-items: safe center; }
-.tab-label,.tab-secondary-label{ overflow: hidden; }
-
-.tabbrowser-tab[selected]:not(:hover) .tab-label-container:not([textoverflow]),
-.tabbrowser-tab:not(:hover,[pinned]) .tab-label-container:not([textoverflow]) { margin-inline-end: 5px; }
-
-#tabbrowser-tabs[closebuttons="activetab"] .tabbrowser-tab:not(:hover,[pinned]) .tab-label-container:not([textoverflow]) { margin-inline-end: 1px; }
-#tabbrowser-tabs[closebuttons="activetab"] .tabbrowser-tab:not([selected]):not(:hover, [pinned]) .tab-label-container:not([textoverflow]) { margin-inline-end: 19px; }
 ```
 
 </details>
@@ -721,8 +1009,8 @@ Refer: [#148](https://github.com/black7375/Firefox-UI-Fix/issues/148), [#33](htt
 
 **Apply**
 
-- `userChrome.panel.remove_strip` to `true`
-- `userChrome.panel.full_width_separator` to `true`
+- Remove strip: `userChrome.panel.remove_strip` to `true`
+- Full width separator: `userChrome.panel.full_width_separator` to `true`
 
 <details><summary><b>Legacy</b></summary>
 
@@ -746,6 +1034,17 @@ Refer: [#148](https://github.com/black7375/Firefox-UI-Fix/issues/148), [#33](htt
 
 - `userChrome.panel.full_width_padding` to `true`
 
+## Side Bar
+
+**Before - After**
+
+![Static Sidebar](https://user-images.githubusercontent.com/25581533/185745340-6c108d57-2745-436a-bcef-a0cb2d8dd88c.png)
+![Overlap Sidebar](https://user-images.githubusercontent.com/25581533/185745415-849d4c6f-4627-483e-9453-c5d1f9c89ae9.png)
+
+**Apply**
+
+- `userChrome.sidebar.overlap` to `true`
+
 ## Full Screen
 ### Defaults
 - `userChrome.fullscreen.overlap`
@@ -759,28 +1058,6 @@ Refer: [#148](https://github.com/black7375/Firefox-UI-Fix/issues/148), [#33](htt
 - `userChrome.icon.context_menu`
 - `userChrome.icon.global_menu`
 - `userChrome.icon.global_menubar`
-
-### Remove Menubar Icon
-
-**Before - After**
-
-![image](https://user-images.githubusercontent.com/25581533/131792064-f768dca3-0a75-472c-8803-9412fcd70466.png)
-![image](https://user-images.githubusercontent.com/25581533/131792151-35d9298c-161b-4b55-97a0-ad31abf82ad2.png)
-
-
-**Apply**
-
-- `userChrome.padding.global_menubar` to `false`
-- `userChrome.icon.global_menubar` to `false`
-
-<details><summary><b>Legacy</b></summary>
-
-Remove this code
-- https://github.com/black7375/Firefox-UI-Fix/blob/7acbf850ec212602c5845b640a2fb887e8d93bc9/userChrome.css#L2590
-- https://github.com/black7375/Firefox-UI-Fix/blob/7acbf850ec212602c5845b640a2fb887e8d93bc9/userChrome.css#L2634-L2647
-- https://github.com/black7375/Firefox-UI-Fix/blob/7acbf850ec212602c5845b640a2fb887e8d93bc9/userChrome.css#L3515-L3537
-
-</details>
 
 ### Account Panel Layout
 **Original**
@@ -892,8 +1169,6 @@ Due to some bugs, it is not enabled by default.
 - `userContent.player.animate`
 
 ### Two Line
-![image](https://user-images.githubusercontent.com/25581533/185268324-6c7d2018-130d-49f5-ba09-121f6d6ba34a.png)
-![image](https://user-images.githubusercontent.com/25581533/185268455-dc163caf-1dff-4509-a7b7-7c727284bdc3.png)
 
 **Before - After**
 
@@ -923,13 +1198,28 @@ Due to some bugs, it is not enabled by default.
 
 ### Accent Page Colors
 
-**Before - Blue - System**
+**Before - After**
 
 ![Original Accent Page](https://user-images.githubusercontent.com/25581533/185068601-b57a81ae-d3f0-4e20-a0e9-9fb1abe22408.png)
 ![Blue Accent Page](https://user-images.githubusercontent.com/25581533/185067823-e747f414-9183-4efb-9d6e-e9b513028ffe.png)
 ![System Accent Page](https://user-images.githubusercontent.com/25581533/185068835-db879743-e8d7-4680-8fe5-2b7ec4c8ecc3.png)
 
+- Before
+- After (Blue)
+- After (System)
+
 **Apply**
 
-- Blue Accent: `userContent.page.proton_color.dark_blue_accent` to `true`
-- System Accent: `userContent.page.proton_color.system_accent` to `true`
+- `userContent.page.proton_color.dark_blue_accent` to `true` (Blue)
+- `userContent.page.proton_color.system_accent` to `true` (System)
+
+### Monospace
+
+**Before - After**
+
+![Sans Serif Page](https://user-images.githubusercontent.com/25581533/185743177-7dee8073-09e0-4de4-bab1-030d0ef6187a.png)
+![Monospace Page](https://user-images.githubusercontent.com/25581533/185743386-ce4a446c-08eb-4b29-a076-a497a25136a8.png)
+
+**Apply**
+
+- `userContent.page.monospace` to `true`
