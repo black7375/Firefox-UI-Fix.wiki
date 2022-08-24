@@ -1,7 +1,7 @@
 A document inspired by [Powerlevel9k/Show-Off-Your-Config](https://github.com/Powerlevel9k/powerlevel9k/wiki/Show-Off-Your-Config).
 
 If you have a special configuration show it here!   
-When I entered the editing mode, I prepared the template and `video`-> `gif` sample code.
+When you entered the editing mode, I prepared the template and `video`-> `gif` sample code using `ffmpeg`.
 
 ## Rules
 
