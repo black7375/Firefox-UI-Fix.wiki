@@ -509,6 +509,8 @@ Use this code:
 - `userChrome.centered.bookmarkbar` to `true`
 
 ## Rounding
+### Distribution
+- `userChrome.rounding.square_tab`: Photon
 
 ### Square Button
 
@@ -859,6 +861,21 @@ And also use this code:
 - `userChrome.tabbar.one_liner.responsive` to `true`: One Liner mode works only when the screen size is above `1100px`
 
 ## Tab
+### Distribution
+- `userChrome.tab.connect_to_window`: Original, Photon
+- `userChrome.tab.color_like_toolbar`: Original, Photon
+- `userChrome.tab.lepton_like_padding`: Original
+- `userChrome.tab.photon_like_padding`: Photon
+- `userChrome.tab.dynamic_separtor`: Original, Proton
+- `userChrome.tab.static_separator`: Photon
+- `userChrome.tab.static_separator.selected_accent`: Photon's option
+- `userChrome.tab.newtab_button_like_tab`: Original
+- `userChrome.tab.newtab_button_smaller`: Photon
+- `userChrome.tab.newtab_button_proton`: Proton
+- `userChrome.tab.box_shadow`: Original
+- `userChrome.tab.bottom_rounded_corner`: Original
+- `userChrome.tab.photon_like_contextline`: Photon
+
 ### Defaults
 - `userChrome.tab.multi_selected`
 - `userChrome.tab.unloaded`
@@ -1056,6 +1073,11 @@ Refer: [#148](https://github.com/black7375/Firefox-UI-Fix/issues/148), [#33](htt
 - `userChrome.fullscreen.show_bookmarkbar`
 
 ## Icons
+### Distribution
+- `userChrome.icon.panel_full`: Original, Proton
+- `userChrome.icon.panel_photon`: Photon
+- `userChrome.icon.panel_sparse`: Just Option
+
 ### Defaults
 - `userChrome.icon.library`
 - `userChrome.icon.panel`
