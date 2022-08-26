@@ -341,6 +341,8 @@ Add Follow code
 
 ### Toolbar Overlap Mode
 
+The autohide of each toolbar must be activated to work.
+
 **After**
 
 ![Overlap Tab Bar](https://user-images.githubusercontent.com/25581533/185807583-3d3d9c17-5ed7-474a-965f-ebb4a3ef49d2.gif)
@@ -350,6 +352,9 @@ Add Follow code
 **Apply**
 
 - `userChrome.autohide.toolbar_overlap` to `true`
+  - Need `userChrome.autohide.tabbar` to `true` for Tab bar
+  - Need `userChrome.autohide.navbar` to `true` for Nav bar
+  - Need `userChrome.autohide.bookmarkbar` to `true` for Bookmark bar
 
 ## Hidden
 
