@@ -64,6 +64,7 @@ ffmpeg -i "<INPUT_FILE>" -y "<OUTPUT_FILE>" -v warning  -filter_complex "[0:v] f
 ![image](https://user-images.githubusercontent.com/25581533/186072125-e0eb64e9-d9f0-4843-8ca8-ec4033d1ed2f.gif)
 
 - **Addon:** [Tree Style Tab](https://addons.mozilla.org/en-US/firefox/addon/tree-style-tab/)
+  - Or [Tab Center Reborn](https://addons.mozilla.org/en-US/firefox/addon/tabcenter-reborn/), [Sidebar Tabs](https://addons.mozilla.org/en-US/firefox/addon/sidebartabs/)
 <details><summary><b>Configs</b></summary>
 
 - `userChrome.tabbar.as_titlebar` to `true`
