@@ -356,6 +356,8 @@ The autohide of each toolbar must be activated to work.
   - Need `userChrome.autohide.navbar` to `true` for Nav bar
   - Need `userChrome.autohide.bookmarkbar` to `true` for Bookmark bar
 
+In the case of bookmarkbar, it always appears without `layout.css.has-selector.enabled` to `true`(Only works Firefox `V103` or higher). [#457](https://github.com/black7375/Firefox-UI-Fix/issues/457#issuecomment-1228089824)
+
 ## Hidden
 
 ### Tab Icon
@@ -385,6 +387,8 @@ The autohide of each toolbar must be activated to work.
 **Apply**
 
 - `userChrome.hidden.tabbar` to `true`
+
+It always appears toolbar padding without `layout.css.has-selector.enabled` to `true`(Only works Firefox `V103` or higher). [#460](https://github.com/black7375/Firefox-UI-Fix/issues/460)
 
 ### Nav Bar
 
