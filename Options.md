@@ -424,7 +424,7 @@ It always appears toolbar padding without `layout.css.has-selector.enabled` to `
 
 - `userChrome.hidden.urlbar_iconbox` to `true`
 
-### Bookmark Bar
+### Bookmark Bar Elements
 
 **Before - After**
 
