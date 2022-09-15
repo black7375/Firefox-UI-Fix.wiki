@@ -1062,6 +1062,8 @@ Refer: [#148](https://github.com/black7375/Firefox-UI-Fix/issues/148), [#33](htt
 
 ## Side Bar
 
+### Overlap
+
 **Before - After**
 
 ![Static Sidebar](https://user-images.githubusercontent.com/25581533/185745340-6c108d57-2745-436a-bcef-a0cb2d8dd88c.png)
