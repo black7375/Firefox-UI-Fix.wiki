@@ -390,9 +390,17 @@ Replace to https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01d
 
 ## Photon like Panel
 
-![photon like panel](https://user-images.githubusercontent.com/25581533/119942659-9ff12700-bf81-11eb-832f-8de2601baf84.png)
+**Before - After**
 
-- `userChrome.icon.panel_sparse` to `true`
+![Original Panel](https://user-images.githubusercontent.com/25581533/185037535-46fb2325-827e-49bb-90fd-876928d505e1.png)
+![photon like panel](https://user-images.githubusercontent.com/25581533/190335487-c3507ec8-4449-4daf-b97b-c34faa08dbee.png)
+
+- `userChrome.icon.panel_photon` to `true` (at `user.js`)
+  - `userChrome.icon.panel_full` to `false` (at `user.js`)
+- `userChrome.rounding.square_panel` to `true`
+- `userChrome.rounding.square_panelitem` to `true`
+- `userChrome.panel.full_width_separator` to `true`
+- `userChrome.panel.full_width_padding` to `true`
 
 <details><summary><b>Legacy</b></summary>
 You can just use [https://github.com/black7375/Firefox-UI-Fix/tree/photon-like-panel](https://github.com/black7375/Firefox-UI-Fix/tree/fa7445ddb6b29edc125e0c7fae4ed55a64614d7c)
