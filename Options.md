@@ -1245,6 +1245,7 @@ Due to some bugs, it is not enabled by default.
 
 - `userContent.page.proton_color.dark_blue_accent` to `true` (Blue)
 - `userContent.page.proton_color.system_accent` to `true` (System)
+  - `widget.non-native-theme.use-theme-accent` to `true`
 
 ### Monospace
 
