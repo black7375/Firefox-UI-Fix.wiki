@@ -184,6 +184,7 @@ See:
 ![image](https://user-images.githubusercontent.com/25581533/163772017-c3a04f9e-4d76-4ac5-92f4-9f953be5f761.png)
 - `userContent.page.proton_color.system_accent`
   - Conflict with `userContent.page.proton_color.dark_blue_accent`
+  - `widget.non-native-theme.use-theme-accent` to `true`
 
 ## Restore Megabar
 **Before - After**
