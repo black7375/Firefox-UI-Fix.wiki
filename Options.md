@@ -580,7 +580,7 @@ Use this code:
 
 ### First tab space
 
-Refer: [issue #229](https://github.com/black7375/Firefox-UI-Fix/issues/229)
+Refer: [issue #229](https://github.com/black7375/Firefox-UI-Fix/issues/229), [#475](https://github.com/black7375/Firefox-UI-Fix/issues/475)
 
 **Before-After**
 
@@ -590,6 +590,7 @@ Refer: [issue #229](https://github.com/black7375/Firefox-UI-Fix/issues/229)
 **Apply**
 
 - `userChrome.padding.first_tab` to `true`
+  - `userChrome.padding.first_tab.always` to `true` (It works when there is a scroll mode, a pinned tab.)
 
 <details><summary><b>Legacy</b></summary>
 
