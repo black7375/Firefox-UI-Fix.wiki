@@ -169,7 +169,7 @@ Try to add <code>box-shadow</code>
 ![image](https://user-images.githubusercontent.com/25581533/163780233-bd7891e7-facd-40da-8392-c0d6611ef3a9.png)
 ![image](https://user-images.githubusercontent.com/25581533/163780045-af7d8713-f69b-41ba-803a-a0ab0f0796d9.png)
 
-- `userChrome.compatiblity.os.linux_non_native_titlebar_button` to `true`
+- `userChrome.compatibility.os.linux_non_native_titlebar_button` to `true` (There is breaking change in the typo missing [v6.2.1](https://github.com/black7375/Firefox-UI-Fix/releases/tag/v6.2.1))
 
 ## Tabs and toolbars to have different colors theme
 
