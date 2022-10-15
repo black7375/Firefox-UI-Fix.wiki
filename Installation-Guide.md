@@ -40,7 +40,7 @@ Find the `Profile Directory` entry and click the `Open Directory` button
 
 ## 2. Download Files & Unzip
 
-<details><summary><b>From Release</b></summary>
+<details><summary><b>From Release (Click)</b></summary>
 
 ### 2.1 Download
 
@@ -54,7 +54,7 @@ Find the `Profile Directory` entry and click the `Open Directory` button
 
 </details>
 
-<details><summary><b>From Latest Code</b></summary>
+<details><summary><b>From Latest Code (Click)</b></summary>
 
 ### 2.1 Download
 
@@ -76,7 +76,7 @@ Find the `Profile Directory` entry and click the `Open Directory` button
 ![lepton-install-unzip](https://user-images.githubusercontent.com/25581533/120433927-55015600-c36b-11eb-9ff0-9721acc1081d.png)
 </details>
 
-<details><summary><b>From Git</b></summary>
+<details><summary><b>From Git (Click)</b></summary>
 
 Clone at the profile directory
 
@@ -98,7 +98,7 @@ git clone https://github.com/black7375/Firefox-UI-Fix chrome -b proton-style
 
 ## 3. Copy Files
 
-<details><summary><b>From Release</b></summary>
+<details><summary><b>From Release (Click)</b></summary>
 
 Copy `chrome`, `user.js` to profile directory
 
@@ -108,7 +108,7 @@ Copy `chrome`, `user.js` to profile directory
 
 </details>
 
-<details><summary><b>From Latest Code</b></summary>
+<details><summary><b>From Latest Code (Click)</b></summary>
 
 ### 3.1 Copy `user.js` at profile directory
 
@@ -124,7 +124,7 @@ Copy `chrome`, `user.js` to profile directory
 ![lepton-copy-chrome](https://user-images.githubusercontent.com/25581533/120435262-0785e880-c36d-11eb-85bd-b68e9f5646dd.png)
 </details>
 
-<details><summary><b>From Git</b></summary>
+<details><summary><b>From Git (Click)</b></summary>
 
 Copy `user.js` to profile directory
 
