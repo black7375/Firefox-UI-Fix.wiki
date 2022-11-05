@@ -209,10 +209,54 @@ Change the accent color of the built-in dark theme to blue.
 
 ## Decoration
 ### Defaults
-- `userChrome.decoration.cursor`
-- `userChrome.decoration.field_border`
-- `userChrome.decoration.download_panel`
-- `userChrome.decoration.animate`
+<details><summary><code>userChrome.decoration.cursor</code></summary>
+
+Change the shape of the cursor to make it intuitive.
+
+**Before - After**
+
+![image](https://user-images.githubusercontent.com/25581533/200074638-c8d4aee9-8c3d-4e98-a9f0-8d14cb38855f.png)
+![image](https://user-images.githubusercontent.com/25581533/200074623-be3296a2-6758-48e2-ae05-b5c5466f8646.png)
+</details>
+<details><summary><code>userChrome.decoration.field_border</code></summary>
+
+Posting the cursor to the field show a border.
+
+**Before - After**
+
+![image](https://user-images.githubusercontent.com/25581533/200075729-dbc56bbd-cb2b-44bc-a657-157c83d700df.png)
+![image](https://user-images.githubusercontent.com/25581533/200075971-7658dbaa-7017-49ca-9d48-49a180b266db.png)
+</details>
+<details><summary><code>userChrome.decoration.download_panel</code></summary>
+
+Improve the download panel.
+
+**Before - After**
+
+![image](https://user-images.githubusercontent.com/25581533/200077701-a072ea9b-bf7b-4cdb-b984-e940a17c12a6.png)
+![image](https://user-images.githubusercontent.com/25581533/200077632-c7de6dee-e065-4558-a354-e28f1c2235b8.png)
+</details>
+<details><summary><code>userChrome.decoration.animate</code></summary>
+
+Implement a variety of fast, smooth animations.
+
+**After**
+
+Container Tab<br/>
+![image](https://user-images.githubusercontent.com/25581533/200085371-3f657c4e-35a9-49a3-868b-0884a39a4767.gif)
+
+Background Color<br/>
+![image](https://user-images.githubusercontent.com/25581533/200085379-306313dd-d84f-460e-b57b-1be6905e714e.gif)
+
+Arrow rocate<br/>
+![simplescreenrecorder-2022-11-05_07 05 10](https://user-images.githubusercontent.com/25581533/200085383-2e660ddb-0ee3-4c99-a973-a7ab5a54686c.gif)
+
+Sound & Pinned Tab<br/>
+![simplescreenrecorder-2022-11-05_07 11 42](https://user-images.githubusercontent.com/25581533/200085391-ae578b6c-6587-4f27-b1ca-e4619d9444f5.gif)
+
+Sidebar<br/>
+![simplescreenrecorder-2022-11-05_07 10 30](https://user-images.githubusercontent.com/25581533/200085404-c5f3d3b9-88e2-4077-8248-c5fe2072664b.gif)
+</details>
 
 ### Remove Panel Animation
 
@@ -514,7 +558,15 @@ Use this code:
 
 ## Rounding
 ### Distribution
-- `userChrome.rounding.square_tab`: Photon
+<details><summary><code>userChrome.rounding.square_tab</code>: Photon</summary>
+
+It looks like a square tab.
+
+**Before - After**
+
+![image](https://user-images.githubusercontent.com/25581533/200086641-f8139bd1-72b8-447f-a948-3aa787bf7381.png)
+![image](https://user-images.githubusercontent.com/25581533/200086614-f0afb606-6c80-4026-8a0b-08ff316449d5.png)
+</details>
 
 ### Square Button
 
