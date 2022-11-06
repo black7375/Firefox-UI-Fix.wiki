@@ -194,16 +194,16 @@ Modify `System theme — auto` theme to fit the system(your OS).
 **After**
 
 Win7<br/>
-![image](https://user-images.githubusercontent.com/25581533/200148123-1b01aa95-e25e-4a74-b1ea-349174f5a54d.png)
+![Windows7 System Theme](https://user-images.githubusercontent.com/25581533/200148123-1b01aa95-e25e-4a74-b1ea-349174f5a54d.png)
 
 Win8<br/>
-![image](https://user-images.githubusercontent.com/25581533/200148496-35d2ff1e-fcd7-4415-abc9-03a29129f5eb.png)
+![Windows8 System Theme](https://user-images.githubusercontent.com/25581533/200148496-35d2ff1e-fcd7-4415-abc9-03a29129f5eb.png)
 
 Win10<br/>
-![image](https://user-images.githubusercontent.com/25581533/200149252-94495810-2ddf-423e-ab61-f632c99488c5.png)
-![image](https://user-images.githubusercontent.com/25581533/200149343-07c5027b-fe52-461a-92db-879e9246218a.png)
-![image](https://user-images.githubusercontent.com/25581533/200149505-484e732b-a661-483a-8dce-c10fa5751c44.png)
-![image](https://user-images.githubusercontent.com/25581533/200149451-66f2c479-11f0-444e-a843-adf32d4a0789.png)
+![Windows10's Light System Theme](https://user-images.githubusercontent.com/25581533/200149252-94495810-2ddf-423e-ab61-f632c99488c5.png)
+![Windows10's Light System Theme with accent titlebar borer](https://user-images.githubusercontent.com/25581533/200149343-07c5027b-fe52-461a-92db-879e9246218a.png)
+![Windows10's Dark System Theme](https://user-images.githubusercontent.com/25581533/200149505-484e732b-a661-483a-8dce-c10fa5751c44.png)
+![Windows10's Dark System Theme with accent titlebar borer](https://user-images.githubusercontent.com/25581533/200149451-66f2c479-11f0-444e-a843-adf32d4a0789.png)
 
 - Light
 - Light with Title border
@@ -211,12 +211,12 @@ Win10<br/>
 - Dark with Title border
 
 Mac<br/>
-![image](https://user-images.githubusercontent.com/25581533/200136348-a04dd840-8538-498f-a4da-2599baa64a27.png)
-![image](https://user-images.githubusercontent.com/25581533/200136283-2c0ae5b1-991e-4b55-9e4e-0be37d0c920d.png)
+![Mac's Light System Theme](https://user-images.githubusercontent.com/25581533/200136348-a04dd840-8538-498f-a4da-2599baa64a27.png)
+![Mac's Dark System Theme](https://user-images.githubusercontent.com/25581533/200136283-2c0ae5b1-991e-4b55-9e4e-0be37d0c920d.png)
 
 Linux Before-After<br/>
-![image](https://user-images.githubusercontent.com/25581533/199344761-85cf6b04-cbd6-4205-9dcc-d9b0e8f262de.png)
-![image](https://user-images.githubusercontent.com/25581533/199344567-c3992176-46b8-4c9b-95b8-5f462ce2ecae.png)
+![Linux System Theme](https://user-images.githubusercontent.com/25581533/199344761-85cf6b04-cbd6-4205-9dcc-d9b0e8f262de.png)
+![Linux System Theme with AccenctColor](https://user-images.githubusercontent.com/25581533/199344567-c3992176-46b8-4c9b-95b8-5f462ce2ecae.png)
 </details>
 <details><summary><code>userChrome.theme.proton_color</code></summary>
 
@@ -231,16 +231,16 @@ Modify popup windows to suit the proton theme.
 **Before - After**
 
 Dialog<br>
-![image](https://user-images.githubusercontent.com/25581533/200057882-0f99e63f-3dfb-48ba-b334-028927887f30.png)
-![image](https://user-images.githubusercontent.com/25581533/200057749-939ad8e6-3b50-4f1a-877f-941400ee387e.png)
+![Pure dialog](https://user-images.githubusercontent.com/25581533/200057882-0f99e63f-3dfb-48ba-b334-028927887f30.png)
+![Proton dialog](https://user-images.githubusercontent.com/25581533/200057749-939ad8e6-3b50-4f1a-877f-941400ee387e.png)
 
 Page Info<br/>
-![image](https://user-images.githubusercontent.com/25581533/199345667-8a69e449-9f30-4a1c-afd3-50edcfae1223.png)
-![image](https://user-images.githubusercontent.com/25581533/199346030-9bb1968e-62f9-4912-84f6-77579828f405.png)
+![Pure page info](https://user-images.githubusercontent.com/25581533/199345667-8a69e449-9f30-4a1c-afd3-50edcfae1223.png)
+![Proton page info](https://user-images.githubusercontent.com/25581533/199346030-9bb1968e-62f9-4912-84f6-77579828f405.png)
 
 Library<br/>
-![image](https://user-images.githubusercontent.com/25581533/199346540-bcc17b3c-42ce-43b6-bc6c-a97f31577373.png)
-![image](https://user-images.githubusercontent.com/25581533/199346570-7f375935-113f-4200-8c63-bd9cdb472f87.png)
+![Pure library](https://user-images.githubusercontent.com/25581533/199346540-bcc17b3c-42ce-43b6-bc6c-a97f31577373.png)
+![Proton library](https://user-images.githubusercontent.com/25581533/199346570-7f375935-113f-4200-8c63-bd9cdb472f87.png)
 
 ..etc
 </details>
@@ -257,20 +257,20 @@ Context Menu<br/>
 ![Context Menu with Fully color](https://user-images.githubusercontent.com/25581533/200136539-75cdb908-d410-4ef7-8cc5-85849898b47b.png)
 
 Infobar<br/>
-![image](https://user-images.githubusercontent.com/25581533/200061764-345a1044-d9c7-4d43-9c78-91f70b62c4b2.png)
-![image](https://user-images.githubusercontent.com/25581533/200061731-cc6673da-e270-45e3-9de9-15b6cc33aaf6.png)
+![Infobar](https://user-images.githubusercontent.com/25581533/200061764-345a1044-d9c7-4d43-9c78-91f70b62c4b2.png)
+![Infobar with Fully color](https://user-images.githubusercontent.com/25581533/200061731-cc6673da-e270-45e3-9de9-15b6cc33aaf6.png)
 
 Sidebar<br/>
-![image](https://user-images.githubusercontent.com/25581533/200060668-491e4e60-e33e-4c7d-a1cd-ce0b1a2f5d7e.png)
-![image](https://user-images.githubusercontent.com/25581533/200060553-f277f5a5-7f19-4aa7-82b5-0d4bec6478df.png)
+![Sidebar](https://user-images.githubusercontent.com/25581533/200060668-491e4e60-e33e-4c7d-a1cd-ce0b1a2f5d7e.png)
+![Sidebar with Fully color](https://user-images.githubusercontent.com/25581533/200060553-f277f5a5-7f19-4aa7-82b5-0d4bec6478df.png)
 
 Bookmark Popup<br/>
-![image](https://user-images.githubusercontent.com/25581533/200060957-b72d9306-e260-49bf-a475-5da854c56c84.png)
-![image](https://user-images.githubusercontent.com/25581533/200060440-0b9eef88-b72e-44d0-b44f-cff7b18ec8d6.png)
+![Bookmark Popup](https://user-images.githubusercontent.com/25581533/200060957-b72d9306-e260-49bf-a475-5da854c56c84.png)
+![Bookmark Popup with Fully color](https://user-images.githubusercontent.com/25581533/200060440-0b9eef88-b72e-44d0-b44f-cff7b18ec8d6.png)
 
 Popup Auto Complete<br/>
-![image](https://user-images.githubusercontent.com/25581533/200063187-38d3a297-d09c-4284-afd3-fac9f30ff37a.png)
-![image](https://user-images.githubusercontent.com/25581533/200063441-d93c8f07-1d95-481d-8d06-96474d4f207c.png)
+![Popup Auto Complete](https://user-images.githubusercontent.com/25581533/200063187-38d3a297-d09c-4284-afd3-fac9f30ff37a.png)
+![Popup Auto Complete with Fully color](https://user-images.githubusercontent.com/25581533/200063441-d93c8f07-1d95-481d-8d06-96474d4f207c.png)
 </details>
 <details><summary><code>userChrome.theme.fully_dark</code></summary>
 
@@ -280,8 +280,8 @@ Improve support for darktheme.
 
 **Before - After**
 
-![image_2022-11-05_23-21-50](https://user-images.githubusercontent.com/25581533/200136566-3e75a44a-419f-4cf2-8bc4-9badcc9b3b68.png)
-![image_2022-11-05_23-21-21](https://user-images.githubusercontent.com/25581533/200136595-2992e719-2a8f-4fe3-899d-f6e03541bbb2.png)
+![Light notification at darkmode](https://user-images.githubusercontent.com/25581533/200136566-3e75a44a-419f-4cf2-8bc4-9badcc9b3b68.png)
+![Dark notification at darkmode](https://user-images.githubusercontent.com/25581533/200136595-2992e719-2a8f-4fe3-899d-f6e03541bbb2.png)
 </details>
 
 ### Blue accent color
@@ -1229,22 +1229,107 @@ Refer: [#148](https://github.com/black7375/Firefox-UI-Fix/issues/148), [#33](htt
 
 ## Full Screen
 ### Defaults
-- `userChrome.fullscreen.overlap`
-- `userChrome.fullscreen.show_bookmarkbar`
+<details><summary><code>userChrome.fullscreen.overlap</code></summary>
+
+When activate toolbox on hhover at fullscreen, toolbox does not take up space.  
+(The layout shift of the web content does not occur)
+
+**Before - After**
+
+![Fullscreen mode](https://user-images.githubusercontent.com/25581533/200195943-8ad751d9-189a-4124-bfba-58255eb711ae.png)
+![Overlap Fullscreen mode](https://user-images.githubusercontent.com/25581533/200196025-9e058806-f501-4cab-8cde-364d371823c9.png)
+</details>
+<details><summary><code>userChrome.fullscreen.show_bookmarkbar</code></summary>
+
+I don't know the exact reason for the default value, but bookmarkbar is disabled when it is a full screen.  
+This setting reflects the user's behavior.
+
+**Before - After**
+
+![Fullscreen without bookmarkbar](https://user-images.githubusercontent.com/25581533/200195787-a2dc92a8-c044-4d48-843e-5f9aed452b1c.png)
+![Fullscreen with bookmarkbar](https://user-images.githubusercontent.com/25581533/200195779-9669b78c-d353-439a-a196-756760b01d3c.png)
+</details>
 
 ## Icons
 ### Distribution
-- `userChrome.icon.panel_full`: Original, Proton
-- `userChrome.icon.panel_photon`: Photon
-- `userChrome.icon.panel_sparse`: Just Option
+<details><summary><code></code>: Original, Proton</summary>
+
+**After**
+
+![Panel with Fullicons](https://user-images.githubusercontent.com/25581533/200196384-b4b4605c-65a9-419f-a0c2-38abaf620cd1.png)
+</details>
+<details><summary><code></code>: Photon</summary>
+
+**After**
+
+![Panel with Photon like icons](https://user-images.githubusercontent.com/25581533/200196435-a0739415-4b22-470e-bc62-a2562bad074b.png)
+</details>
+<details><summary><code>userChrome.icon.panel_sparse</code>: Just Option</summary>
+
+**After**
+
+![Panel with Spare like icons](https://user-images.githubusercontent.com/25581533/200196963-f9cfae60-0da7-4f5d-a5f4-2a8169cd5bce.png)
+</details>
 
 ### Defaults
-- `userChrome.icon.library`
-- `userChrome.icon.panel`
-- `userChrome.icon.menu`
+
+<details><summary><code>userChrome.icon.panel</code></summary>
+
+**Before - After**
+
+![Panel without Icons](https://user-images.githubusercontent.com/25581533/200197027-092cf8a5-0160-40e7-b43e-6dacf87412bc.png)
+![Panel with Icons](https://user-images.githubusercontent.com/25581533/200196384-b4b4605c-65a9-419f-a0c2-38abaf620cd1.png)
+
+</details>
+<details><summary><code>userChrome.icon.library</code></summary>
+
+Replace library popup and folder icons.
+
+**Before - After**
+
+Overview
+![Default library popup](https://user-images.githubusercontent.com/25581533/200197965-7a97ed95-95d9-40a1-80b7-62719765b580.png)
+![Replaced library popup](https://user-images.githubusercontent.com/25581533/200197442-7ec696b4-c4a4-45af-9ee8-93408d19984e.png)
+
+Library Icons
+![Open 1-depth library icons](https://user-images.githubusercontent.com/25581533/200197898-7e3e9f59-7f45-4741-b331-810bd6cced42.png)
+![Open multi-depth library icons](https://user-images.githubusercontent.com/25581533/200197847-538d70cd-0d54-42fa-b45b-f91962f01829.png)
+
+![Replaced 1-depth library icons](https://user-images.githubusercontent.com/25581533/200197724-f8ca1159-2fdd-40e6-a973-bb724e6c2297.png)
+![Replaced multi-depth library icons](https://user-images.githubusercontent.com/25581533/200197741-c78eb6db-e24c-46d6-8579-a68709ab283f.png)
+</details>
+<details><summary><code>userChrome.icon.menu</code></summary>
+
+Allow enable follow options:
 - `userChrome.icon.context_menu`
 - `userChrome.icon.global_menu`
 - `userChrome.icon.global_menubar`
+</details>
+<details><summary><code>userChrome.icon.context_menu</code></summary>
+
+**Before - After**
+
+![Context Menu](https://user-images.githubusercontent.com/25581533/200199217-17b93243-9237-483c-965c-25502c434ad9.png)
+![Context Menu with Icons](https://user-images.githubusercontent.com/25581533/200199704-ca3e6008-bba9-4846-a4ee-3acdd07d5985.png)
+</details>
+<details><summary><code>userChrome.icon.global_menu</code></summary>
+
+**Before - After**
+
+![Global Menu](https://user-images.githubusercontent.com/25581533/200199596-03492637-edef-47ee-a9e3-84751ba0318f.png)
+![Global Menu with Icons](https://user-images.githubusercontent.com/25581533/200199271-20d61b50-8808-4080-9c6a-0be372d59363.png)
+</details>
+<details><summary><code>userChrome.icon.global_menubar</code></summary>
+
+**Before - After**
+
+![Global menubar](https://user-images.githubusercontent.com/25581533/200200031-03947bdf-0f79-4957-b95f-7872c8621f73.png)
+![Global menubar with icons](https://user-images.githubusercontent.com/25581533/200194705-eca4723e-a8c9-4e20-92f8-46cef1291ecc.png)
+</details>
+
+### Disable all icons
+
+- `userChrome.icon.disabled` to `true`
 
 ### Account Panel Layout
 **Original**
