@@ -1252,13 +1252,13 @@ This setting reflects the user's behavior.
 
 ## Icons
 ### Distribution
-<details><summary><code></code>: Original, Proton</summary>
+<details><summary><code>userChrome.icon.panel_full</code>: Original, Proton</summary>
 
 **After**
 
 ![Panel with Fullicons](https://user-images.githubusercontent.com/25581533/200196384-b4b4605c-65a9-419f-a0c2-38abaf620cd1.png)
 </details>
-<details><summary><code></code>: Photon</summary>
+<details><summary><code>userChrome.icon.panel_photon</code>: Photon</summary>
 
 **After**
 
