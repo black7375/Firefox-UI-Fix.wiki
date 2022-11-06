@@ -173,15 +173,116 @@ user_pref("userChrome.rounding.square_tab",           false);
 
 ## Theme
 ### Defaults
-- `userChrome.theme.built_in_contrast`
-- `userChrome.theme.system_default`
-- `userChrome.theme.proton_color`
-- `userChrome.theme.proton_chrome`
-  - Need `userChrome.theme.proton_color`
-- `userChrome.theme.fully_color`
-  - Need `userChrome.theme.proton_color`
-- `userChrome.theme.fully_dark`
-  - Need `userChrome.theme.proton_color`
+<details><summary><code>userChrome.theme.built_in_contrast</code></summary>
+
+Improves the contrast of the built-in theme.
+
+**Before - After**
+
+Bundle `Light` theme<br/>
+![Bundle Light Theme](https://user-images.githubusercontent.com/25581533/199343515-c2d8ac21-2244-45b4-b5da-2b7c817abfe7.png)
+![Bundle Light Theme Contrast](https://user-images.githubusercontent.com/25581533/199343306-81d4ebd0-2f09-48d0-81b6-bec50909cd4b.png)
+
+Bundle `Dark` theme<br/>
+![Bundle Dark Theme](https://user-images.githubusercontent.com/25581533/199343873-e0765001-f00a-4ba2-883a-d1fd836e50db.png)
+![Bundle Dark Theme Contrast](https://user-images.githubusercontent.com/25581533/199343694-ad87dd1a-b274-40b2-af55-692382e58ab3.png)
+</details>
+<details><summary><code>userChrome.theme.system_default</code></summary>
+
+Modify `System theme — auto` theme to fit the system(your OS).
+
+**After**
+
+Win7<br/>
+![image](https://user-images.githubusercontent.com/25581533/200148123-1b01aa95-e25e-4a74-b1ea-349174f5a54d.png)
+
+Win8<br/>
+![image](https://user-images.githubusercontent.com/25581533/200148496-35d2ff1e-fcd7-4415-abc9-03a29129f5eb.png)
+
+Win10<br/>
+![image](https://user-images.githubusercontent.com/25581533/200149252-94495810-2ddf-423e-ab61-f632c99488c5.png)
+![image](https://user-images.githubusercontent.com/25581533/200149343-07c5027b-fe52-461a-92db-879e9246218a.png)
+![image](https://user-images.githubusercontent.com/25581533/200149505-484e732b-a661-483a-8dce-c10fa5751c44.png)
+![image](https://user-images.githubusercontent.com/25581533/200149451-66f2c479-11f0-444e-a843-adf32d4a0789.png)
+
+- Light
+- Light with Title border
+- Dark
+- Dark with Title border
+
+Mac<br/>
+![image](https://user-images.githubusercontent.com/25581533/200136348-a04dd840-8538-498f-a4da-2599baa64a27.png)
+![image](https://user-images.githubusercontent.com/25581533/200136283-2c0ae5b1-991e-4b55-9e4e-0be37d0c920d.png)
+
+Linux Before-After<br/>
+![image](https://user-images.githubusercontent.com/25581533/199344761-85cf6b04-cbd6-4205-9dcc-d9b0e8f262de.png)
+![image](https://user-images.githubusercontent.com/25581533/199344567-c3992176-46b8-4c9b-95b8-5f462ce2ecae.png)
+</details>
+<details><summary><code>userChrome.theme.proton_color</code></summary>
+
+Support for base colors needed for proton theme.
+</details>
+<details><summary><code>userChrome.theme.proton_chrome</code></summary>
+
+- Need `userChrome.theme.proton_color`
+
+Modify popup windows to suit the proton theme.
+
+**Before - After**
+
+Dialog<br>
+![image](https://user-images.githubusercontent.com/25581533/200057882-0f99e63f-3dfb-48ba-b334-028927887f30.png)
+![image](https://user-images.githubusercontent.com/25581533/200057749-939ad8e6-3b50-4f1a-877f-941400ee387e.png)
+
+Page Info<br/>
+![image](https://user-images.githubusercontent.com/25581533/199345667-8a69e449-9f30-4a1c-afd3-50edcfae1223.png)
+![image](https://user-images.githubusercontent.com/25581533/199346030-9bb1968e-62f9-4912-84f6-77579828f405.png)
+
+Library<br/>
+![image](https://user-images.githubusercontent.com/25581533/199346540-bcc17b3c-42ce-43b6-bc6c-a97f31577373.png)
+![image](https://user-images.githubusercontent.com/25581533/199346570-7f375935-113f-4200-8c63-bd9cdb472f87.png)
+
+..etc
+</details>
+<details><summary><code>userChrome.theme.fully_color</code></summary>
+
+- Need `userChrome.theme.proton_color`
+
+Adjust the color to various components.
+
+**Before - After**
+
+Context Menu<br/>
+![Context Menu](https://user-images.githubusercontent.com/25581533/200136538-1ecc24a2-a38d-4212-9fc6-fff835d7dbf9.png)
+![Context Menu with Fully color](https://user-images.githubusercontent.com/25581533/200136539-75cdb908-d410-4ef7-8cc5-85849898b47b.png)
+
+Infobar<br/>
+![image](https://user-images.githubusercontent.com/25581533/200061764-345a1044-d9c7-4d43-9c78-91f70b62c4b2.png)
+![image](https://user-images.githubusercontent.com/25581533/200061731-cc6673da-e270-45e3-9de9-15b6cc33aaf6.png)
+
+Sidebar<br/>
+![image](https://user-images.githubusercontent.com/25581533/200060668-491e4e60-e33e-4c7d-a1cd-ce0b1a2f5d7e.png)
+![image](https://user-images.githubusercontent.com/25581533/200060553-f277f5a5-7f19-4aa7-82b5-0d4bec6478df.png)
+
+Bookmark Popup<br/>
+![image](https://user-images.githubusercontent.com/25581533/200060957-b72d9306-e260-49bf-a475-5da854c56c84.png)
+![image](https://user-images.githubusercontent.com/25581533/200060440-0b9eef88-b72e-44d0-b44f-cff7b18ec8d6.png)
+
+Popup Auto Complete<br/>
+![image](https://user-images.githubusercontent.com/25581533/200063187-38d3a297-d09c-4284-afd3-fac9f30ff37a.png)
+![image](https://user-images.githubusercontent.com/25581533/200063441-d93c8f07-1d95-481d-8d06-96474d4f207c.png)
+</details>
+<details><summary><code>userChrome.theme.fully_dark</code></summary>
+
+- Need `userChrome.theme.proton_color`
+
+Improve support for darktheme.
+
+**Before - After**
+
+![image_2022-11-05_23-21-50](https://user-images.githubusercontent.com/25581533/200136566-3e75a44a-419f-4cf2-8bc4-9badcc9b3b68.png)
+![image_2022-11-05_23-21-21](https://user-images.githubusercontent.com/25581533/200136595-2992e719-2a8f-4fe3-899d-f6e03541bbb2.png)
+</details>
 
 ### Blue accent color
 
