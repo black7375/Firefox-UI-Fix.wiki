@@ -1728,12 +1728,58 @@ Due to some bugs, it is not enabled by default.
 
 ## Media Player
 ### Defaults
-- `userContent.player.ui`
-- `userContent.player.icon`
-- `userContent.player.noaudio`
-- `userContent.player.size`
-- `userContent.player.click_to_play`
-- `userContent.player.animate`
+<details><summary><code>userContent.player.ui</code></summary>
+
+We created a beautiful and contented video/audio player design.
+
+**Before - After**
+
+Video<br/>
+![Default audio player](https://user-images.githubusercontent.com/25581533/200360833-0c871f36-6367-4f26-923b-76ecee9db97d.png)
+![Enhanced video player](https://user-images.githubusercontent.com/25581533/200373012-4880c519-9056-41b8-bb9b-940e87f0d59f.png)
+
+Audio<br/>
+![Default audio player](https://user-images.githubusercontent.com/25581533/200358799-9cdf543b-2392-4b19-8ee4-9996eabcc316.png)
+![Rounded audio player](https://user-images.githubusercontent.com/25581533/200358448-8c491f30-8fbb-4922-b3a8-6f28e74ff4f3.png)
+</details>
+<details><summary><code>userContent.player.icon</code></summary>
+
+Change icon to match player.
+
+**Before - After**
+
+![Without enhanced icon](https://user-images.githubusercontent.com/25581533/200373611-dace8463-db89-48b1-a146-a7d5fea35fea.png)
+![With enchanced icon](https://user-images.githubusercontent.com/25581533/200373012-4880c519-9056-41b8-bb9b-940e87f0d59f.png)
+</details>
+<details><summary><code>userContent.player.noaudio</code></summary>
+
+Remove unnecessary elements and make it clean.
+
+**Before - After**
+
+![No sound icon](https://user-images.githubusercontent.com/25581533/200371604-3aebe332-1311-473e-aa83-fdf119ec3aad.png)
+![Hidden icon](https://user-images.githubusercontent.com/25581533/200371519-6d1ba384-0ef5-482f-b519-e0c5cfe1a81c.png)
+</details>
+<details><summary><code>userContent.player.size</code></summary>
+
+Adjust the size when touching or full screen.
+
+**Before - After**
+
+![image](https://user-images.githubusercontent.com/25581533/200373012-4880c519-9056-41b8-bb9b-940e87f0d59f.png)
+![image](https://user-images.githubusercontent.com/25581533/200372923-e4ffc4df-42b6-4e06-89ca-b244169708c4.png)
+</details>
+<details><summary><code>userContent.player.click_to_play</code></summary>
+</details>
+<details><summary><code>userContent.player.animate</code></summary>
+
+Smooth animation
+
+**Before - After**
+
+![Simple animation](https://user-images.githubusercontent.com/25581533/200374888-65e5bd03-0364-4f8e-a85f-9f74928d6e3f.gif)
+![Smooth animation](https://user-images.githubusercontent.com/25581533/200374935-b8171fe9-0d95-4387-876f-c94dfbf8c3bc.gif)
+</details>
 
 ### Two Line
 
