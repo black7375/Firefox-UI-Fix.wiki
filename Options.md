@@ -1129,30 +1129,216 @@ And also use this code:
 
 ## Tab
 ### Distribution
-- `userChrome.tab.connect_to_window`: Original, Photon
-- `userChrome.tab.color_like_toolbar`: Original, Photon
-- `userChrome.tab.lepton_like_padding`: Original
-- `userChrome.tab.photon_like_padding`: Photon
-- `userChrome.tab.dynamic_separtor`: Original, Proton
-- `userChrome.tab.static_separator`: Photon
-- `userChrome.tab.static_separator.selected_accent`: Photon's option
-- `userChrome.tab.newtab_button_like_tab`: Original
-- `userChrome.tab.newtab_button_smaller`: Photon
-- `userChrome.tab.newtab_button_proton`: Proton
-- `userChrome.tab.box_shadow`: Original
-- `userChrome.tab.bottom_rounded_corner`: Original
-- `userChrome.tab.photon_like_contextline`: Photon
+<details><summary><code>userChrome.tab.connect_to_window</code>: Original, Photon</summary>
+
+**Before - After**
+
+![Break with window](https://user-images.githubusercontent.com/25581533/200202931-56b6cc63-a6e5-4d0d-a84c-f4cc6f8bb3aa.png)
+![Connected to window](https://user-images.githubusercontent.com/25581533/199343694-ad87dd1a-b274-40b2-af55-692382e58ab3.png)
+</details>
+<details><summary><code>userChrome.tab.color_like_toolbar</code>: Original, Photon</summary>
+
+**Before - After**
+
+![Without Color like toolbar](https://user-images.githubusercontent.com/25581533/200202883-74b2516d-77a9-40e7-a35b-b2063982d5dc.png)
+![With Color like toolbar](https://user-images.githubusercontent.com/25581533/199343694-ad87dd1a-b274-40b2-af55-692382e58ab3.png)
+- Before: Without Color like toolbar
+- After: With Color like toolbar
+</details>
+<details><summary><code>userChrome.tab.lepton_like_padding</code>: Original</summary>
+
+**Before - After**
+
+![Default padding](https://user-images.githubusercontent.com/25581533/200203404-0fc9ed2b-765a-405f-bda8-d14ef1d6af07.png)
+![Lepton like padding](https://user-images.githubusercontent.com/25581533/199343694-ad87dd1a-b274-40b2-af55-692382e58ab3.png)
+- Default padding
+- Lepton like padding
+</details>
+<details><summary><code>userChrome.tab.photon_like_padding</code>: Photon</summary>
+
+**Before - After**
+
+![Lepton like padding](https://user-images.githubusercontent.com/25581533/199343694-ad87dd1a-b274-40b2-af55-692382e58ab3.png)
+![Photon like padding](https://user-images.githubusercontent.com/25581533/200203486-18a9fdb0-1c35-4d3e-9506-e91b93020301.png)
+- Before: Lepton like padding
+- After: Photon like padding
+</details>
+<details><summary><code>userChrome.tab.dynamic_separtor</code>: Original, Proton</summary>
+
+**Before - After**
+
+![No seperator](https://user-images.githubusercontent.com/25581533/200203703-7ede137a-1f8d-4842-a6d9-44d746564e2d.png)
+![Dynamic separator](https://user-images.githubusercontent.com/25581533/199343694-ad87dd1a-b274-40b2-af55-692382e58ab3.png)
+</details>
+<details><summary><code>userChrome.tab.static_separator</code>: Photon</summary>
+
+**Before - After**
+
+![Dynamic separator](https://user-images.githubusercontent.com/25581533/199343694-ad87dd1a-b274-40b2-af55-692382e58ab3.png)
+![Static separator](https://user-images.githubusercontent.com/25581533/200203850-1dd1047e-5d4e-41ca-a99b-c595b9b39c3e.png)
+</details>
+<details><summary><code>userChrome.tab.static_separator.selected_accent</code>: Photon's option</summary>
+
+**Before - After**
+
+![Static separator](https://user-images.githubusercontent.com/25581533/200203850-1dd1047e-5d4e-41ca-a99b-c595b9b39c3e.png)
+![Static accent separator](https://user-images.githubusercontent.com/25581533/200204261-1ebbc202-f6c3-4e2a-aa93-a3886ebf5164.png)
+</details>
+<details><summary><code>userChrome.tab.newtab_button_like_tab</code>: Original</summary>
+
+**Before - After**
+
+![Without Button like Tab](https://user-images.githubusercontent.com/25581533/200310453-aa7bc886-aabc-4252-abc8-360887c28b4a.png)
+![With Button like Tab](https://user-images.githubusercontent.com/25581533/200204953-1f5628ab-1bac-4bde-84cf-fb460acbe31d.png)
+- Before: Without button like tab
+- After: With button like tab
+</details>
+<details><summary><code>userChrome.tab.newtab_button_smaller</code>: Photon</summary>
+
+**Before - After**
+
+![Button normal](https://user-images.githubusercontent.com/25581533/200310453-aa7bc886-aabc-4252-abc8-360887c28b4a.png)
+![Button smaller](https://user-images.githubusercontent.com/25581533/200205733-ada54e58-c758-4f59-9a35-5868de91f9ff.png)
+- Before: Without button smaller
+- After: With button smaller
+</details>
+<details><summary><code>userChrome.tab.newtab_button_proton</code>: Proton</summary>
+
+Adjust button size for proton style.
+</details>
+<details><summary><code>userChrome.tab.box_shadow</code>: Original</summary>
+
+Add boxshadow at tab.
+
+**Before - After**
+
+![Without Box Shadow](https://user-images.githubusercontent.com/25581533/200206479-c1f094c5-0074-46db-95be-a416e454e243.png)
+![With Box shadow](https://user-images.githubusercontent.com/25581533/199343694-ad87dd1a-b274-40b2-af55-692382e58ab3.png)
+- Before: without Box Shadow
+- After: with Box Shadow
+</details>
+<details><summary><code>userChrome.tab.bottom_rounded_corner</code>: Original</summary>
+
+Add a small, round corner at the bottom of the tab.
+
+**Before - After**
+
+![Without Bottom Rounded Corner](https://user-images.githubusercontent.com/25581533/200206539-334adef8-fbda-46af-aaf4-5705a1365683.png)
+![With Bottom Rounded Corner](https://user-images.githubusercontent.com/25581533/199343694-ad87dd1a-b274-40b2-af55-692382e58ab3.png)
+- Before: without Bottom Rounded Corner
+- After: with Bottom Rounded Corner
+</details>
+<details><summary><code>userChrome.tab.photon_like_contextline</code>: Photon</summary>
+
+Add context line like photon.
+
+**Before - After**
+
+![Without Context line](https://user-images.githubusercontent.com/25581533/199343694-ad87dd1a-b274-40b2-af55-692382e58ab3.png)
+![With Context line](https://user-images.githubusercontent.com/25581533/200203592-2f831f38-7f72-48ee-bce9-d54d2c1540d5.png)
+- Before: without Context Line
+- After: with Context Line
+</details>
 
 ### Defaults
-- `userChrome.tab.multi_selected`
-- `userChrome.tab.unloaded`
-- `userChrome.tab.letters_cleary`
-- `userChrome.tab.close_button_at_hover`
-- `userChrome.tab.sound_hide_label`
-- `userChrome.tab.sound_with_favicons`
-- `userChrome.tab.pip`
-- `userChrome.tab.container`
-- `userChrome.tab.crashed`
+<details><summary><code>userChrome.tab.multi_selected</code></summary>
+
+Adjust contrast for multi selected tab.
+Makes it look like the middle of `visuallyselected` and `hover`.
+
+**Before - After**
+
+![Mutliselected tab](https://user-images.githubusercontent.com/25581533/200313533-5e230434-eadf-4ad4-832c-8e7986667722.png)
+![Mutliselected tab with adjsut color](https://user-images.githubusercontent.com/25581533/200313713-40736c2d-2202-4c67-98d7-beac3bf7302b.png)
+</details>
+<details><summary><code>userChrome.tab.unloaded</code></summary>
+
+Adjust opacity for unloaded tab.
+
+**Before - After**
+
+![Default tab](https://user-images.githubusercontent.com/25581533/199343694-ad87dd1a-b274-40b2-af55-692382e58ab3.png)
+![Opacity unloaded tab](https://user-images.githubusercontent.com/25581533/200315004-680f2cc6-0655-424e-8004-305165105d87.png)
+
+</details>
+<details><summary><code>userChrome.tab.letters_cleary</code></summary>
+
+Make the truncated text more cleary.
+
+**Before - After**
+
+![Truncated text](https://user-images.githubusercontent.com/25581533/200328179-dc95fa8f-7434-4144-926d-bf4a583bed26.png)
+![Truncated cleary text](https://user-images.githubusercontent.com/25581533/200328268-caabc794-df0c-4ae8-b884-978d16e85066.png)
+![Truncated text with Overscroll](https://user-images.githubusercontent.com/25581533/200331831-154262e8-8c6c-46c8-b849-0e9f8ab0b3c9.png)
+![Truncated cleary text with Overscroll](https://user-images.githubusercontent.com/25581533/200331580-0b93dc3a-efe0-4425-bb9c-cf456640602d.png)
+- Before
+- After
+- Before with Overscroll
+- After with Overscroll
+</details>
+<details><summary><code>userChrome.tab.close_button_at_hover</code></summary>
+
+**Before - After**
+
+![No close button](https://user-images.githubusercontent.com/25581533/200327510-2b7c2bb0-f51a-4aba-af87-363c93ff2d49.png)
+![Hover close button](https://user-images.githubusercontent.com/25581533/200327866-57095cb6-1cb1-4ba3-a8c7-7b0ea6d407f6.png)
+![No close button with Overscroll](https://user-images.githubusercontent.com/25581533/200333381-8f138bb5-255f-4f3c-9328-e065c4408d83.png)
+![Hover close button with Overscroll](https://user-images.githubusercontent.com/25581533/200333632-f8244c5e-20d8-412d-8aaf-2fdd72757519.png)
+- Before
+- After
+- Before with Overscroll
+- After with Overscroll
+</details>
+<details><summary><code>userChrome.tab.sound_hide_label</code></summary>
+
+Hide sound label.
+
+**Before - After**
+
+![Sound label](https://user-images.githubusercontent.com/25581533/200317157-b4a2b305-c7d1-422e-9209-972ae1b97bbb.png)
+![Hide Sound label](https://user-images.githubusercontent.com/25581533/200317312-1aca7a3f-77e2-4c9d-8503-fbb7cd0f22c2.png)
+</details>
+<details><summary><code>userChrome.tab.sound_with_favicons</code></summary>
+
+Consistently make the sound icon location.
+
+**Before - After**
+
+![Sound Tab](https://user-images.githubusercontent.com/25581533/200320202-1313d6fb-99c5-45af-ac4d-4241e5d5da70.png)
+![Sound Tab with hover](https://user-images.githubusercontent.com/25581533/200320261-6703f563-661e-4e5a-ad84-94e1b5007b00.png)
+![Sound with favicons](https://user-images.githubusercontent.com/25581533/200317312-1aca7a3f-77e2-4c9d-8503-fbb7cd0f22c2.png)
+- Before
+- Before hovered tab
+- After
+</details>
+<details><summary><code>userChrome.tab.pip</code></summary>
+
+Show PIP(Picture In Picture) icon.
+
+**Before - After**
+
+![Just pip](https://user-images.githubusercontent.com/25581533/200320927-ca760112-3af6-4e83-86f2-ee4ae58833d1.png)
+![PIP icon](https://user-images.githubusercontent.com/25581533/200320665-1fe40d28-80a8-48db-8587-e33156d84a8d.png)
+
+</details>
+<details><summary><code>userChrome.tab.container</code></summary>
+
+Adjust the location so that it is not confused with the selected tab.
+
+**Before - After**
+
+![Container tabs](https://user-images.githubusercontent.com/25581533/200323915-9419bb0d-d437-4f2c-850d-636e7ed509b5.png)
+![Adjusted Container tabs](https://user-images.githubusercontent.com/25581533/200323760-b63200d7-352b-4244-9b48-a4e496e6835f.png)
+</details>
+<details><summary><code>userChrome.tab.crashed</code></summary>
+
+Hide favicon of crashed tab.
+
+**Before - After**
+
+![Favicon with crashed indicator](https://user-images.githubusercontent.com/25581533/200325485-cf818047-0f8a-4372-b049-d1f5028b8bf2.png)
+![Favicon hide](https://user-images.githubusercontent.com/25581533/200325573-8af0cfff-6818-4c78-9381-db40222cb001.png)
+</details>
 
 ### Always Show Tab Icon
 
