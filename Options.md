@@ -718,18 +718,127 @@ It looks like a square tab.
 
 ## Padding
 ### Defaults
-- `userChrome.padding.tabbar_width`
-- `userChrome.padding.tabbar_height`
-- `userChrome.padding.toolbar_button`
-- `userChrome.padding.navbar_width`
-- `userChrome.padding.urlbar`
-- `userChrome.padding.bookmarkbar`
-- `userChrome.padding.infobar`
-- `userChrome.padding.menu`
-- `userChrome.padding.bookmark_menu`
-- `userChrome.padding.global_menubar`
-- `userChrome.padding.panel`
-- `userChrome.padding.popup_panel`
+<details><summary><code>userChrome.padding.tabbar_width</code></summary>
+
+Reduce tabbar width.
+
+**Before - After**
+
+![Tabbar](https://user-images.githubusercontent.com/25581533/200189323-18f1e5ff-2ad4-49d7-817f-79d1184e760e.png)
+![Reduced Tabbar Width](https://user-images.githubusercontent.com/25581533/200189301-be6327c6-693a-44c7-ba64-3c2b8a8ae905.png)
+- Show 7 Scrolled Tabs
+- Show 8 Scrolled Tabs
+</details>
+<details><summary><code>userChrome.padding.tabbar_height</code></summary>
+
+Reduce tabbar height.
+
+**Before - After**
+
+![Tabbar](https://user-images.githubusercontent.com/25581533/200189819-795b0efe-11e8-4774-9c41-7069edb27b1a.png)
+![Reduced Tabbar height](https://user-images.githubusercontent.com/25581533/200189773-19901b4a-0f43-456d-b744-ff268f99988a.png)
+</details>
+<details><summary><code>userChrome.padding.toolbar_button</code></summary>
+
+Reduce compact ui dencity's button padding.
+
+**Before - After**
+
+![Toolbar Button](https://user-images.githubusercontent.com/25581533/200191740-3bbe1dc8-e7c5-47c1-9f9b-bac1314911a9.png)
+![Reduced Toolbar Button](https://user-images.githubusercontent.com/25581533/200191733-7287275a-9a5f-4464-98bd-1c23ef77f33b.png)
+</details>
+<details><summary><code>userChrome.padding.navbar_width</code></summary>
+
+Reduce toolbar width.  
+There is still only a feature that reduce toolbarspring and increases the size of the URL bar.
+
+**Before - After**
+![Navbar](https://user-images.githubusercontent.com/25581533/200192876-fd813e0a-d51d-446e-9801-d7dbe5ee9fa3.png)
+![Reduced Navbar](https://user-images.githubusercontent.com/25581533/200192857-69c34a99-4aad-4c1d-9ca0-4d43de036a6c.png)
+</details>
+<details><summary><code>userChrome.padding.urlbar</code></summary>
+
+Reduce url bar & view.  
+It works especially in compact ui dencity.
+
+**Before - After**
+
+![URL Bar](https://user-images.githubusercontent.com/25581533/200193573-e4a83f1d-720d-4c80-a4bd-6fb30f672151.png)
+![Reduced URL Bar](https://user-images.githubusercontent.com/25581533/200193562-e1fb9cc0-ef7e-4f74-85da-13a42252e0d6.png)
+</details>
+<details><summary><code>userChrome.padding.bookmarkbar</code></summary>
+
+Reduce compact ui dencitie's bookmarkbar height.
+
+**Before - After**
+
+![Bookmark Bar](https://user-images.githubusercontent.com/25581533/200193867-90d60e74-dfcc-4bc1-93c0-4badcf97ede0.png)
+![Reduced Bookmark Bar](https://user-images.githubusercontent.com/25581533/200193876-6f055464-c7ee-4221-9197-327c022ce05e.png)
+</details>
+<details><summary><code>userChrome.padding.infobar</code></summary>
+
+Reduce infobar height.
+
+**Before - After**
+
+![Infobar](https://user-images.githubusercontent.com/25581533/200194201-a8af1bc6-3ebf-41a7-873a-0c62ba192f2f.png)
+![Reduced Infobar](https://user-images.githubusercontent.com/25581533/200194202-dd915b6c-11ff-4240-a62c-11478303cbfd.png)
+</details>
+<details><summary><code>userChrome.padding.menu</code></summary>
+
+Reduced menu's padding
+
+**Before - After**
+
+Context Area Menu<br/>
+![Context Area Menu](https://user-images.githubusercontent.com/25581533/200282648-69f372c5-8cdb-4da7-9c93-269b2f74f007.png)
+![Reduced Context Area Menu](https://user-images.githubusercontent.com/25581533/200282368-56736b56-95f7-4abf-9336-9bf4c850041f.png)
+
+Tab Context Menu<br/>
+![Tab Context Menu](https://user-images.githubusercontent.com/25581533/200283494-1f60b033-3e0e-490c-bc7a-a2d432be4d44.png)
+![Reduced Tab Context Menu](https://user-images.githubusercontent.com/25581533/200283543-4767f37c-5023-4f15-bff1-8594f9569b93.png)
+
+Global Menu<br/>
+![Global Menu](https://user-images.githubusercontent.com/25581533/200284873-9544faee-b912-4dab-975c-50ce44fc9350.png)
+![Reduced Global Menu](https://user-images.githubusercontent.com/25581533/200284893-32dc835a-e3d6-47f0-8f36-0c0b07cf4c3b.png)
+</details>
+<details><summary><code>userChrome.padding.bookmark_menu</code></summary>
+
+Reduce bookmark menu padding.
+
+**Before - After**
+
+![Bookmark menu](https://user-images.githubusercontent.com/25581533/200194479-c6cd86cb-93c9-4f57-b3d9-2c8e3c894633.png)
+![Reduced Bookmark menu](https://user-images.githubusercontent.com/25581533/200194490-6f76cec5-9cc4-4e2f-bf5f-7c4d078a461b.png)
+</details>
+<details><summary><code>userChrome.padding.global_menubar</code></summary>
+
+Stretch global menubar to make it easier to click.
+
+**Before - After**
+
+![Global menubar](https://user-images.githubusercontent.com/25581533/200194726-eb331e97-3c49-4003-8f27-61530dde014b.png)
+![Stretched Global menubar](https://user-images.githubusercontent.com/25581533/200194705-eca4723e-a8c9-4e20-92f8-46cef1291ecc.png)
+</details>
+<details><summary><code>userChrome.padding.panel</code></summary>
+
+Reduce panel's padding.
+
+**Before - After**
+
+![Panel](https://user-images.githubusercontent.com/25581533/200194953-9eba602d-eeaa-4082-9467-34efefaf10dd.png)
+![Reduced Panel](https://user-images.githubusercontent.com/25581533/200194908-47bb9a69-3fac-4e8f-8887-f8ffa978c531.png)
+</details>
+<details><summary><code>userChrome.padding.popup_panel</code></summary>
+
+Reduce popup panel padding.
+It works especially in compact ui dencity.
+
+**Before - After**
+
+![Popup panel](https://user-images.githubusercontent.com/25581533/200195548-1fb57d3e-49fb-411d-acc7-d83e97587d10.png)
+![Reduced Popup panel](https://user-images.githubusercontent.com/25581533/200195600-51842325-d834-46ee-8828-4e59b0908361.png)
+</details>
 
 ### First tab space
 
@@ -1287,11 +1396,11 @@ Replace library popup and folder icons.
 
 **Before - After**
 
-Overview
+Overview<br/>
 ![Default library popup](https://user-images.githubusercontent.com/25581533/200197965-7a97ed95-95d9-40a1-80b7-62719765b580.png)
 ![Replaced library popup](https://user-images.githubusercontent.com/25581533/200197442-7ec696b4-c4a4-45af-9ee8-93408d19984e.png)
 
-Library Icons
+Library Icons<br/>
 ![Open 1-depth library icons](https://user-images.githubusercontent.com/25581533/200197898-7e3e9f59-7f45-4741-b331-810bd6cced42.png)
 ![Open multi-depth library icons](https://user-images.githubusercontent.com/25581533/200197847-538d70cd-0d54-42fa-b45b-f91962f01829.png)
 
@@ -1309,22 +1418,22 @@ Allow enable follow options:
 
 **Before - After**
 
-![Context Menu](https://user-images.githubusercontent.com/25581533/200199217-17b93243-9237-483c-965c-25502c434ad9.png)
-![Context Menu with Icons](https://user-images.githubusercontent.com/25581533/200199704-ca3e6008-bba9-4846-a4ee-3acdd07d5985.png)
+![Context Menu](https://user-images.githubusercontent.com/25581533/200287932-05924fc2-6ae6-41ec-9383-a10e05796b6e.png)
+![Context Menu with Icons](https://user-images.githubusercontent.com/25581533/200282368-56736b56-95f7-4abf-9336-9bf4c850041f.png)
 </details>
 <details><summary><code>userChrome.icon.global_menu</code></summary>
 
 **Before - After**
 
-![Global Menu](https://user-images.githubusercontent.com/25581533/200199596-03492637-edef-47ee-a9e3-84751ba0318f.png)
-![Global Menu with Icons](https://user-images.githubusercontent.com/25581533/200199271-20d61b50-8808-4080-9c6a-0be372d59363.png)
+![Global Menu](https://user-images.githubusercontent.com/25581533/200296474-be945b85-0abd-460b-9728-647762c189df.png)
+![Global Menu with Icons](https://user-images.githubusercontent.com/25581533/200284893-32dc835a-e3d6-47f0-8f36-0c0b07cf4c3b.png)
 </details>
 <details><summary><code>userChrome.icon.global_menubar</code></summary>
 
 **Before - After**
 
-![Global menubar](https://user-images.githubusercontent.com/25581533/200200031-03947bdf-0f79-4957-b95f-7872c8621f73.png)
-![Global menubar with icons](https://user-images.githubusercontent.com/25581533/200194705-eca4723e-a8c9-4e20-92f8-46cef1291ecc.png)
+![Global menubar](https://user-images.githubusercontent.com/25581533/200287932-05924fc2-6ae6-41ec-9383-a10e05796b6e.png)
+![Global menubar with icons](https://user-images.githubusercontent.com/25581533/200282368-56736b56-95f7-4abf-9336-9bf4c850041f.png)
 </details>
 
 ### Disable all icons
