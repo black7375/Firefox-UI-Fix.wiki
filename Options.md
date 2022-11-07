@@ -1794,20 +1794,123 @@ Smooth animation
 
 ## New Tab
 ### Defaults
-- `userContent.newTab.field_border`
-- `userContent.newTab.full_icon`
-- `userContent.newTab.animate`
-- `userContent.newTab.pocket_to_last`
-- `userContent.newTab.searchbar`
+<details><summary><code>userContent.newTab.field_border</code></summary>
+
+**Before - After**
+
+![New tab](https://user-images.githubusercontent.com/25581533/200377522-71a825a0-cca8-4f37-85fc-58a4910a5bac.png)
+![New tab with field border](https://user-images.githubusercontent.com/25581533/200377491-6e23959e-7271-43d7-b3a4-d5052b1f80de.png)
+</details>
+<details><summary><code>userContent.newTab.full_icon</code></summary>
+
+**Before - After**
+
+![Spaced icon](https://user-images.githubusercontent.com/25581533/200379013-b115c6fe-f7fb-4e95-8851-da4053dd4c3b.png)
+![Filled icon](https://user-images.githubusercontent.com/25581533/200378726-66998ba9-ca7e-4263-a4b6-b08f1f5c908b.png)
+</details>
+<details><summary><code>userContent.newTab.animate</code></summary>
+
+**Before - After**
+
+![No new tab animate](https://user-images.githubusercontent.com/25581533/200381904-4d8a0313-29a0-47c7-bbca-6a73512b2a39.gif)
+![New tab animate](https://user-images.githubusercontent.com/25581533/200381931-03759396-e3b3-4658-8a66-29d0a7f8ac7e.gif)
+</details>
+<details><summary><code>userContent.newTab.pocket_to_last</code></summary>
+
+**Before - After**
+
+![Recent activity to last](https://user-images.githubusercontent.com/25581533/200383486-90528432-f6ab-4677-9738-f29689381a01.png)
+![Pocket to last](https://user-images.githubusercontent.com/25581533/200383743-73cbd416-2e75-4075-bd85-1a55fe2862bf.png)
+
+</details>
+<details><summary><code>userContent.newTab.searchbar</code></summary>
+
+Improve the layout and color of searchbar.
+
+**Before - After**
+
+![Default Newtab Searchbar](https://user-images.githubusercontent.com/25581533/200385025-96611038-6bba-4f4c-8b42-bd53d3f03b26.png)
+![Newtab Searchbar](https://user-images.githubusercontent.com/25581533/200385330-f47ac387-1f79-416f-a656-1ff868e21024.png)
+</details>
 
 ## Page
 ### Defaults
-- `userContent.page.illustration`
-- `userContent.page.proton_color`
-- `userContent.page.dark_mode`
-  - Need `userContent.page.proton_color`
-- `userContent.page.proton`
-  - Need `userContent.page.proton_color`
+<details><summary><code>userContent.page.illustration</code></summary>
+
+**Before - After**
+
+connectionFailure<br/>
+![No Illustration](https://user-images.githubusercontent.com/25581533/200394443-d2b267e5-8654-4bcc-b253-3fe99b741a4a.png)
+![Illustration](https://user-images.githubusercontent.com/25581533/200393024-aa7f73e4-f16f-4b14-8a66-a14733487676.png)
+
+dnsNotFound
+![No Illustration](https://user-images.githubusercontent.com/25581533/200394372-e0e53deb-4554-4706-962f-c3ca0bfed8cb.png)
+![Illustration](https://user-images.githubusercontent.com/25581533/200393163-624fe73d-0aeb-44e0-a8fd-9a953fe89e49.png)
+
+Session restore
+![No Illustration](https://user-images.githubusercontent.com/25581533/200394547-8dd051e6-1c78-444c-8d9b-e960a9fb0131.png)
+![Illustration](https://user-images.githubusercontent.com/25581533/200393388-2112cd9c-1d4c-40e4-b300-796db82213cf.png)
+
+Wellcom back
+![image](https://user-images.githubusercontent.com/25581533/200394264-88d4554e-d8fc-4aac-9b91-e73a1ed56e2b.png)
+![Illustration](https://user-images.githubusercontent.com/25581533/200393644-edb4b282-842a-4061-9608-e7fb1e4baeeb.png)
+
+Tab crashced
+![No Illustration](https://user-images.githubusercontent.com/25581533/200394204-e011d1b6-647c-4da0-9bbe-ccc6d99999b4.png)
+![Illustration](https://user-images.githubusercontent.com/25581533/200393735-99e495da-43a2-467f-81c1-ef6ab864cf6d.png)
+
+..etc
+</details>
+<details><summary><code>userContent.page.proton_color</code></summary>
+
+Support for base colors needed for proton theme.
+
+</details>
+<details><summary><code>userContent.page.dark_mode</code></summary>
+
+- Need `userContent.page.proton_color`
+
+**Before - After**
+
+Addon.org<br>
+![Light mode](https://user-images.githubusercontent.com/25581533/200388437-3c72c124-e80c-4cd1-89b8-abb60434c093.png)
+![Darkmode](https://user-images.githubusercontent.com/25581533/200386932-dcb54ef2-3321-4352-a6e3-3e093585a659.png)
+
+Support.org<br>
+![Light mode](https://user-images.githubusercontent.com/25581533/200388698-ccb46344-7d19-461b-90fb-34abf2660530.png)
+![Dark mode](https://user-images.githubusercontent.com/25581533/200387267-b3ea7d12-c37c-4148-bf9d-430cee94e998.png)
+
+Account.com<br>
+![Light mode](https://user-images.githubusercontent.com/25581533/200388560-da777e15-6df7-4a4f-9b0d-654c6f77df21.png)
+![Dark mode](https://user-images.githubusercontent.com/25581533/200388121-3529cb28-0b0d-4eec-a43d-c5d02e0880b3.png)
+
+</details>
+<details><summary><code>userContent.page.proton</code></summary>
+
+- Need `userContent.page.proton_color`
+
+**Before - After**
+
+View sources<br/>
+![Non proton page](https://user-images.githubusercontent.com/25581533/200389674-808f2450-20ea-400f-b703-49a743f0896c.png)
+![Proton page](https://user-images.githubusercontent.com/25581533/200389580-f1269d83-d933-49a5-9952-bfbf5dd3e380.png)
+
+Directory View
+![Non proton page](https://user-images.githubusercontent.com/25581533/200392529-a31c5043-fe22-4d80-a210-2d1fc066158a.png)
+![Proton page](https://user-images.githubusercontent.com/25581533/200392675-d4f14957-7889-436a-9030-95b9bc0b5fe7.png)
+
+about:plugins</br>
+![Non proton page](https://user-images.githubusercontent.com/25581533/200390493-e7e0095d-7d4b-466f-932e-6f9668781843.png)
+![Proton page](https://user-images.githubusercontent.com/25581533/200390181-8456eca5-e5e7-43bd-89a1-d0a341554d64.png)
+
+about:checkerboard<br/>
+![Non proton page](https://user-images.githubusercontent.com/25581533/200391711-72926818-50b4-41aa-b3e7-3e10bef7ee6d.png)
+![Proton page](https://user-images.githubusercontent.com/25581533/200391848-66f72985-c959-4b3b-8ba2-21c5b3a67b58.png)
+
+about:memory<br/>
+![Non proton page](https://user-images.githubusercontent.com/25581533/200390043-0eb9f2cf-c372-4031-877d-8b83177d6248.png)
+![Proton page](https://user-images.githubusercontent.com/25581533/200390001-17201bff-79d5-438c-9150-86a8dbef4c41.png)
+</details>
 
 ### Accent Page Colors
 
