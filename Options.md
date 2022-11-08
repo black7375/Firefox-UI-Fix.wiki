@@ -173,7 +173,7 @@ user_pref("userChrome.rounding.square_tab",           false);
 
 ## Theme
 ### Defaults
-<details><summary><code>userChrome.theme.built_in_contrast</code></summary>
+<details><summary><b>Built-In Theme Contrast: </b><code>userChrome.theme.built_in_contrast</code></summary>
 
 Improves the contrast of the built-in theme.
 
@@ -187,7 +187,7 @@ Bundle `Dark` theme<br/>
 ![Bundle Dark Theme](https://user-images.githubusercontent.com/25581533/199343873-e0765001-f00a-4ba2-883a-d1fd836e50db.png)
 ![Bundle Dark Theme Contrast](https://user-images.githubusercontent.com/25581533/199343694-ad87dd1a-b274-40b2-af55-692382e58ab3.png)
 </details>
-<details><summary><code>userChrome.theme.system_default</code></summary>
+<details><summary><b>System Look & Feel Theme: </b><code>userChrome.theme.system_default</code></summary>
 
 Modify `System theme — auto` theme to fit the system(your OS).
 
@@ -218,11 +218,11 @@ Linux Before-After<br/>
 ![Linux System Theme](https://user-images.githubusercontent.com/25581533/199344761-85cf6b04-cbd6-4205-9dcc-d9b0e8f262de.png)
 ![Linux System Theme with AccenctColor](https://user-images.githubusercontent.com/25581533/199344567-c3992176-46b8-4c9b-95b8-5f462ce2ecae.png)
 </details>
-<details><summary><code>userChrome.theme.proton_color</code></summary>
+<details><summary><b>Provide Proton Color: </b><code>userChrome.theme.proton_color</code></summary>
 
 Support for base colors needed for proton theme.
 </details>
-<details><summary><code>userChrome.theme.proton_chrome</code></summary>
+<details><summary><b>Proton Design Popups: </b><code>userChrome.theme.proton_chrome</code></summary>
 
 - Need `userChrome.theme.proton_color`
 
@@ -244,7 +244,7 @@ Library<br/>
 
 ..etc
 </details>
-<details><summary><code>userChrome.theme.fully_color</code></summary>
+<details><summary><b>Full Color Components: </b><code>userChrome.theme.fully_color</code></summary>
 
 - Need `userChrome.theme.proton_color`
 
@@ -272,7 +272,7 @@ Popup Auto Complete<br/>
 ![Popup Auto Complete](https://user-images.githubusercontent.com/25581533/200063187-38d3a297-d09c-4284-afd3-fac9f30ff37a.png)
 ![Popup Auto Complete with Fully color](https://user-images.githubusercontent.com/25581533/200063441-d93c8f07-1d95-481d-8d06-96474d4f207c.png)
 </details>
-<details><summary><code>userChrome.theme.fully_dark</code></summary>
+<details><summary><b>Darkmode Components: </b><code>userChrome.theme.fully_dark</code></summary>
 
 - Need `userChrome.theme.proton_color`
 
@@ -310,7 +310,7 @@ Change the accent color of the built-in dark theme to blue.
 
 ## Decoration
 ### Defaults
-<details><summary><code>userChrome.decoration.cursor</code></summary>
+<details><summary><b>Change Cursor State: </b><code>userChrome.decoration.cursor</code></summary>
 
 Change the shape of the cursor to make it intuitive.
 
@@ -319,7 +319,7 @@ Change the shape of the cursor to make it intuitive.
 ![General cursor](https://user-images.githubusercontent.com/25581533/200074638-c8d4aee9-8c3d-4e98-a9f0-8d14cb38855f.png)
 ![Pointer cursor](https://user-images.githubusercontent.com/25581533/200074623-be3296a2-6758-48e2-ae05-b5c5466f8646.png)
 </details>
-<details><summary><code>userChrome.decoration.field_border</code></summary>
+<details><summary><b>Field Border: </b><code>userChrome.decoration.field_border</code></summary>
 
 Posting the cursor to the field show a border.
 
@@ -328,7 +328,7 @@ Posting the cursor to the field show a border.
 ![No field border at hover](https://user-images.githubusercontent.com/25581533/200075729-dbc56bbd-cb2b-44bc-a657-157c83d700df.png)
 ![Field border at hover](https://user-images.githubusercontent.com/25581533/200075971-7658dbaa-7017-49ca-9d48-49a180b266db.png)
 </details>
-<details><summary><code>userChrome.decoration.download_panel</code></summary>
+<details><summary><b>Improve Download Panel: </b><code>userChrome.decoration.download_panel</code></summary>
 
 Improve the download panel.
 
@@ -337,7 +337,7 @@ Improve the download panel.
 ![Download panel](https://user-images.githubusercontent.com/25581533/200077701-a072ea9b-bf7b-4cdb-b984-e940a17c12a6.png)
 ![Improved download panel](https://user-images.githubusercontent.com/25581533/200077632-c7de6dee-e065-4558-a354-e28f1c2235b8.png)
 </details>
-<details><summary><code>userChrome.decoration.animate</code></summary>
+<details><summary><b>Animations: </b><code>userChrome.decoration.animate</code></summary>
 
 Implement a variety of fast, smooth animations.
 
@@ -659,7 +659,7 @@ Use this code:
 
 ## Rounding
 ### Distribution
-<details><summary><code>userChrome.rounding.square_tab</code>: Photon</summary>
+<details><summary><b>Square Tab: </b><code>userChrome.rounding.square_tab</code> - Photon</summary>
 
 It looks like a square tab.
 
@@ -718,9 +718,7 @@ It looks like a square tab.
 
 ## Padding
 ### Defaults
-<details><summary><code>userChrome.padding.tabbar_width</code></summary>
-
-Reduce tabbar width.
+<details><summary><b>Reduce Tabbar Width: </b><code>userChrome.padding.tabbar_width</code></summary>
 
 **Before - After**
 
@@ -729,16 +727,14 @@ Reduce tabbar width.
 - Show 7 Scrolled Tabs
 - Show 8 Scrolled Tabs
 </details>
-<details><summary><code>userChrome.padding.tabbar_height</code></summary>
-
-Reduce tabbar height.
+<details><summary><b>Reduce Tabbar Height: </b><code>userChrome.padding.tabbar_height</code></summary>
 
 **Before - After**
 
 ![Tabbar](https://user-images.githubusercontent.com/25581533/200189819-795b0efe-11e8-4774-9c41-7069edb27b1a.png)
 ![Reduced Tabbar height](https://user-images.githubusercontent.com/25581533/200189773-19901b4a-0f43-456d-b744-ff268f99988a.png)
 </details>
-<details><summary><code>userChrome.padding.toolbar_button</code></summary>
+<details><summary><b>Reduce Toolbar Button Size: </b><code>userChrome.padding.toolbar_button</code></summary>
 
 Reduce compact ui dencity's button padding.
 
@@ -747,18 +743,16 @@ Reduce compact ui dencity's button padding.
 ![Toolbar Button](https://user-images.githubusercontent.com/25581533/200191740-3bbe1dc8-e7c5-47c1-9f9b-bac1314911a9.png)
 ![Reduced Toolbar Button](https://user-images.githubusercontent.com/25581533/200191733-7287275a-9a5f-4464-98bd-1c23ef77f33b.png)
 </details>
-<details><summary><code>userChrome.padding.navbar_width</code></summary>
+<details><summary><b>Reduce Navbar Width: </b><code>userChrome.padding.navbar_width</code></summary>
 
-Reduce toolbar width.  
 There is still only a feature that reduce toolbarspring and increases the size of the URL bar.
 
 **Before - After**
 ![Navbar](https://user-images.githubusercontent.com/25581533/200192876-fd813e0a-d51d-446e-9801-d7dbe5ee9fa3.png)
 ![Reduced Navbar](https://user-images.githubusercontent.com/25581533/200192857-69c34a99-4aad-4c1d-9ca0-4d43de036a6c.png)
 </details>
-<details><summary><code>userChrome.padding.urlbar</code></summary>
+<details><summary><b>Reduce URL bar & view: </b><code>userChrome.padding.urlbar</code></summary>
 
-Reduce url bar & view.  
 It works especially in compact ui dencity.
 
 **Before - After**
@@ -766,7 +760,7 @@ It works especially in compact ui dencity.
 ![URL Bar](https://user-images.githubusercontent.com/25581533/200193573-e4a83f1d-720d-4c80-a4bd-6fb30f672151.png)
 ![Reduced URL Bar](https://user-images.githubusercontent.com/25581533/200193562-e1fb9cc0-ef7e-4f74-85da-13a42252e0d6.png)
 </details>
-<details><summary><code>userChrome.padding.bookmarkbar</code></summary>
+<details><summary><b>Reduce Bookmarkbar: </b><code>userChrome.padding.bookmarkbar</code></summary>
 
 Reduce compact ui dencitie's bookmarkbar height.
 
@@ -775,18 +769,14 @@ Reduce compact ui dencitie's bookmarkbar height.
 ![Bookmark Bar](https://user-images.githubusercontent.com/25581533/200193867-90d60e74-dfcc-4bc1-93c0-4badcf97ede0.png)
 ![Reduced Bookmark Bar](https://user-images.githubusercontent.com/25581533/200193876-6f055464-c7ee-4221-9197-327c022ce05e.png)
 </details>
-<details><summary><code>userChrome.padding.infobar</code></summary>
-
-Reduce infobar height.
+<details><summary><b>Reduce Infobar Height: </b><code>userChrome.padding.infobar</code></summary>
 
 **Before - After**
 
 ![Infobar](https://user-images.githubusercontent.com/25581533/200194201-a8af1bc6-3ebf-41a7-873a-0c62ba192f2f.png)
 ![Reduced Infobar](https://user-images.githubusercontent.com/25581533/200194202-dd915b6c-11ff-4240-a62c-11478303cbfd.png)
 </details>
-<details><summary><code>userChrome.padding.menu</code></summary>
-
-Reduced menu's padding
+<details><summary><b>Reduce Menu's Padding: </b><code>userChrome.padding.menu</code></summary>
 
 **Before - After**
 
@@ -802,16 +792,14 @@ Global Menu<br/>
 ![Global Menu](https://user-images.githubusercontent.com/25581533/200284873-9544faee-b912-4dab-975c-50ce44fc9350.png)
 ![Reduced Global Menu](https://user-images.githubusercontent.com/25581533/200284893-32dc835a-e3d6-47f0-8f36-0c0b07cf4c3b.png)
 </details>
-<details><summary><code>userChrome.padding.bookmark_menu</code></summary>
-
-Reduce bookmark menu padding.
+<details><summary><b>Reduce Bookmark Menu: </b><code>userChrome.padding.bookmark_menu</code></summary>
 
 **Before - After**
 
 ![Bookmark menu](https://user-images.githubusercontent.com/25581533/200194479-c6cd86cb-93c9-4f57-b3d9-2c8e3c894633.png)
 ![Reduced Bookmark menu](https://user-images.githubusercontent.com/25581533/200194490-6f76cec5-9cc4-4e2f-bf5f-7c4d078a461b.png)
 </details>
-<details><summary><code>userChrome.padding.global_menubar</code></summary>
+<details><summary><b>Stretch Global Menubar: </b><code>userChrome.padding.global_menubar</code></summary>
 
 Stretch global menubar to make it easier to click.
 
@@ -820,18 +808,15 @@ Stretch global menubar to make it easier to click.
 ![Global menubar](https://user-images.githubusercontent.com/25581533/200194726-eb331e97-3c49-4003-8f27-61530dde014b.png)
 ![Stretched Global menubar](https://user-images.githubusercontent.com/25581533/200194705-eca4723e-a8c9-4e20-92f8-46cef1291ecc.png)
 </details>
-<details><summary><code>userChrome.padding.panel</code></summary>
-
-Reduce panel's padding.
+<details><summary><b>Reduce Panel's Padding: </b><code>userChrome.padding.panel</code></summary>
 
 **Before - After**
 
 ![Panel](https://user-images.githubusercontent.com/25581533/200194953-9eba602d-eeaa-4082-9467-34efefaf10dd.png)
 ![Reduced Panel](https://user-images.githubusercontent.com/25581533/200194908-47bb9a69-3fac-4e8f-8887-f8ffa978c531.png)
 </details>
-<details><summary><code>userChrome.padding.popup_panel</code></summary>
+<details><summary><b>Reduce Popup Panel's Padding: </b><code>userChrome.padding.popup_panel</code></summary>
 
-Reduce popup panel padding.
 It works especially in compact ui dencity.
 
 **Before - After**
@@ -1129,14 +1114,14 @@ And also use this code:
 
 ## Tab
 ### Distribution
-<details><summary><code>userChrome.tab.connect_to_window</code>: Original, Photon</summary>
+<details><summary><b>Connect To Window: </b><code>userChrome.tab.connect_to_window</code> - Original, Photon</summary>
 
 **Before - After**
 
 ![Break with window](https://user-images.githubusercontent.com/25581533/200202931-56b6cc63-a6e5-4d0d-a84c-f4cc6f8bb3aa.png)
 ![Connected to window](https://user-images.githubusercontent.com/25581533/199343694-ad87dd1a-b274-40b2-af55-692382e58ab3.png)
 </details>
-<details><summary><code>userChrome.tab.color_like_toolbar</code>: Original, Photon</summary>
+<details><summary><b>Color Like Toolbar: </b><code>userChrome.tab.color_like_toolbar</code> - Original, Photon</summary>
 
 **Before - After**
 
@@ -1145,7 +1130,7 @@ And also use this code:
 - Before: Without Color like toolbar
 - After: With Color like toolbar
 </details>
-<details><summary><code>userChrome.tab.lepton_like_padding</code>: Original</summary>
+<details><summary><b>Lepton Tab Padding: </b><code>userChrome.tab.lepton_like_padding</code> - Original</summary>
 
 **Before - After**
 
@@ -1154,7 +1139,7 @@ And also use this code:
 - Default padding
 - Lepton like padding
 </details>
-<details><summary><code>userChrome.tab.photon_like_padding</code>: Photon</summary>
+<details><summary><b>Photon Tab Padding: </b><code>userChrome.tab.photon_like_padding</code> - Photon</summary>
 
 **Before - After**
 
@@ -1163,28 +1148,28 @@ And also use this code:
 - Before: Lepton like padding
 - After: Photon like padding
 </details>
-<details><summary><code>userChrome.tab.dynamic_separtor</code>: Original, Proton</summary>
+<details><summary><b>Dynamic Separator: </b><code>userChrome.tab.dynamic_separtor</code> - Original, Proton</summary>
 
 **Before - After**
 
 ![No seperator](https://user-images.githubusercontent.com/25581533/200203703-7ede137a-1f8d-4842-a6d9-44d746564e2d.png)
 ![Dynamic separator](https://user-images.githubusercontent.com/25581533/199343694-ad87dd1a-b274-40b2-af55-692382e58ab3.png)
 </details>
-<details><summary><code>userChrome.tab.static_separator</code>: Photon</summary>
+<details><summary><b>Static Separator: </b><code>userChrome.tab.static_separator</code> - Photon</summary>
 
 **Before - After**
 
 ![Dynamic separator](https://user-images.githubusercontent.com/25581533/199343694-ad87dd1a-b274-40b2-af55-692382e58ab3.png)
 ![Static separator](https://user-images.githubusercontent.com/25581533/200203850-1dd1047e-5d4e-41ca-a99b-c595b9b39c3e.png)
 </details>
-<details><summary><code>userChrome.tab.static_separator.selected_accent</code>: Photon's option</summary>
+<details><summary><b>Static Separator's Selected Accents: </b><code>userChrome.tab.static_separator.selected_accent</code> - Photon's option</summary>
 
 **Before - After**
 
 ![Static separator](https://user-images.githubusercontent.com/25581533/200203850-1dd1047e-5d4e-41ca-a99b-c595b9b39c3e.png)
 ![Static accent separator](https://user-images.githubusercontent.com/25581533/200204261-1ebbc202-f6c3-4e2a-aa93-a3886ebf5164.png)
 </details>
-<details><summary><code>userChrome.tab.newtab_button_like_tab</code>: Original</summary>
+<details><summary><b>Tab like Newtab Button: </b><code>userChrome.tab.newtab_button_like_tab</code> - Original</summary>
 
 **Before - After**
 
@@ -1193,7 +1178,7 @@ And also use this code:
 - Before: Without button like tab
 - After: With button like tab
 </details>
-<details><summary><code>userChrome.tab.newtab_button_smaller</code>: Photon</summary>
+<details><summary><b>Small Newtab Button: </b><code>userChrome.tab.newtab_button_smaller</code> - Photon</summary>
 
 **Before - After**
 
@@ -1202,11 +1187,11 @@ And also use this code:
 - Before: Without button smaller
 - After: With button smaller
 </details>
-<details><summary><code>userChrome.tab.newtab_button_proton</code>: Proton</summary>
+<details><summary><b>Proton Newtab Button: </b><code>userChrome.tab.newtab_button_proton</code> - Proton</summary>
 
 Adjust button size for proton style.
 </details>
-<details><summary><code>userChrome.tab.box_shadow</code>: Original</summary>
+<details><summary><b>Tab Box Shadow: </b><code>userChrome.tab.box_shadow</code> - Original</summary>
 
 Add boxshadow at tab.
 
@@ -1217,7 +1202,7 @@ Add boxshadow at tab.
 - Before: without Box Shadow
 - After: with Box Shadow
 </details>
-<details><summary><code>userChrome.tab.bottom_rounded_corner</code>: Original</summary>
+<details><summary><b>Tab Rounded Corner: </b><code>userChrome.tab.bottom_rounded_corner</code> - Original</summary>
 
 Add a small, round corner at the bottom of the tab.
 
@@ -1228,7 +1213,7 @@ Add a small, round corner at the bottom of the tab.
 - Before: without Bottom Rounded Corner
 - After: with Bottom Rounded Corner
 </details>
-<details><summary><code>userChrome.tab.photon_like_contextline</code>: Photon</summary>
+<details><summary><b>Tab Context Line: </b><code>userChrome.tab.photon_like_contextline</code> - Photon</summary>
 
 Add context line like photon.
 
@@ -1241,7 +1226,7 @@ Add context line like photon.
 </details>
 
 ### Defaults
-<details><summary><code>userChrome.tab.multi_selected</code></summary>
+<details><summary><b>Multi Selected Contrast: </b><code>userChrome.tab.multi_selected</code></summary>
 
 Adjust contrast for multi selected tab.
 Makes it look like the middle of `visuallyselected` and `hover`.
@@ -1251,7 +1236,7 @@ Makes it look like the middle of `visuallyselected` and `hover`.
 ![Mutliselected tab](https://user-images.githubusercontent.com/25581533/200313533-5e230434-eadf-4ad4-832c-8e7986667722.png)
 ![Mutliselected tab with adjsut color](https://user-images.githubusercontent.com/25581533/200313713-40736c2d-2202-4c67-98d7-beac3bf7302b.png)
 </details>
-<details><summary><code>userChrome.tab.unloaded</code></summary>
+<details><summary><b>Unloaded Tab: </b><code>userChrome.tab.unloaded</code></summary>
 
 Adjust opacity for unloaded tab.
 
@@ -1261,7 +1246,7 @@ Adjust opacity for unloaded tab.
 ![Opacity unloaded tab](https://user-images.githubusercontent.com/25581533/200315004-680f2cc6-0655-424e-8004-305165105d87.png)
 
 </details>
-<details><summary><code>userChrome.tab.letters_cleary</code></summary>
+<details><summary><b>Truncated Text Cleary: </b><code>userChrome.tab.letters_cleary</code></summary>
 
 Make the truncated text more cleary.
 
@@ -1276,7 +1261,7 @@ Make the truncated text more cleary.
 - Before with Overscroll
 - After with Overscroll
 </details>
-<details><summary><code>userChrome.tab.close_button_at_hover</code></summary>
+<details><summary><b>Close Button at Hover: </b><code>userChrome.tab.close_button_at_hover</code></summary>
 
 **Before - After**
 
@@ -1289,7 +1274,7 @@ Make the truncated text more cleary.
 - Before with Overscroll
 - After with Overscroll
 </details>
-<details><summary><code>userChrome.tab.sound_hide_label</code></summary>
+<details><summary><b>Hide Sound Label: </b><code>userChrome.tab.sound_hide_label</code></summary>
 
 Hide sound label.
 
@@ -1298,7 +1283,7 @@ Hide sound label.
 ![Sound label](https://user-images.githubusercontent.com/25581533/200317157-b4a2b305-c7d1-422e-9209-972ae1b97bbb.png)
 ![Hide Sound label](https://user-images.githubusercontent.com/25581533/200317312-1aca7a3f-77e2-4c9d-8503-fbb7cd0f22c2.png)
 </details>
-<details><summary><code>userChrome.tab.sound_with_favicons</code></summary>
+<details><summary><b>Show Sound Icons: </b><code>userChrome.tab.sound_with_favicons</code></summary>
 
 Consistently make the sound icon location.
 
@@ -1311,7 +1296,7 @@ Consistently make the sound icon location.
 - Before hovered tab
 - After
 </details>
-<details><summary><code>userChrome.tab.pip</code></summary>
+<details><summary><b>Show PIP Icon: </b><code>userChrome.tab.pip</code></summary>
 
 Show PIP(Picture In Picture) icon.
 
@@ -1321,7 +1306,7 @@ Show PIP(Picture In Picture) icon.
 ![PIP icon](https://user-images.githubusercontent.com/25581533/200320665-1fe40d28-80a8-48db-8587-e33156d84a8d.png)
 
 </details>
-<details><summary><code>userChrome.tab.container</code></summary>
+<details><summary><b>Container Indicator: </b><code>userChrome.tab.container</code></summary>
 
 Adjust the location so that it is not confused with the selected tab.
 
@@ -1330,7 +1315,7 @@ Adjust the location so that it is not confused with the selected tab.
 ![Container tabs](https://user-images.githubusercontent.com/25581533/200323915-9419bb0d-d437-4f2c-850d-636e7ed509b5.png)
 ![Adjusted Container tabs](https://user-images.githubusercontent.com/25581533/200323760-b63200d7-352b-4244-9b48-a4e496e6835f.png)
 </details>
-<details><summary><code>userChrome.tab.crashed</code></summary>
+<details><summary><b>Crashed Tab: </b><code>userChrome.tab.crashed</code></summary>
 
 Hide favicon of crashed tab.
 
@@ -1524,7 +1509,7 @@ Refer: [#148](https://github.com/black7375/Firefox-UI-Fix/issues/148), [#33](htt
 
 ## Full Screen
 ### Defaults
-<details><summary><code>userChrome.fullscreen.overlap</code></summary>
+<details><summary><b>Toolbar Overlap Mode: </b><code>userChrome.fullscreen.overlap</code></summary>
 
 When activate toolbox on hhover at fullscreen, toolbox does not take up space.  
 (The layout shift of the web content does not occur)
@@ -1534,7 +1519,7 @@ When activate toolbox on hhover at fullscreen, toolbox does not take up space.
 ![Fullscreen mode](https://user-images.githubusercontent.com/25581533/200195943-8ad751d9-189a-4124-bfba-58255eb711ae.png)
 ![Overlap Fullscreen mode](https://user-images.githubusercontent.com/25581533/200196025-9e058806-f501-4cab-8cde-364d371823c9.png)
 </details>
-<details><summary><code>userChrome.fullscreen.show_bookmarkbar</code></summary>
+<details><summary><b>Show Bookmarkbar: </b><code>userChrome.fullscreen.show_bookmarkbar</code></summary>
 
 I don't know the exact reason for the default value, but bookmarkbar is disabled when it is a full screen.  
 This setting reflects the user's behavior.
@@ -1547,28 +1532,28 @@ This setting reflects the user's behavior.
 
 ## Icons
 ### Distribution
-<details><summary><code>userChrome.icon.panel_full</code>: Original, Proton</summary>
+<details><summary><b>Full Panel Icons: </b><code>userChrome.icon.panel_full</code> - Original, Proton</summary>
 
 **After**
 
 ![Panel with Fullicons](https://user-images.githubusercontent.com/25581533/200196384-b4b4605c-65a9-419f-a0c2-38abaf620cd1.png)
 </details>
-<details><summary><code>userChrome.icon.panel_photon</code>: Photon</summary>
+<details><summary><b>Photon like Oanel Icons: </b><code>userChrome.icon.panel_photon</code> - Photon</summary>
 
 **After**
 
 ![Panel with Photon like icons](https://user-images.githubusercontent.com/25581533/200196435-a0739415-4b22-470e-bc62-a2562bad074b.png)
 </details>
-<details><summary><code>userChrome.icon.panel_sparse</code>: Just Option</summary>
+<details><summary><b>Sparse Panel Icons: </b><code>userChrome.icon.panel_sparse</code> - Just Option</summary>
 
 **After**
 
-![Panel with Spare like icons](https://user-images.githubusercontent.com/25581533/200196963-f9cfae60-0da7-4f5d-a5f4-2a8169cd5bce.png)
+![Panel with Sparese icons](https://user-images.githubusercontent.com/25581533/200196963-f9cfae60-0da7-4f5d-a5f4-2a8169cd5bce.png)
 </details>
 
 ### Defaults
 
-<details><summary><code>userChrome.icon.panel</code></summary>
+<details><summary><b>Panel Icons: </b><code>userChrome.icon.panel</code></summary>
 
 **Before - After**
 
@@ -1576,7 +1561,7 @@ This setting reflects the user's behavior.
 ![Panel with Icons](https://user-images.githubusercontent.com/25581533/200196384-b4b4605c-65a9-419f-a0c2-38abaf620cd1.png)
 
 </details>
-<details><summary><code>userChrome.icon.library</code></summary>
+<details><summary><b>Library Icons: </b><code>userChrome.icon.library</code></summary>
 
 Replace library popup and folder icons.
 
@@ -1600,21 +1585,21 @@ Allow enable follow options:
 - `userChrome.icon.global_menu`
 - `userChrome.icon.global_menubar`
 </details>
-<details><summary><code>userChrome.icon.context_menu</code></summary>
+<details><summary><b>Context Menu Icons: </b><code>userChrome.icon.context_menu</code></summary>
 
 **Before - After**
 
 ![Context Menu](https://user-images.githubusercontent.com/25581533/200287932-05924fc2-6ae6-41ec-9383-a10e05796b6e.png)
 ![Context Menu with Icons](https://user-images.githubusercontent.com/25581533/200282368-56736b56-95f7-4abf-9336-9bf4c850041f.png)
 </details>
-<details><summary><code>userChrome.icon.global_menu</code></summary>
+<details><summary><b>Global Menu Icons: </b><code>userChrome.icon.global_menu</code></summary>
 
 **Before - After**
 
 ![Global Menu](https://user-images.githubusercontent.com/25581533/200296474-be945b85-0abd-460b-9728-647762c189df.png)
 ![Global Menu with Icons](https://user-images.githubusercontent.com/25581533/200284893-32dc835a-e3d6-47f0-8f36-0c0b07cf4c3b.png)
 </details>
-<details><summary><code>userChrome.icon.global_menubar</code></summary>
+<details><summary><b>Global Menubar Icons: </b><code>userChrome.icon.global_menubar</code></summary>
 
 **Before - After**
 
@@ -1728,7 +1713,7 @@ Due to some bugs, it is not enabled by default.
 
 ## Media Player
 ### Defaults
-<details><summary><code>userContent.player.ui</code></summary>
+<details><summary><b>Improved Player UI: </b><code>userContent.player.ui</code></summary>
 
 We created a beautiful and contented video/audio player design.
 
@@ -1742,7 +1727,7 @@ Audio<br/>
 ![Default audio player](https://user-images.githubusercontent.com/25581533/200358799-9cdf543b-2392-4b19-8ee4-9996eabcc316.png)
 ![Rounded audio player](https://user-images.githubusercontent.com/25581533/200358448-8c491f30-8fbb-4922-b3a8-6f28e74ff4f3.png)
 </details>
-<details><summary><code>userContent.player.icon</code></summary>
+<details><summary><b>Replace Player Icons: </b><code>userContent.player.icon</code></summary>
 
 Change icon to match player.
 
@@ -1751,7 +1736,7 @@ Change icon to match player.
 ![Without enhanced icon](https://user-images.githubusercontent.com/25581533/200373611-dace8463-db89-48b1-a146-a7d5fea35fea.png)
 ![With enchanced icon](https://user-images.githubusercontent.com/25581533/200373012-4880c519-9056-41b8-bb9b-940e87f0d59f.png)
 </details>
-<details><summary><code>userContent.player.noaudio</code></summary>
+<details><summary><b>No Audio Video Clearly: </b><code>userContent.player.noaudio</code></summary>
 
 Remove unnecessary elements and make it clean.
 
@@ -1760,7 +1745,7 @@ Remove unnecessary elements and make it clean.
 ![No sound icon](https://user-images.githubusercontent.com/25581533/200371604-3aebe332-1311-473e-aa83-fdf119ec3aad.png)
 ![Hidden icon](https://user-images.githubusercontent.com/25581533/200371519-6d1ba384-0ef5-482f-b519-e0c5cfe1a81c.png)
 </details>
-<details><summary><code>userContent.player.size</code></summary>
+<details><summary><b>Adjust Player Size: </b><code>userContent.player.size</code></summary>
 
 Adjust the size when touching or full screen.
 
@@ -1769,9 +1754,9 @@ Adjust the size when touching or full screen.
 ![image](https://user-images.githubusercontent.com/25581533/200373012-4880c519-9056-41b8-bb9b-940e87f0d59f.png)
 ![image](https://user-images.githubusercontent.com/25581533/200372923-e4ffc4df-42b6-4e06-89ca-b244169708c4.png)
 </details>
-<details><summary><code>userContent.player.click_to_play</code></summary>
+<details><summary><b>Click To Play Interaction: </b><code>userContent.player.click_to_play</code></summary>
 </details>
-<details><summary><code>userContent.player.animate</code></summary>
+<details><summary><b>Player Animation: </b><code>userContent.player.animate</code></summary>
 
 Smooth animation
 
@@ -1794,28 +1779,28 @@ Smooth animation
 
 ## New Tab
 ### Defaults
-<details><summary><code>userContent.newTab.field_border</code></summary>
+<details><summary><b>Newtab Field Border: </b><code>userContent.newTab.field_border</code></summary>
 
 **Before - After**
 
 ![New tab](https://user-images.githubusercontent.com/25581533/200377522-71a825a0-cca8-4f37-85fc-58a4910a5bac.png)
 ![New tab with field border](https://user-images.githubusercontent.com/25581533/200377491-6e23959e-7271-43d7-b3a4-d5052b1f80de.png)
 </details>
-<details><summary><code>userContent.newTab.full_icon</code></summary>
+<details><summary><b>Newtab Icon Padding: </b><code>userContent.newTab.full_icon</code></summary>
 
 **Before - After**
 
 ![Spaced icon](https://user-images.githubusercontent.com/25581533/200379013-b115c6fe-f7fb-4e95-8851-da4053dd4c3b.png)
 ![Filled icon](https://user-images.githubusercontent.com/25581533/200378726-66998ba9-ca7e-4263-a4b6-b08f1f5c908b.png)
 </details>
-<details><summary><code>userContent.newTab.animate</code></summary>
+<details><summary><b>Newtab Animate: </b><code>userContent.newTab.animate</code></summary>
 
 **Before - After**
 
 ![No new tab animate](https://user-images.githubusercontent.com/25581533/200381904-4d8a0313-29a0-47c7-bbca-6a73512b2a39.gif)
 ![New tab animate](https://user-images.githubusercontent.com/25581533/200381931-03759396-e3b3-4658-8a66-29d0a7f8ac7e.gif)
 </details>
-<details><summary><code>userContent.newTab.pocket_to_last</code></summary>
+<details><summary><b>Pocket Contents to Last: </b><code>userContent.newTab.pocket_to_last</code></summary>
 
 **Before - After**
 
@@ -1823,7 +1808,7 @@ Smooth animation
 ![Pocket to last](https://user-images.githubusercontent.com/25581533/200383743-73cbd416-2e75-4075-bd85-1a55fe2862bf.png)
 
 </details>
-<details><summary><code>userContent.newTab.searchbar</code></summary>
+<details><summary><b>Improved Searchview: </b><code>userContent.newTab.searchbar</code></summary>
 
 Improve the layout and color of searchbar.
 
@@ -1835,7 +1820,7 @@ Improve the layout and color of searchbar.
 
 ## Page
 ### Defaults
-<details><summary><code>userContent.page.illustration</code></summary>
+<details><summary><b>Error Illustrations: </b><code>userContent.page.illustration</code></summary>
 
 **Before - After**
 
@@ -1861,12 +1846,12 @@ Tab crashced
 
 ..etc
 </details>
-<details><summary><code>userContent.page.proton_color</code></summary>
+<details><summary><b>Provide Proton Color: </b><code>userContent.page.proton_color</code></summary>
 
 Support for base colors needed for proton theme.
 
 </details>
-<details><summary><code>userContent.page.dark_mode</code></summary>
+<details><summary><b>Darkmode Contents: </b><code>userContent.page.dark_mode</code></summary>
 
 - Need `userContent.page.proton_color`
 
@@ -1885,7 +1870,7 @@ Account.com<br>
 ![Dark mode](https://user-images.githubusercontent.com/25581533/200388121-3529cb28-0b0d-4eec-a43d-c5d02e0880b3.png)
 
 </details>
-<details><summary><code>userContent.page.proton</code></summary>
+<details><summary><b>Proton Theme Contents: </b><code>userContent.page.proton</code></summary>
 
 - Need `userContent.page.proton_color`
 
