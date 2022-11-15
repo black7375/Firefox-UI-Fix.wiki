@@ -14,6 +14,7 @@ Previous versions must edit the code directly by referring to Legacy tips.
 - [Download Behavior FF v98 above](https://www.reddit.com/r/firefox/comments/tdohiy/firefox_98_download_manager_support_thread/)
   - https://support.mozilla.org/en-US/forums/contributors/715624?last=83071#post-83070
 - [Linux VA-API](https://www.reddit.com/r/firefox/comments/r5wilh/the_road_to_vaapi_on_linux_by_default_looks/)
+- [Bringing back your preferred colorways](https://www.reddit.com/r/firefox/comments/uq26ao/bringing_back_your_preferred_colorways/)
 
 ## Sync UI
 
