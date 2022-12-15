@@ -4,7 +4,7 @@
 - [Lepton's Photon style](https://github.com/black7375/Firefox-UI-Fix/tree/photon-style): Preserve Photon-like tabs and panels.
 - [Lepton's Proton style](https://github.com/black7375/Firefox-UI-Fix/tree/proton-style): Preserve Proton-like tabs.
 
-<details><summary><b>Designs</b></summary>
+<details><summary><b>Designs (Click)</b></summary>
 
 ![Original Lepton Design](https://user-images.githubusercontent.com/25581533/119774062-20942280-beb1-11eb-80aa-c18dd52f18d7.png)
 
@@ -20,7 +20,29 @@
 
 </details>
 
+<details><summary><b>Script install (Click)</b></summary>
+
+Experimental, but you can install it by script.
+
+Linux/Mac users:
+
+```shell
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/black7375/Firefox-UI-Fix/master/install.sh)"
+```
+
+Windows users: Run with powershell ([Does not work at Win7?](https://github.com/black7375/Firefox-UI-Fix/wiki/Compatibility-Issues-Solution#windows-7-powershell-script-not-works))
+
+```shell
+Powershell -c "Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iwr https://raw.githubusercontent.com/black7375/Firefox-UI-Fix/master/install.ps1 -useb | iex"
+```
+
+If you're done installing, you can go straight to [step 4](#4-restart)
+
+</details>
+
 ## 1. Find Profile Directory.
+
+This is a manual method, not a script.
 
 ### 1.1 Go to `about:support`
 
@@ -39,6 +61,8 @@ Find the `Profile Directory` entry and click the `Open Directory` button
 ![Profile Directory](https://user-images.githubusercontent.com/25581533/120421603-23ca5b00-c356-11eb-990f-8b076a337b55.png)
 
 ## 2. Download Files & Unzip
+
+Currently, only GIT mode supports updates using scripts.
 
 <details><summary><b>From Release (Click)</b></summary>
 
