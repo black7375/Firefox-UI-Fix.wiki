@@ -18,6 +18,8 @@ Previous versions must edit the code directly by referring to Legacy tips.
 
 ## Sync UI
 
+![Sync](https://user-images.githubusercontent.com/25581533/162106009-85f8efe6-c310-488b-9940-763b6e7dd271.png)
+
 Refer:
 - https://support.mozilla.org/en-US/kb/sync-custom-preferences
 - https://firefox-source-docs.mozilla.org/modules/libpref/index.html#sync
@@ -29,6 +31,8 @@ Refer:
 
 ## Privacy
 
+![privacy](https://user-images.githubusercontent.com/25581533/209564684-2a320d31-ebe4-419a-bd0b-13104e96949a.png)
+
 Please refer to the following settings:
 
 - [arkenfox/user.js](https://github.com/arkenfox/user.js/)
@@ -37,7 +41,21 @@ Please refer to the following settings:
 - [LibreWolf settings](https://gitlab.com/librewolf-community/settings)
 - [BetterFox](https://github.com/yokoffing/Better-Fox)
 
+## Cookie Banner
+
+![image](https://user-images.githubusercontent.com/25581533/209565430-38c2c61a-c821-4d25-bafa-4dfd13a7905a.png)
+![image](https://user-images.githubusercontent.com/25581533/209565442-3b659675-4d0c-49cf-a773-c7bffed3e47a.png)
+
+**Apply**
+- [Cookie Banner Handling](https://community.mozilla.org/en/campaigns/firefox-cookie-banner-handling/)
+  - `cookiebanners.service.mode` to `2`
+  - `cookiebanners.service.mode.privateBrowsing` to `2`
+- [Cookie Banner Hide](https://www.i-dont-care-about-cookies.eu/)
+  - Download [Addon](https://addons.mozilla.org/en-US/firefox/addon/i-dont-care-about-cookies/) or Add [filter](https://www.i-dont-care-about-cookies.eu/abp/)
+
 ## Another Cool Themes
+
+![CSS Store](https://user-images.githubusercontent.com/25581533/209564852-d45c35f1-f89f-4d3d-96eb-9a6c1f1a8a72.png)
 
 - [FirefoxCSS Store](https://firefoxcss-store.github.io/)
 - [WaveFox](https://github.com/QNetITQ/WaveFox)
