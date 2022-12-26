@@ -189,6 +189,14 @@ I don't think it's my project scope.
 See:
 - https://github.com/stonecrusher/simpleMenuWizard
 
+## Windows10 Native Menu
+
+![image](https://user-images.githubusercontent.com/25581533/208764903-64c2cc50-a5da-48e2-bac9-a601fb89b91e.png)
+
+**Apply**
+
+- `browser.display.windows.non_native_menus` to `0`
+
 ## Theme
 ### Blue accent color
 
