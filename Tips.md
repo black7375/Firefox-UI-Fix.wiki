@@ -51,7 +51,7 @@ Please refer to the following settings:
   - `cookiebanners.service.mode` to `2`
   - `cookiebanners.service.mode.privateBrowsing` to `2`
 - [Cookie Banner Hide](https://www.i-dont-care-about-cookies.eu/)
-  - Download [Addon](https://addons.mozilla.org/en-US/firefox/addon/i-dont-care-about-cookies/) or Add [filter](https://www.i-dont-care-about-cookies.eu/abp/)
+  - Download [Addon](https://addons.mozilla.org/en-US/firefox/addon/istilldontcareaboutcookies/) or Add [filter](https://www.i-dont-care-about-cookies.eu/abp/)
 
 ## Another Cool Themes
 
