@@ -1541,7 +1541,7 @@ This setting reflects the user's behavior.
 
 ![Panel with Fullicons](https://user-images.githubusercontent.com/25581533/200196384-b4b4605c-65a9-419f-a0c2-38abaf620cd1.png)
 </details>
-<details><summary><b>Photon like Oanel Icons: </b><code>userChrome.icon.panel_photon</code> - Photon</summary>
+<details><summary><b>Photon like Panel Icons: </b><code>userChrome.icon.panel_photon</code> - Photon</summary>
 
 **After**
 
