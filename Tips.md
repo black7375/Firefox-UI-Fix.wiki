@@ -11,8 +11,6 @@ Previous versions must edit the code directly by referring to Legacy tips.
 
 - [Firefox 89.0 release (Proton UI): let's help each other make the transition! (support thread)
 ](https://www.reddit.com/r/firefox/comments/npdb3p/firefox_890_release_proton_ui_lets_help_each/)
-- [Download Behavior FF v98 above](https://www.reddit.com/r/firefox/comments/tdohiy/firefox_98_download_manager_support_thread/)
-  - https://support.mozilla.org/en-US/forums/contributors/715624?last=83071#post-83070
 - [Linux VA-API](https://www.reddit.com/r/firefox/comments/r5wilh/the_road_to_vaapi_on_linux_by_default_looks/)
 - [Bringing back your preferred colorways](https://www.reddit.com/r/firefox/comments/uq26ao/bringing_back_your_preferred_colorways/)
 
@@ -28,6 +26,18 @@ Refer:
 - `services.sync.prefs.dangerously_allow_arbitrary` to `true`
 - `services.sync.prefs.sync.browser.uiCustomization.state` to `true`
 - `services.sync.prefs.sync.browser.uidensity` to `true`
+
+## Rollback to Donwnload Behavior
+
+Refer:
+- [Download Behavior FF v98 above](https://www.reddit.com/r/firefox/comments/tdohiy/firefox_98_download_manager_support_thread/)
+  - https://support.mozilla.org/en-US/forums/contributors/715624?last=83071#post-83070
+- https://connect.mozilla.org/t5/ideas/choose-how-firefox-handles-the-files-you-download-from-the-web/idi-p/897
+
+**Apply**
+
+- `browser.download.improvements_to_download_panel` to `false`
+- `browser.download.start_downloads_in_tmp_dir` to `true`
 
 ## Privacy
 
