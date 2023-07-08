@@ -50,7 +50,7 @@ This is a manual method, not a script.
 
 ### 1.2 Open Profile Directory
 
-Find the `Profile Directory` entry and click the `Open Directory` button
+Find the `Profile Directory(Linux)`/`Profile Folder(Windows)` entry and click the `Open Directory (Linux)`/`Open Folder(Windows)` button.
 
 ![about:support-profile-directory](https://user-images.githubusercontent.com/25581533/120420140-4c9d2100-c353-11eb-8f7f-1d003c3166b5.png)
 
