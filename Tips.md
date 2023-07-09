@@ -50,6 +50,7 @@ Please refer to the following settings:
 - [Narsil/desktop_user.js](https://git.nixnet.services/Narsil/desktop_user.js)
 - [LibreWolf settings](https://gitlab.com/librewolf-community/settings)
 - [BetterFox](https://github.com/yokoffing/Better-Fox)
+- [Disable Firefox Telemetry and Data Collection](https://github.com/K3V1991/Disable-Firefox-Telemetry-and-Data-Collection)
 
 ## Cookie Banner
 
