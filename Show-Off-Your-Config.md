@@ -73,7 +73,8 @@ ffmpeg -i "<INPUT_FILE>" -y "<OUTPUT_FILE>" -v warning  -filter_complex "[0:v] f
 - `userChrome.autohide.sidebar` to `true`
 - `userChrome.sidebar.overlap` to `true`
 - `userChrome.hidden.sidebar_header` to `true` (Option)
-  - `userChrome.hidden.sidebar_header.vertical_tab_only`  (Option)
+  - `userChrome.hidden.sidebar_header.vertical_tab_only` to `true` (Option)
+- `widget.gtk.ignore-bogus-leave-notify` to `1` (Only linux, show [#742](https://github.com/black7375/Firefox-UI-Fix/issues/742))
 
 </details>
 

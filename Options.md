@@ -452,6 +452,10 @@ Add Follow code
 
 - `userChrome.autohide.sidebar` to `true`
 
+On Linux, there is a bug that closes because no event is detected when dragging, so set the following options additionally. [#742](https://github.com/black7375/Firefox-UI-Fix/issues/742)
+
+- `widget.gtk.ignore-bogus-leave-notify` to `1`
+
 ### Fill URL Bar
 
 **After**
