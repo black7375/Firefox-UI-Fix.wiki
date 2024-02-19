@@ -393,7 +393,7 @@ Icon and adjusting the padding eliminated the previous complaints.
 </p>
 
 
-There was an [issue with unbalanced strokes](https://github.com/black7375/Firefox-UI-Fix/issues/213), but our great contributor @zapSNH fixed it and now we have a top-notch set of icons that are consistent and recognizable across browsers.
+There was an [issue with unbalanced strokes](https://github.com/black7375/Firefox-UI-Fix/issues/213), but our great contributor [@zapSNH](https://github.com/zapSNH) fixed it and now we have a top-notch set of icons that are consistent and recognizable across browsers.
 
 | Edge                                                                                                                 | Chrome                                                                                                                 | Lepton                                                                                                                 |
 |----------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------|
