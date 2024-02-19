@@ -17,3 +17,4 @@ Welcome to the Firefox-UI-Fix wiki!
 ## Articles
 
 - [[Article] 0. Firefox UI UX history](https://github.com/black7375/Firefox-UI-Fix/wiki/%5BArticle%5D-0.-Firefox-UI-UX-history)
+- [[Article] 1. How to make a better default Firefox UI](https://github.com/black7375/Firefox-UI-Fix/wiki/%5BArticle%5D-1.-How-to-make-a-better-default-Firefox-UI)
