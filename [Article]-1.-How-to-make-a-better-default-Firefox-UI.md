@@ -1,5 +1,3 @@
-# [Article] 1. How to make a better default Firefox UI 
-
 **Disclaimer: This article covers Firefox v89, and there are some improvements today.**
 
 After the [release of Firefox v89](https://www.mozilla.org/en-US/firefox/89.0/releasenotes/) in 2021, there was a tremendous amount of controversy([reddit](https://www.reddit.com/r/firefox/comments/npdb3p/firefox_890_release_proton_ui_lets_help_each/), [HN](https://news.ycombinator.com/item?id=27353684)) over the UI, and this repository quickly gained popularity for addressing most of the issues.  
@@ -704,3 +702,5 @@ Of course, there are some things we can't do due to the limitations of CSS, like
 
 Now, you should have a better idea of the goal of my theme:  
 **"🦊 I respect proton UI and aim to improve it."**
+
+Discuss on [Hacker News](https://news.ycombinator.com/item?id=39428409).
