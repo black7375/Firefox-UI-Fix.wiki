@@ -375,9 +375,10 @@ The following are all good examples:
 2. Photon tabs with context lines at right angles
 3. Original proton tabs
 
+
 So I've picked three cases to match the concept of distributions.
 <p align="center">
-  <img src="https://gist.github.com/assets/25581533/b6c365e9-6525-4076-b02b-ad87da0f56ef" alt="Each tab design" />
+  <img src="https://github.com/black7375/Firefox-UI-Fix/assets/25581533/6ba728f9-71ed-42f4-9c84-6eb03192d921" alt="Each tab design" />
   <p align="center">Lepton, Photon, Proton like tabs</p>
 </p>
 
@@ -560,7 +561,7 @@ In tables and lists, I've added a different color for even rows to make them eas
 
 |                                                                                            |                                                                                           |
 |:-------------------------------------------------------------------------------------------:|:------------------------------------------------------------------------------------------:|
-| ![Even table](https://gist.github.com/assets/25581533/98630ae4-6dd4-4fb3-aea3-d992ca317a8e) | ![Even list](https://gist.github.com/assets/25581533/ec456c9c-0431-4ce1-b1e0-f09fadc60d93) |
+| ![Even table](https://github.com/black7375/Firefox-UI-Fix/assets/25581533/43b8aaed-b57e-473b-a431-780da362b398) | ![Even list](https://github.com/black7375/Firefox-UI-Fix/assets/25581533/cf61eeee-5c24-4256-8537-2aec01423298) |
 
 
   <p align="center">Even row background color for table and list</p>
@@ -570,8 +571,8 @@ Finally, audio player has curved borders to follow the Proton design, and the vi
 I've also modified the icon to make it look better.
 <p align="center">
 
-  ![Audio Player](https://gist.github.com/assets/25581533/4f81c210-8947-4e1e-b95d-235185f7b64b)
-  ![Video Player](https://gist.github.com/assets/25581533/b637e4cf-ce91-49cf-904c-3df28806ccc9)
+  ![Audio Player](https://github.com/black7375/Firefox-UI-Fix/assets/25581533/889ed7a9-0cd9-4bdf-ae68-adce128fb3e9)
+  ![Video Player](https://github.com/black7375/Firefox-UI-Fix/assets/25581533/fc6867c5-aa1e-43a7-ac71-41a187e202ba)
 
   <p align="center">Media player(Audio, Video)</p>
 </p>
