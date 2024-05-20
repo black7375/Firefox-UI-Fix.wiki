@@ -211,3 +211,18 @@ Refer [#300](https://github.com/black7375/Firefox-UI-Fix/issues/300)
 ![image](https://user-images.githubusercontent.com/25581533/147965725-650338bf-c066-4131-bf36-2d7288272321.png)
 
 - `widget.gtk.alt-theme.dark` to `false`.
+
+## Flashing at navigation toolbar bottom
+
+Refer [#893](https://github.com/black7375/Firefox-UI-Fix/issues/893)
+
+![image](https://github.com/black7375/Firefox-UI-Fix/assets/25581533/8f6c32a2-1198-4a40-83ed-234b8aa017b1)
+
+Add to following css:
+
+```css
+/* userChrome.css */
+#navigator-toolbox {
+  border-bottom: none !important;
+}
+```
