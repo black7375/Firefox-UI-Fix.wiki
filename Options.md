@@ -1459,6 +1459,19 @@ Replace https://github.com/black7375/Firefox-UI-Fix/blob/0cb6302488ff311cc01dcce
 
 </details>
 
+### Supernova Like Context Line
+
+**Before - After**
+![No Supernova Like Contextline](https://github.com/user-attachments/assets/380fcb71-0f38-46ea-962b-baad0c579c19)
+![Supernova Like Context Line](https://github.com/user-attachments/assets/503a3edb-923c-41bd-a557-8baec0250fae)
+
+**Apply**
+
+- `userChrome.tab.supernova_like_contextline` to `true`
+<details><summary><b>Option</b></summary>
+<code>userChrome.tab.contextline_blue_accent</code> is can be used to avoid the contextline color becoming the same as the background in some themes.
+</details>
+
 ## Panel
 ### Panel Separator
 
